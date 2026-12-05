@@ -1,0 +1,22 @@
+MANUAL INTERNO DE GESTÃO DE MÍDIA E CAPTURAS
+Portfólio de Engenharia e Arquitetura - Carlos Alberto
+
+Este diretório contém os arquivos de imagem estática de cada sistema, organizados por projeto.
+
+REGRAS UNIVERSAIS DE NOMENCLATURA:
+1. preview.png (Obrigatório):
+   É a imagem principal do projeto. Ela aparece automaticamente no carrossel contínuo da página
+   inicial e na miniatura do card da página de projetos (/projetos).
+   Proporção recomendada: 16:9 (ex.: 1280x720 ou 1920x1080).
+
+2. tela_01.png, tela_02.png, tela_03.png... (Opcionais e Dinâmicas):
+   São as capturas reais que alimentam a galeria dinâmica do estudo de caso (/projetos/[id]).
+   Cada projeto pode ter 1, 2, 4 ou quantas telas forem necessárias.
+
+3. Troca Rápida de Imagens:
+   Para substituir uma imagem do site, basta salvar a nova captura com o mesmo nome dentro da
+   pasta correspondente. O site atualizará a exibição instantaneamente sem necessidade de rebuild.
+
+4. Leitura Automática:
+   O código lê dinamicamente todos os arquivos que iniciam com o prefixo 'tela_' em ordem
+   alfabética/numérica, ajustando a paginação do estudo de caso de forma 100% autônoma.

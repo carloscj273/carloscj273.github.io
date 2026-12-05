@@ -1,0 +1,70 @@
+[
+  {
+    "id": "umbrax",
+    "folderName": "UMBRAX",
+    "title": "U.M.B.R.A.X. (Análise Quantitativa B3)",
+    "tagline": "Plataforma de inteligência fundamentalista e valuation que integra dados oficiais da CVM e cotações da B3.",
+    "category": "dados",
+    "categoryLabel": "Engenharia de Dados e Finanças",
+    "status": "Em Produção",
+    "badgeColor": "purple",
+    "isPrivate": true,
+    "accessStatus": "Repositório Privado (Proprietário)",
+    "githubUrl": "https://github.com/carloscj273/UMBRAX",
+    "interactiveUrl": "projetos/umbrax.html",
+    "stars": 0,
+    "lastUpdate": "03/10/2026",
+    "summary": "Motor de ingestão em Python que baixa demonstrações financeiras completas (DFP/FCA) diretamente da CVM, cruza com dados de mercado via Brapi e disponibiliza um dashboard analítico em Flask para tomada de decisões quantitativas.",
+    "problem": "Avaliar centenas de empresas listadas na bolsa exige compilar balanços dispersos, relatórios contábeis históricos pesados e dados de mercado em tempo real, processo propenso a inconsistências quando feito em planilhas desconexas.",
+    "solution": "Pipeline robusto e modularizado em Python que realiza o download unificado dos microdados públicos da CVM, padroniza balanços patrimoniais, DREs e fluxos de caixa, calcula múltiplos de valuation consolidados (P/L, ROIC, Margens, Endividamento) e entrega visualizações em um servidor web Flask ágil.",
+    "metrics": [
+      {
+        "label": "Universo",
+        "value": "250+ Ativos"
+      },
+      {
+        "label": "Carteiras",
+        "value": "7 Modelos"
+      },
+      {
+        "label": "Sharpe",
+        "value": "3.05"
+      }
+    ],
+    "technologies": [
+      "Python",
+      "Pandas",
+      "Flask",
+      "CVM Dados Abertos",
+      "Brapi API",
+      "Plotly",
+      "NumPy",
+      "Excel Automation"
+    ],
+    "highlights": [
+      "Pipeline ETL automatizado com ingestão unificada da base oficial CVM",
+      "Cálculo automatizado de múltiplos avançados de Valuation e rentabilidade",
+      "Dashboard web interativo com pesquisa instantânea por Ticker",
+      "Estrutura desacoplada em módulos (Intake, Contábil, Universo, Servidor)"
+    ],
+    "architecture": [
+      {
+        "step": "1. Extração CVM",
+        "desc": "Download e parse unificado de arquivos de demonstrações financeiras (DFP/FCA)."
+      },
+      {
+        "step": "2. Normalização Contábil",
+        "desc": "Cruzamento de balanços, padronização de contas e cálculo de indicadores fundamentalistas."
+      },
+      {
+        "step": "3. Integração de Mercado",
+        "desc": "Consulta de cotações em tempo real e cálculo de indicadores de preço."
+      },
+      {
+        "step": "4. Servidor Flask",
+        "desc": "Renderização dinâmica de tabelas e diagnósticos com resposta instantânea."
+      }
+    ],
+    "lastCommitMsg": "a"
+  }
+]

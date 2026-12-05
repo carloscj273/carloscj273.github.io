@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Central de Sistemas | Carlos Alberto</title>
+  <meta name="description" content="Central unificada de execução dos sistemas próprios integrados dentro do portfólio pessoal.">
+  <meta name="robots" content="index, follow">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700;1,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="/styles.css">
+  <style>
+    .systems-toolbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+      padding: 14px 18px;
+      background: var(--color-surface);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-sm);
+    }
+    .systems-summary {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--color-text-muted);
+    }
+    .systems-summary strong {
+      color: var(--color-text-main);
+    }
+    .systems-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 18px;
+    }
+    .system-card {
+      background: var(--color-surface);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-sm);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+    .system-card:hover {
+      border-color: rgba(56, 189, 248, 0.45);
+    }
+    .system-card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+    }
+    .system-cat {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      color: var(--color-support);
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      margin-bottom: 4px;
+    }
+    .system-title {
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--color-text-main);
+      margin: 0 0 3px 0;
+    }
+    .system-subtitle {
+      font-size: 12px;
+      color: var(--color-text-muted);
+    }
+    .status-pill {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      font-weight: 600;
+      padding: 4px 9px;
+      border-radius: 999px;
+      border: 1px solid rgba(148, 163, 184, 0.3);
+      color: #94A3B8;
+      background: rgba(15, 23, 42, 0.7);
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .status-pill::before {
+      content: '';
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: currentColor;
+    }
+    .status-pill.online {
+      color: #10B981;
+      border-color: rgba(16, 185, 129, 0.45);
+      background: rgba(16, 185, 129, 0.12);
+    }
+    .status-pill.starting {
+      color: #F59E0B;
+      border-color: rgba(245, 158, 11, 0.45);
+      background: rgba(245, 158, 11, 0.12);
+    }
+    .status-pill.error {
+      color: #EF4444;
+      border-color: rgba(239, 68, 68, 0.45);
+      background: rgba(239, 68, 68, 0.12);
+    }
+    .system-desc {
+      font-size: 13px;
+      line-height: 1.55;
+      color: var(--color-text-muted);
+      margin: 0;
+    }
+    .system-meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: #CBD5E1;
+    }
+    .system-chip {
+      padding: 4px 8px;
+      background: rgba(15, 23, 42, 0.75);
+      border: 1px solid var(--color-border);
+      border-radius: 4px;
+    }
+    .system-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: auto;
+      padding-top: 8px;
+      border-top: 1px solid rgba(51, 65, 85, 0.45);
+    }
+    .system-logs {
+      background: #070B12;
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-sm);
+      padding: 10px 12px;
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      line-height: 1.5;
+      color: #94A3B8;
+      max-height: 150px;
+      overflow-y: auto;
+      white-space: pre-wrap;
+      word-break: break-word;
+      display: none;
+    }
+    .system-logs.open {
+      display: block;
+    }
+  </style>
+</head>
+<body class="lp-body">
+<header class="site-header site-header-narrow">
+    <div class="header-inner home-stage">
+      <a href="/" class="lp-brand-logo" aria-label="Carlos Alberto - Início">
+        <span class="lp-brand-text">CARLOS ALBERTO</span>
+      </a>
+      <nav class="lp-nav" aria-label="Navegação Principal">
+        <a href="/" class="lp-nav-link ">INÍCIO</a>
+
+        <a href="/projetos" class="lp-nav-link ">PROJETOS</a>
+
+        <!-- ABA TECNOLOGIAS (COM DROPDOWN) -->
+        <div class="nav-dropdown-wrapper">
+          <a href="/tecnologias" class="lp-nav-link has-dropdown ">
+            TECNOLOGIAS <span class="nav-chevron">▾</span>
+          </a>
+          <div class="nav-dropdown-menu nav-dropdown-projects" style="min-width: 360px;">
+            <div class="nav-projects-list">
+              <a href="/tecnologias/umbrax.html" class="nav-project-row">
+                <div class="nav-proj-info">
+                  <span class="nav-proj-name">Dashboard do Mercado Financeiro</span>
+                  <span class="nav-proj-stack">Inteligência quantitativa, Markowitz e microdados CVM/B3</span>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <a href="/sistemas" class="lp-nav-link active">SISTEMAS</a>
+        <a href="/sobre" class="lp-nav-link ">SOBRE</a>
+        <a href="/contato" class="lp-nav-link ">CONTATO</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="home-stage" style="padding-top: clamp(20px, 3vh, 36px); padding-bottom: 64px;">
+    <div class="page-header">
+      <div class="page-tag">Sistemas Próprios · Execução Integrada</div>
+      <h1 class="page-title">Central de Sistemas Funcionais</h1>
+      <p class="page-description">
+        Ambiente dedicado aos projetos próprios integrados na pasta <code>apps/</code> deste portfólio (atualmente com o U.M.B.R.A.X. em operação e pronto para novos sistemas).
+      </p>
+    </div>
+
+    <div class="systems-toolbar">
+      <div class="systems-summary" id="systems-summary">
+        Carregando status dos sistemas integrados...
+      </div>
+      <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+        <button class="btn btn-secondary" id="refresh-apps-btn" type="button">Atualizar Status</button>
+      </div>
+    </div>
+
+    <div class="systems-grid" id="systems-grid"></div>
+  </main>
+
+  <footer class="lp-footer" style="padding: 24px 0 20px; border-top: 1px solid rgba(51, 65, 85, 0.45); background-color: #05070E !important; background: #05070E !important; position: relative !important; z-index: 10 !important; opacity: 1 !important;">
+    <div class="home-stage" style="display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center;">
+      <div style="font-family: var(--font-mono); font-size: 11px; color: #94A3B8; display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; align-items: center;">
+        <span>CARLOS ALBERTO | RISCOS, AUDITORIA EMPRESARIAL E FINANÇAS</span>
+        <span style="color: #334155;">|</span>
+        <span>Brasil · Bayeux - PB</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/app.js"></script>
+  <script src="/apps-launcher.js"></script>
+  <script>
+    (function () {
+      var grid = document.getElementById('systems-grid');
+      var summary = document.getElementById('systems-summary');
+      var refreshBtn = document.getElementById('refresh-apps-btn');
+      if (refreshBtn) refreshBtn.remove();
+
+      function esc(s) {
+        return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+          return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+        });
+      }
+
+      var apps = window.PORTFOLIO_SISTEMAS || [];
+      var published = apps.filter(function (a) { return a.url; }).length;
+      summary.innerHTML = '<strong>' + published + '</strong> sistemas publicados · hospedados no Render (plano gratuito): ' +
+        'se o sistema estiver parado, o primeiro acesso leva cerca de 1 minuto para carregar.';
+
+      grid.innerHTML = '';
+      apps.forEach(function (app) {
+        var card = document.createElement('article');
+        card.className = 'system-card';
+        card.innerHTML =
+          '<div class="system-card-top"><div>' +
+            '<div class="system-cat">' + esc(app.category) + '</div>' +
+            '<h2 class="system-title">' + esc(app.title) + '</h2>' +
+            '<div class="system-subtitle">' + esc(app.subtitle) + '</div>' +
+          '</div>' +
+          '<span class="status-pill ' + (app.url ? 'online' : 'missing') + '">' + (app.url ? 'Publicado' : 'Em breve') + '</span></div>' +
+          '<p class="system-desc">' + esc(app.description) + '</p>' +
+          '<div class="system-meta-row"><span class="system-chip">' + esc(app.runtime) + '</span></div>' +
+          '<div class="system-actions">' +
+            (app.url ? '<a class="btn btn-primary" target="_blank" rel="noopener" href="' + esc(app.url) + '"><span>Abrir Sistema</span></a>' : '') +
+            '<a href="' + esc(app.studyUrl) + '" class="btn btn-secondary">Estudo de Caso</a>' +
+          '</div>';
+        grid.appendChild(card);
+      });
+    })();
+  </script>
+</body>
+</html>
