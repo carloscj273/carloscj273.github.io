@@ -6719,26 +6719,12 @@ body,
 .site-footer-inner {
   display: flex;
   flex-wrap: wrap;
-  justify-content: space-between;
+  justify-content: center;
   align-items: center;
   gap: 12px 24px;
   font-family: var(--font-mono);
   font-size: 11px;
   color: #94A3B8;
-}
-
-.site-footer-links {
-  display: flex;
-  gap: 18px;
-}
-
-.site-footer-links a {
-  color: #CBD5E1;
-  text-decoration: none;
-}
-
-.site-footer-links a:hover {
-  color: var(--lp-accent);
 }
 
 @media (min-width: 1025px) {
@@ -6763,7 +6749,6 @@ body,
     min-width: 0;
   }
   .site-footer-inner {
-    justify-content: center;
     text-align: center;
   }
 }
