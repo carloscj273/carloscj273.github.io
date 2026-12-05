@@ -1,11 +1,310 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="utf-8">
-  <title>Redirecionando…</title>
-  <meta name="robots" content="noindex">
-  <meta http-equiv="refresh" content="0; url=/tecnologias/umbrax.html">
-  <link rel="canonical" href="/tecnologias/umbrax.html">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>U.M.B.R.A.X. · Carteiras e risco na B3 | Carlos Alberto</title>
+  <meta name="description" content="Estudo de caso do U.M.B.R.A.X.: 7 estratégias de carteira testadas com dados da CVM e da B3, backtest fora da amostra desde 2013, métricas de risco e 10 cenários de estresse.">
+  <!-- compartilhamento -->
+  <link rel="canonical" href="https://carloscj273.github.io/projetos/umbrax">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Carlos Alberto">
+  <meta property="og:title" content="U.M.B.R.A.X. · Carteiras e risco na B3 | Carlos Alberto">
+  <meta property="og:description" content="Estudo de caso do U.M.B.R.A.X.: 7 estratégias de carteira testadas com dados da CVM e da B3, backtest fora da amostra desde 2013, métricas de risco e 10 cenários de estresse.">
+  <meta property="og:url" content="https://carloscj273.github.io/projetos/umbrax">
+  <meta property="og:image" content="https://carloscj273.github.io/assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- /compartilhamento -->
+  <meta name="robots" content="index, follow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700;1,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css?v=20261205">
 </head>
-<body><p>Esta página mudou de endereço: <a href="/tecnologias/umbrax.html">/tecnologias/umbrax.html</a></p></body>
+<body>
+  <div class="grid-background"></div>
+
+  <header class="site-header site-header-narrow">
+    <div class="header-inner home-stage">
+      <a href="/" class="lp-brand-logo" aria-label="Carlos Alberto - Início">
+        <span class="lp-brand-text">CARLOS ALBERTO</span>
+      </a>
+      <nav class="lp-nav" aria-label="Navegação principal">
+        <a href="/" class="lp-nav-link lp-nav-home">INÍCIO</a>
+        <div class="nav-dropdown-wrapper">
+          <a href="/projetos" class="lp-nav-link has-dropdown active">PROJETOS <span class="nav-chevron">▾</span></a>
+          <div class="nav-dropdown-menu nav-dropdown-projects">
+            <div class="nav-projects-list">
+              <a href="/projetos/actuariaos" class="nav-project-row">
+                <div class="nav-proj-info">
+                  <span class="nav-proj-name">ActuariaOS</span>
+                  <span class="nav-proj-stack">Cálculo atuarial: Vida, Não-Vida, Saúde, ERM e IFRS 17</span>
+                </div>
+              </a>
+              <a href="/projetos/umbrax" class="nav-project-row">
+                <div class="nav-proj-info">
+                  <span class="nav-proj-name">U.M.B.R.A.X.</span>
+                  <span class="nav-proj-stack">Carteiras e risco na B3 com dados da CVM</span>
+                </div>
+              </a>
+              <a href="/projetos" class="nav-project-row">
+                <div class="nav-proj-info">
+                  <span class="nav-proj-name">Todos os projetos →</span>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+        <a href="/sobre" class="lp-nav-link">SOBRE</a>
+        <a href="/contato" class="lp-nav-link">CONTATO</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="study-container home-stage" style="padding-top: clamp(20px, 3vh, 36px); padding-bottom: 64px;">
+
+    <section class="case-sales-hero">
+      <div class="case-sales-grid">
+        <div>
+          <nav class="case-breadcrumb" aria-label="Você está em"><a href="/projetos">Projetos</a> / <span>U.M.B.R.A.X.</span></nav>
+          <h1 class="case-pitch-headline">
+            U.M.B.R.A.X.: <span>carteiras de ações testadas com dados da CVM e da B3</span>
+          </h1>
+          <p class="case-pitch-sub">
+            Painel em Python que reúne balanços da CVM e cotações da B3, monta 7 carteiras com regras de investidores conhecidos e mede, com dados que o modelo não viu, quanto cada uma rende e quanto arrisca.
+          </p>
+
+          <div class="case-roi-strip">
+            <div class="case-roi-box">
+              <span class="case-roi-num accent">7 estratégias</span>
+              <span class="case-roi-label">comparadas com Ibovespa e S&amp;P 500</span>
+            </div>
+            <div class="case-roi-box">
+              <span class="case-roi-num emerald">Desde 2013</span>
+              <span class="case-roi-label">backtest fora da amostra</span>
+            </div>
+            <div class="case-roi-box">
+              <span class="case-roi-num accent">10 cenários</span>
+              <span class="case-roi-label">de estresse macroeconômico</span>
+            </div>
+          </div>
+
+          <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+            <button type="button" class="lp-btn lp-btn-solid" data-launch-app="umbrax" style="padding: 12px 24px; font-size: 13px;"><span>Abrir sistema</span></button>
+            <a href="#telas" class="lp-btn lp-btn-outline" style="padding: 12px 24px; font-size: 13px;">Ver as telas</a>
+          </div>
+        </div>
+
+        <div>
+          <div class="showcase-browser-stage" id="galeria-telas">
+            <div class="showcase-main-viewport" id="showcase-main-viewport" title="Clique para ampliar">
+              <img src="/assets/imagens_projetos/umbrax/tela_01.webp" id="showcase-active-img" class="showcase-main-img" alt="Visão geral: desempenho das carteiras fora da amostra" width="1600" height="1000">
+            </div>
+            <div class="showcase-caption-bar">
+              <div class="showcase-caption-text">
+                <span class="showcase-caption-step" id="showcase-caption-step">01 · VISÃO GERAL</span>
+                <div class="showcase-caption-title" id="showcase-caption-title">Desempenho fora da amostra</div>
+                <div class="showcase-caption-desc" id="showcase-caption-desc">Sharpe, CAGR, volatilidade e máxima queda de cada carteira desde 2013, ao lado do Ibovespa e do S&amp;P 500.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="showcase-thumbs-grid">
+            <button class="showcase-thumb-btn active" data-img="/assets/imagens_projetos/umbrax/tela_01.webp" data-step="01 · VISÃO GERAL" data-title="Desempenho fora da amostra" data-desc="Sharpe, CAGR, volatilidade e máxima queda de cada carteira desde 2013, ao lado do Ibovespa e do S&amp;P 500." aria-label="Visão geral">
+              <div class="showcase-thumb-img-wrap"><img src="/assets/imagens_projetos/umbrax/tela_01.webp" alt="" loading="lazy"></div>
+              <div class="showcase-thumb-meta"><span class="showcase-thumb-tag">01</span><span class="showcase-thumb-label">Visão geral</span></div>
+            </button>
+            <button class="showcase-thumb-btn" data-img="/assets/imagens_projetos/umbrax/tela_02.webp" data-step="02 · CENÁRIOS" data-title="Laboratório de estresse" data-desc="As 7 carteiras sob 10 cenários (corte e alta de juros, dólar, recessão), com probabilidade e ranking em cada um." aria-label="Cenários">
+              <div class="showcase-thumb-img-wrap"><img src="/assets/imagens_projetos/umbrax/tela_02.webp" alt="" loading="lazy"></div>
+              <div class="showcase-thumb-meta"><span class="showcase-thumb-tag">02</span><span class="showcase-thumb-label">Cenários</span></div>
+            </button>
+            <button class="showcase-thumb-btn" data-img="/assets/imagens_projetos/umbrax/tela_03.webp" data-step="03 · RISCO" data-title="Risco por carteira" data-desc="Volatilidade, máxima queda, VaR 95%, correlação média, diversificação e beta, mais o drawdown ao longo do tempo." aria-label="Risco">
+              <div class="showcase-thumb-img-wrap"><img src="/assets/imagens_projetos/umbrax/tela_03.webp" alt="" loading="lazy"></div>
+              <div class="showcase-thumb-meta"><span class="showcase-thumb-tag">03</span><span class="showcase-thumb-label">Risco</span></div>
+            </button>
+            <button class="showcase-thumb-btn" data-img="/assets/imagens_projetos/umbrax/tela_04.webp" data-step="04 · MERCADO" data-title="Comparação de ativos" data-desc="Qualquer ação da B3 lado a lado: preço, Sharpe, CAGR, volatilidade e retorno acumulado." aria-label="Mercado">
+              <div class="showcase-thumb-img-wrap"><img src="/assets/imagens_projetos/umbrax/tela_04.webp" alt="" loading="lazy"></div>
+              <div class="showcase-thumb-meta"><span class="showcase-thumb-tag">04</span><span class="showcase-thumb-label">Mercado</span></div>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section style="margin-top: 56px;" id="telas">
+      <div style="text-align: center; max-width: 740px; margin: 0 auto 36px;">
+        <h2 style="font-family: var(--font-sans); font-size: clamp(24px, 3vw, 34px); font-weight: 800; color: #F8FAFC; margin: 10px 0;">O que cada tela faz</h2>
+      </div>
+
+      <div class="screen-story-grid">
+        <article class="screen-story-card">
+          <div class="screen-story-visual" data-zoom-img="/assets/imagens_projetos/umbrax/tela_01.webp" data-zoom-title="Visão geral: desempenho fora da amostra" title="Clique para ampliar">
+            <img src="/assets/imagens_projetos/umbrax/tela_01.webp" alt="Tabela de desempenho das carteiras fora da amostra" loading="lazy">
+          </div>
+          <div class="screen-story-copy">
+            <span class="screen-story-badge">01 · VISÃO GERAL</span>
+            <h3 class="screen-story-title">Resultado medido onde o modelo não treinou</h3>
+            <p class="screen-story-desc">
+              Cada carteira é escolhida com dados até uma data e avaliada depois dela. A tela mostra o desempenho desde 2013 e uma validação num período reservado (desde 10/2024), comparando a escolha com as alternativas que o próprio sistema descartou.
+            </p>
+            <ul class="screen-story-bullets">
+              <li><span class="screen-story-check">✓</span><span><strong>Métricas:</strong> Sharpe, CAGR, volatilidade, máxima queda e retorno total.</span></li>
+              <li><span class="screen-story-check">✓</span><span><strong>Referências:</strong> Ibovespa e S&amp;P 500 convertido para reais.</span></li>
+              <li><span class="screen-story-check">✓</span><span><strong>Resultado honesto:</strong> melhor Sharpe de 0,46 contra 0,09 do Ibovespa no período, sem esconder as carteiras que ficaram abaixo.</span></li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="screen-story-card reverse">
+          <div class="screen-story-visual" data-zoom-img="/assets/imagens_projetos/umbrax/tela_02.webp" data-zoom-title="Laboratório de estresse" title="Clique para ampliar">
+            <img src="/assets/imagens_projetos/umbrax/tela_02.webp" alt="Laboratório de estresse com 10 cenários" loading="lazy">
+          </div>
+          <div class="screen-story-copy">
+            <span class="screen-story-badge">02 · CENÁRIOS</span>
+            <h3 class="screen-story-title">Como cada carteira reage a choques</h3>
+            <p class="screen-story-desc">
+              Dez cenários macroeconômicos com probabilidade estimada para 1 ano: consenso de mercado, corte e alta da Selic, salto do dólar, recessão, entre outros. O efeito em cada ação depende de setor, endividamento, margem e dividendos tirados dos balanços.
+            </p>
+            <ul class="screen-story-bullets">
+              <li><span class="screen-story-check">✓</span><span><strong>Horizontes:</strong> 6 meses, 1 ano e 2 anos.</span></li>
+              <li><span class="screen-story-check">✓</span><span><strong>Ranking por cenário:</strong> carteira campeã e carteira mais sensível.</span></li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="screen-story-card">
+          <div class="screen-story-visual" data-zoom-img="/assets/imagens_projetos/umbrax/tela_03.webp" data-zoom-title="Risco por carteira" title="Clique para ampliar">
+            <img src="/assets/imagens_projetos/umbrax/tela_03.webp" alt="Tabela de risco por carteira e drawdown" loading="lazy">
+          </div>
+          <div class="screen-story-copy">
+            <span class="screen-story-badge">03 · RISCO</span>
+            <h3 class="screen-story-title">Risco lado a lado com o retorno</h3>
+            <p class="screen-story-desc">
+              Volatilidade anualizada, máxima queda, VaR 95%, correlação média, índice de diversificação e beta contra o Ibovespa, além do gráfico de drawdown de todas as carteiras.
+            </p>
+            <ul class="screen-story-bullets">
+              <li><span class="screen-story-check">✓</span><span><strong>Covariância estável:</strong> encolhimento de Ledoit-Wolf para os pesos não oscilarem demais.</span></li>
+              <li><span class="screen-story-check">✓</span><span><strong>Três modos:</strong> carteira otimizada, comparação e pesos iguais (1/N).</span></li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="screen-story-card reverse">
+          <div class="screen-story-visual" data-zoom-img="/assets/imagens_projetos/umbrax/tela_04.webp" data-zoom-title="Comparação de ativos" title="Clique para ampliar">
+            <img src="/assets/imagens_projetos/umbrax/tela_04.webp" alt="Comparação de ações da B3" loading="lazy">
+          </div>
+          <div class="screen-story-copy">
+            <span class="screen-story-badge">04 · MERCADO</span>
+            <h3 class="screen-story-title">Qualquer ação da B3 em segundos</h3>
+            <p class="screen-story-desc">
+              Digite os códigos e o painel mostra preço atual, Sharpe, CAGR, volatilidade, máxima queda e o retorno acumulado no período escolhido.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="engineering-grid" style="margin-top: 56px;">
+      <div class="eng-card">
+        <h3 class="eng-card-title">Por que construí</h3>
+        <p class="eng-card-text">
+          Queria testar, com dados reais, se as teorias de carteira que estudei funcionam na bolsa brasileira, e medir o risco de cada escolha em vez de olhar só o retorno.
+        </p>
+      </div>
+      <div class="eng-card">
+        <h3 class="eng-card-title">As 7 estratégias</h3>
+        <p class="eng-card-text">
+          Investidor defensivo de Graham, análise técnica (Murphy e Wilder), ciclo econômico (Investment Clock), Markowitz, All Weather de Dalio, dividendos de Geraldine Weiss e uma carteira multifator. Os pesos saem de máximo Sharpe, mínima variância, paridade de risco ou pesos iguais.
+        </p>
+      </div>
+      <div class="eng-card">
+        <h3 class="eng-card-title">O que aprendi</h3>
+        <p class="eng-card-text">
+          Resultado bonito dentro da amostra quase sempre cai fora dela. Por isso o painel separa os períodos e compara cada escolha com as alternativas, em vez de mostrar só o melhor número.
+        </p>
+      </div>
+    </section>
+
+    <section class="methodology-box" style="margin-top: 40px;">
+      <h2 style="font-size: 16px; font-weight: 600; color: var(--color-text-main); margin-bottom: 8px;">Como funciona por dentro</h2>
+      <p style="font-size: 13px; color: var(--color-text-muted); margin-bottom: 20px;">Do dado bruto à tela.</p>
+      <div class="block-diagram">
+        <div class="block-step">
+          <div class="block-step-num">01 · DADOS</div>
+          <h4 class="block-step-title">CVM e B3</h4>
+          <p class="block-step-desc">Demonstrações padronizadas (DFP/ITR) da CVM e séries de preço da B3.</p>
+        </div>
+        <div class="block-step">
+          <div class="block-step-num">02 · TRATAMENTO</div>
+          <h4 class="block-step-title">Pandas e NumPy</h4>
+          <p class="block-step-desc">Indicadores contábeis, retornos e covariâncias, com tratamento de dados faltantes.</p>
+        </div>
+        <div class="block-step">
+          <div class="block-step-num">03 · MODELOS</div>
+          <h4 class="block-step-title">SciPy e scikit-learn</h4>
+          <p class="block-step-desc">Seleção de ativos, otimização dos pesos, backtest, Monte Carlo e estresse.</p>
+        </div>
+        <div class="block-step">
+          <div class="block-step-num">04 · TELA</div>
+          <h4 class="block-step-title">Flask e Plotly</h4>
+          <p class="block-step-desc">Painel web com login, navegação rápida entre telas e gráficos interativos.</p>
+        </div>
+      </div>
+      <div class="methodology-footer-bar">
+        <div class="methodology-stack-wrapper">
+          <span class="methodology-stack-label">STACK:</span>
+          <span class="methodology-stack-items">Python · Pandas · NumPy · SciPy · scikit-learn · Flask · Plotly · pytest · Render</span>
+        </div>
+        <div style="display: flex; gap: 10px; flex-wrap: wrap; align-items: center;">
+          <button type="button" class="btn btn-primary methodology-stack-btn" data-launch-app="umbrax" style="background: rgba(16, 185, 129, 0.14); border-color: rgba(16, 185, 129, 0.45); color: #34D399;"><span>Abrir sistema</span></button>
+        </div>
+      </div>
+    </section>
+
+    <div class="integrity-box" style="margin-top: 36px;">
+      <div class="integrity-icon">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#38BDF8" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+      </div>
+      <p class="integrity-text">
+        <strong>Aviso:</strong> projeto de estudo, não é recomendação de investimento. Os números mudam conforme os dados são atualizados. O sistema tem login e roda no plano gratuito do Render (o primeiro acesso pode levar cerca de 1 minuto); para um usuário de demonstração, <a href="/contato?projeto=umbrax" style="color: #38BDF8;">fale comigo</a>.
+      </p>
+    </div>
+
+    <section class="executive-cta-card" style="margin-top: 48px;">
+      <h2 class="executive-cta-title">Veja também o ActuariaOS</h2>
+      <p class="executive-cta-desc">Sistema de cálculo atuarial com Vida, Não-Vida, Saúde, ERM e IFRS 17.</p>
+      <div class="executive-cta-btns">
+        <a href="/projetos/actuariaos" class="lp-btn lp-btn-solid" style="padding: 12px 28px; font-size: 13px;">Estudo de caso do ActuariaOS</a>
+        <a href="/projetos" class="lp-btn lp-btn-outline" style="padding: 12px 28px; font-size: 13px;">Voltar para projetos</a>
+      </div>
+    </section>
+  </main>
+
+  <div class="screenshot-lightbox-modal" id="screenshot-lightbox" role="dialog" aria-modal="true" aria-label="Imagem ampliada">
+    <div class="screenshot-lightbox-inner">
+      <div class="screenshot-lightbox-top">
+        <span id="lightbox-title">Imagem ampliada</span>
+        <button class="screenshot-lightbox-close" id="lightbox-close" aria-label="Fechar">FECHAR [ESC]</button>
+      </div>
+      <img src="" id="lightbox-img" class="screenshot-lightbox-img" alt="Tela ampliada">
+    </div>
+  </div>
+
+        <footer class="lp-footer site-footer">
+    <div class="home-stage site-footer-inner">
+      <span>CARLOS ALBERTO · CIÊNCIAS ATUARIAIS, RISCOS E FINANÇAS · BAYEUX - PB</span>
+      <nav class="site-footer-links" aria-label="Contato">
+        <a href="https://www.linkedin.com/in/carlosalbertogb" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/carloscj273" target="_blank" rel="noopener">GitHub</a>
+        <a href="mailto:carlos.alberto201437@gmail.com">E-mail</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="/app.js"></script>
+  <script src="/apps-launcher.js"></script>
+</body>
 </html>

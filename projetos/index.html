@@ -3,12 +3,25 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Projetos Aplicados | Gestão de Riscos, Auditoria e Otimização</title>
-  <meta name="description" content="Projetos de engenharia de software aplicada e automação corporativa de Carlos Alberto. Sistemas operacionais de alta disponibilidade em produção.">
+  <title>Projetos | Carlos Alberto</title>
+  <meta name="description" content="ActuariaOS e U.M.B.R.A.X.: sistemas de Ciências Atuariais e de risco de carteiras construídos por Carlos Alberto, com dados oficiais, testes automatizados e publicação na nuvem.">
+  <!-- compartilhamento -->
+  <link rel="canonical" href="https://carloscj273.github.io/projetos">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Carlos Alberto">
+  <meta property="og:title" content="Projetos | Carlos Alberto">
+  <meta property="og:description" content="ActuariaOS e U.M.B.R.A.X.: sistemas de Ciências Atuariais e de risco de carteiras construídos por Carlos Alberto, com dados oficiais, testes automatizados e publicação na nuvem.">
+  <meta property="og:url" content="https://carloscj273.github.io/projetos">
+  <meta property="og:image" content="https://carloscj273.github.io/assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- /compartilhamento -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700;1,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/styles.css?v=1793524012556">
+  <link rel="stylesheet" href="/styles.css?v=20261205">
 </head>
 <body class="lp-body">
 
@@ -17,149 +30,260 @@
       <a href="/" class="lp-brand-logo" aria-label="Carlos Alberto - Início">
         <span class="lp-brand-text">CARLOS ALBERTO</span>
       </a>
-      <nav class="lp-nav" aria-label="Navegação Principal">
-        <a href="/" class="lp-nav-link ">INÍCIO</a>
-
-        <a href="/projetos" class="lp-nav-link active">PROJETOS</a>
-
-        <!-- ABA TECNOLOGIAS (COM DROPDOWN) -->
+      <nav class="lp-nav" aria-label="Navegação principal">
+        <a href="/" class="lp-nav-link lp-nav-home">INÍCIO</a>
         <div class="nav-dropdown-wrapper">
-          <a href="/tecnologias" class="lp-nav-link has-dropdown ">
-            TECNOLOGIAS <span class="nav-chevron">▾</span>
-          </a>
-          <div class="nav-dropdown-menu nav-dropdown-projects" style="min-width: 360px;">
+          <a href="/projetos" class="lp-nav-link has-dropdown active">PROJETOS <span class="nav-chevron">▾</span></a>
+          <div class="nav-dropdown-menu nav-dropdown-projects">
             <div class="nav-projects-list">
-              <a href="/tecnologias/umbrax.html" class="nav-project-row">
+              <a href="/projetos/actuariaos" class="nav-project-row">
                 <div class="nav-proj-info">
-                  <span class="nav-proj-name">Dashboard do Mercado Financeiro</span>
-                  <span class="nav-proj-stack">Inteligência quantitativa, Markowitz e microdados CVM/B3</span>
+                  <span class="nav-proj-name">ActuariaOS</span>
+                  <span class="nav-proj-stack">Cálculo atuarial: Vida, Não-Vida, Saúde, ERM e IFRS 17</span>
+                </div>
+              </a>
+              <a href="/projetos/umbrax" class="nav-project-row">
+                <div class="nav-proj-info">
+                  <span class="nav-proj-name">U.M.B.R.A.X.</span>
+                  <span class="nav-proj-stack">Carteiras e risco na B3 com dados da CVM</span>
+                </div>
+              </a>
+              <a href="/projetos" class="nav-project-row">
+                <div class="nav-proj-info">
+                  <span class="nav-proj-name">Todos os projetos →</span>
                 </div>
               </a>
             </div>
-            </div>
+          </div>
         </div>
-
-        <a href="/sistemas" class="lp-nav-link">SISTEMAS</a>
-        <a href="/sobre" class="lp-nav-link ">SOBRE</a>
-        <a href="/contato" class="lp-nav-link ">CONTATO</a>
+        <a href="/sobre" class="lp-nav-link">SOBRE</a>
+        <a href="/contato" class="lp-nav-link">CONTATO</a>
       </nav>
     </div>
   </header>
 
   <main class="home-stage" style="padding-top: clamp(32px, 5vh, 52px); padding-bottom: 80px;">
     <div class="page-header" style="margin-bottom: 32px;">
-      <div class="page-tag">PROJETOS PRÓPRIOS &amp; LABORATÓRIO TÉCNICO</div>
-      <h1 class="page-title">Sistemas Próprios e Soluções em Construção</h1>
+      <div class="page-tag">PROJETOS</div>
+      <h1 class="page-title" style="margin-left: 0;">Sistemas que construí para aplicar atuária e finanças</h1>
       <p class="page-description" style="max-width: 780px;">
-        Espaço dedicado exclusivamente aos meus projetos autorais de engenharia financeira, modelagem atuarial e análise quantitativa de dados.
+        Dois projetos pessoais, feitos do zero e publicados na internet. Cada um junta a teoria da graduação com dados oficiais, testes automatizados e uma interface pensada para ser usada.
       </p>
     </div>
 
-    <section class="telemetry-bar" style="margin-bottom: 36px;">
-      <div class="telemetry-grid">
-        <div class="telemetry-kpi">
-          <span class="telemetry-kpi-label">SISTEMA ATIVO</span>
-          <span class="telemetry-kpi-value" style="color: #38BDF8;">U.M.B.R.A.X. Quant</span>
-        </div>
-        <div class="telemetry-kpi">
-          <span class="telemetry-kpi-label">BASE DE DADOS</span>
-          <span class="telemetry-kpi-value">CVM · B3 · Tesouro Direto</span>
-        </div>
-        <div class="telemetry-kpi">
-          <span class="telemetry-kpi-label">PRÓXIMOS PROJETOS</span>
-          <span class="telemetry-kpi-value" style="color: #34D399;">Novos Módulos em Curso</span>
-        </div>
-        <div class="telemetry-kpi">
-          <span class="telemetry-kpi-label">EXECUÇÃO INTEGRADA</span>
-          <span class="telemetry-kpi-value">Central /sistemas</span>
-        </div>
+    <div class="telemetry-overview-bar" aria-label="Resumo dos projetos" style="margin-bottom: 36px;">
+      <div class="telemetry-kpi">
+        <span class="telemetry-kpi-label">SISTEMAS NO AR</span>
+        <span class="telemetry-kpi-value">ActuariaOS · U.M.B.R.A.X.</span>
       </div>
-    </section>
+      <div class="telemetry-kpi">
+        <span class="telemetry-kpi-label">TESTES AUTOMATIZADOS</span>
+        <span class="telemetry-kpi-value">1.151 (pytest)</span>
+      </div>
+      <div class="telemetry-kpi">
+        <span class="telemetry-kpi-label">DADOS OFICIAIS</span>
+        <span class="telemetry-kpi-value">BCB · SUSEP · IBGE · CVM · B3</span>
+      </div>
+      <div class="telemetry-kpi">
+        <span class="telemetry-kpi-label">STACK</span>
+        <span class="telemetry-kpi-value">Python · FastAPI · Next.js · Flask</span>
+      </div>
+    </div>
 
     <section style="display: flex; flex-direction: column; gap: 32px;">
-      <article class="product-showcase-box" id="umbrax">
+      <article class="product-showcase-box" id="actuariaos">
         <div>
-          <h2 class="prod-title">U.M.B.R.A.X. · Dashboard do Mercado Financeiro</h2>
+          <h2 class="prod-title">ActuariaOS · Sistema integrado de Ciências Atuariais</h2>
           <p class="prod-lead">
-            Plataforma proprietária de inteligência quantitativa e gestão de risco de mercado. Integra séries históricas da B3 e microdados contábeis da CVM (DFP/ITR) para otimização de carteiras de Markowitz, simulações de Monte Carlo e auditoria estatística via Lei de Benford.
+            Plataforma de cálculo que cobre as principais áreas da atuária: Vida e Previdência, Seguros Gerais, Saúde Suplementar, Demografia e Seguridade, ERM/Solvência e Contabilidade (IFRS 17 e IAS 19). Os cálculos rodam numa API em Python; a tela envia as premissas e mostra o resultado com a memória de cálculo de cada indicador.
           </p>
           <div class="card-mini-pipeline" style="margin-bottom: 20px;">
-            <span>Dados CVM &amp; B3</span>
+            <span>Premissas</span>
             <span class="pipe-arrow">→</span>
-            <span>Markowitz &amp; Sharpe</span>
+            <span>API FastAPI</span>
             <span class="pipe-arrow">→</span>
-            <span>Monte Carlo VaR</span>
+            <span>Motores atuariais</span>
             <span class="pipe-arrow">→</span>
-            <span>Auditoria Benford</span>
+            <span>Tela, NTA e laudo em PDF</span>
+          </div>
+          <div class="prod-features-list">
+            <div class="prod-feature-item">
+              <svg class="prod-feature-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Vida: prêmios e reservas para até 4 vidas, comutação, Zillmer e provisões SUSEP</span>
+            </div>
+            <div class="prod-feature-item">
+              <svg class="prod-feature-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Não-Vida: IBNR por Chain-Ladder, Mack, Bornhuetter-Ferguson e Cape Cod, aceitando o triângulo do usuário</span>
+            </div>
+            <div class="prod-feature-item">
+              <svg class="prod-feature-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Saúde (ANS): preço por faixa etária (RN 563/2022), PEONA e remissão</span>
+            </div>
+            <div class="prod-feature-item">
+              <svg class="prod-feature-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Selic, IPCA e curva de juros buscados na hora no Banco Central e na SUSEP</span>
+            </div>
           </div>
           <div class="prod-actions" style="flex-wrap: wrap;">
-            <a href="/tecnologias/umbrax.html" class="lp-btn lp-btn-solid" style="padding: 10px 20px; font-size: 12px;">
-              Explorar Arquitetura &amp; Telas
-            </a>
-            <button type="button" class="lp-btn lp-btn-outline" data-launch-app="umbrax" style="padding: 10px 18px; font-size: 12px; border-color: rgba(16, 185, 129, 0.55); color: #34D399;">
-              Executar Sistema
-            </button>
-            <a href="/sistemas" class="lp-btn lp-btn-outline" style="padding: 10px 20px; font-size: 12px;">
-              Abrir Central de Sistemas
-            </a>
+            <a href="/projetos/actuariaos" class="lp-btn lp-btn-solid" style="padding: 10px 20px; font-size: 12px;">Ver estudo de caso</a>
+            <button type="button" class="lp-btn lp-btn-outline" data-launch-app="sistema-atuarial" style="padding: 10px 18px; font-size: 12px; border-color: rgba(16, 185, 129, 0.55); color: #34D399;"><span>Abrir sistema</span></button>
           </div>
         </div>
 
         <div class="prod-side-panel">
-          <div style="font-family: var(--font-mono); font-size: 11px; font-weight: 700; color: #38BDF8; letter-spacing: 0.05em; border-bottom: 1px solid rgba(51, 65, 85, 0.4); padding-bottom: 8px;">
-            FICHA TÉCNICA
-          </div>
+          <div style="font-family: var(--font-mono); font-size: 11px; font-weight: 700; color: #38BDF8; letter-spacing: 0.05em; border-bottom: 1px solid rgba(51, 65, 85, 0.4); padding-bottom: 8px;">FICHA TÉCNICA</div>
           <div class="prod-spec-row">
             <span class="prod-spec-label">STACK</span>
-            <span class="prod-spec-val">Python · Flask · NumPy · SciPy</span>
+            <span class="prod-spec-val">Python · FastAPI · Next.js · TypeScript</span>
           </div>
           <div class="prod-spec-row">
-            <span class="prod-spec-label">DESEMPENHO</span>
-            <span class="prod-spec-val" style="color: #34D399;">Sharpe 3.05 vs 0.45 IBOV</span>
+            <span class="prod-spec-label">MÓDULOS</span>
+            <span class="prod-spec-val">9 áreas da atuária</span>
           </div>
           <div class="prod-spec-row">
-            <span class="prod-spec-label">COBERTURA</span>
-            <span class="prod-spec-val">250+ Ativos B3 &amp; CVM</span>
+            <span class="prod-spec-label">TESTES</span>
+            <span class="prod-spec-val" style="color: #34D399;">1.093 (pytest) + CI</span>
+          </div>
+          <div class="prod-spec-row">
+            <span class="prod-spec-label">DADOS</span>
+            <span class="prod-spec-val">BCB · SUSEP · IBGE</span>
           </div>
           <div class="prod-thumb-preview-box">
-            <a href="/tecnologias/umbrax.html" aria-label="Abrir U.M.B.R.A.X.">
-              <img src="/assets/imagens_projetos/umbrax/preview.png" alt="Preview U.M.B.R.A.X." class="prod-thumb-preview-img" loading="lazy">
+            <a href="/projetos/actuariaos" aria-label="Estudo de caso do ActuariaOS">
+              <img src="/assets/imagens_projetos/actuariaos/preview.webp" alt="Tela de Vida e Previdência do ActuariaOS" class="prod-thumb-preview-img" loading="lazy" width="800" height="500">
             </a>
           </div>
         </div>
       </article>
 
-      <section class="process-section" style="padding: 32px 36px;">
-        <div class="callout-grid">
-          <div class="callout-content" style="max-width: 100%;">
-            <h3 class="callout-title" style="font-size: 22px; margin-bottom: 10px;">
-              Novos Projetos Próprios em Desenvolvimento
-            </h3>
-            <p class="callout-text" style="font-size: 14px; line-height: 1.6; margin-bottom: 20px; max-width: 100%;">
-              Esta vitrine está sendo preparada para receber novas aplicações autorais focadas em <strong>ciências atuariais</strong>, <strong>gestão de riscos</strong>, <strong>auditoria automatizada</strong> e <strong>finanças quantitativas</strong>.
-            </p>
-            <div class="callout-actions" style="display: flex; gap: 12px; flex-wrap: wrap;">
-              <a href="/contato" class="lp-btn lp-btn-solid" style="padding: 10px 22px; font-size: 12px;">
-                Entrar em Contato
-              </a>
-              <a href="/sobre" class="lp-btn lp-btn-outline" style="padding: 10px 22px; font-size: 12px;">
-                Ver Trajetória e Formação
-              </a>
+      <article class="product-showcase-box" id="umbrax">
+        <div>
+          <h2 class="prod-title">U.M.B.R.A.X. · Carteiras e risco na bolsa brasileira</h2>
+          <p class="prod-lead">
+            Painel que junta balanços da CVM e cotações da B3 para montar e testar carteiras de ações. Compara 7 estratégias de investimento com o Ibovespa e o S&amp;P 500, mede o risco de cada uma e as submete a 10 cenários macroeconômicos.
+          </p>
+          <div class="card-mini-pipeline" style="margin-bottom: 20px;">
+            <span>Dados CVM e B3</span>
+            <span class="pipe-arrow">→</span>
+            <span>Indicadores</span>
+            <span class="pipe-arrow">→</span>
+            <span>7 estratégias</span>
+            <span class="pipe-arrow">→</span>
+            <span>Backtest e estresse</span>
+          </div>
+          <div class="prod-features-list">
+            <div class="prod-feature-item">
+              <svg class="prod-feature-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Estratégias inspiradas em Graham, Markowitz, Dalio, Weiss e análise técnica</span>
+            </div>
+            <div class="prod-feature-item">
+              <svg class="prod-feature-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Backtest fora da amostra desde 2013 e validação num período reservado (holdout)</span>
+            </div>
+            <div class="prod-feature-item">
+              <svg class="prod-feature-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Risco por carteira: volatilidade, VaR 95%, máxima queda, correlação e beta</span>
+            </div>
+            <div class="prod-feature-item">
+              <svg class="prod-feature-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Comparador de empresas com demonstrações e indicadores da CVM</span>
             </div>
           </div>
+          <div class="prod-actions" style="flex-wrap: wrap;">
+            <a href="/projetos/umbrax" class="lp-btn lp-btn-solid" style="padding: 10px 20px; font-size: 12px;">Ver estudo de caso</a>
+            <button type="button" class="lp-btn lp-btn-outline" data-launch-app="umbrax" style="padding: 10px 18px; font-size: 12px; border-color: rgba(16, 185, 129, 0.55); color: #34D399;"><span>Abrir sistema</span></button>
+          </div>
         </div>
-      </section>
+
+        <div class="prod-side-panel">
+          <div style="font-family: var(--font-mono); font-size: 11px; font-weight: 700; color: #38BDF8; letter-spacing: 0.05em; border-bottom: 1px solid rgba(51, 65, 85, 0.4); padding-bottom: 8px;">FICHA TÉCNICA</div>
+          <div class="prod-spec-row">
+            <span class="prod-spec-label">STACK</span>
+            <span class="prod-spec-val">Python · Flask · Pandas · SciPy · Plotly</span>
+          </div>
+          <div class="prod-spec-row">
+            <span class="prod-spec-label">DADOS</span>
+            <span class="prod-spec-val">CVM (DFP/ITR) · B3</span>
+          </div>
+          <div class="prod-spec-row">
+            <span class="prod-spec-label">FORA DA AMOSTRA</span>
+            <span class="prod-spec-val" style="color: #34D399;">Melhor Sharpe 0,46 · Ibovespa 0,09</span>
+          </div>
+          <div class="prod-spec-row">
+            <span class="prod-spec-label">TESTES</span>
+            <span class="prod-spec-val">58 (pytest)</span>
+          </div>
+          <div class="prod-thumb-preview-box">
+            <a href="/projetos/umbrax" aria-label="Estudo de caso do U.M.B.R.A.X.">
+              <img src="/assets/imagens_projetos/umbrax/preview.webp" alt="Visão geral das carteiras no U.M.B.R.A.X." class="prod-thumb-preview-img" loading="lazy" width="800" height="500">
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <div class="integrity-box">
+        <div class="integrity-icon">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#38BDF8" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+        </div>
+        <p class="integrity-text">
+          <strong>Como acessar:</strong> os dois sistemas rodam no plano gratuito do Render. Se estiverem parados, o primeiro acesso leva cerca de 1 minuto. O acesso tem login; para receber um usuário de demonstração, <a href="/contato" style="color: #38BDF8;">fale comigo</a>.
+        </p>
+      </div>
+    </section>
+
+    <section style="margin-top: 56px;">
+      <div style="margin-bottom: 24px; text-align: center;">
+        <h2 style="font-size: 26px; color: #F8FAFC; margin: 0 0 8px;">O que esses projetos mostram</h2>
+        <p style="color: #94A3B8; font-size: 14px; max-width: 680px; margin: 0 auto;">O que precisei aprender e aplicar para tirar os dois do papel.</p>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px;">
+        <div class="tech-pillar-card">
+          <div class="tech-pillar-tag">01 · MODELAGEM ATUARIAL</div>
+          <h3 class="tech-pillar-title">Teoria que vira cálculo</h3>
+          <p class="tech-pillar-desc">Tábuas de mortalidade, comutação, reservas, IBNR, PEONA e IFRS 17 implementados a partir da teoria e conferidos por testes.</p>
+        </div>
+        <div class="tech-pillar-card">
+          <div class="tech-pillar-tag">02 · RISCO E CARTEIRAS</div>
+          <h3 class="tech-pillar-title">Resultado que se sustenta</h3>
+          <p class="tech-pillar-desc">Otimização de carteiras, VaR, drawdown, estresse e validação fora da amostra, para não confiar em resultado sobreajustado.</p>
+        </div>
+        <div class="tech-pillar-card">
+          <div class="tech-pillar-tag">03 · DADOS OFICIAIS</div>
+          <h3 class="tech-pillar-title">Fontes públicas reais</h3>
+          <p class="tech-pillar-desc">Integração com Banco Central, SUSEP, IBGE, CVM e B3, tratando dados faltantes e fontes fora do ar.</p>
+        </div>
+        <div class="tech-pillar-card">
+          <div class="tech-pillar-tag">04 · SOFTWARE</div>
+          <h3 class="tech-pillar-title">Do código ao ar</h3>
+          <p class="tech-pillar-desc">API com chave de acesso, login, testes automatizados, integração contínua e publicação na nuvem.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="process-section" style="margin-top: 56px; padding: 32px 36px;">
+      <div class="callout-grid">
+        <div class="callout-content" style="max-width: 100%;">
+          <h3 class="callout-title" style="font-size: 22px; margin-bottom: 10px;">Quer ver os sistemas funcionando?</h3>
+          <p class="callout-text" style="font-size: 14px; line-height: 1.6; margin-bottom: 20px; max-width: 100%;">
+            Posso apresentar os dois numa conversa rápida e explicar as escolhas de modelagem.
+          </p>
+          <div class="callout-actions" style="display: flex; gap: 12px; flex-wrap: wrap;">
+            <a href="/contato" class="lp-btn lp-btn-solid" style="padding: 10px 22px; font-size: 12px;">Entrar em contato</a>
+            <a href="/sobre" class="lp-btn lp-btn-outline" style="padding: 10px 22px; font-size: 12px;">Ver trajetória</a>
+          </div>
+        </div>
+      </div>
     </section>
   </main>
 
-  <footer class="lp-footer" style="padding: 24px 0 20px; border-top: 1px solid rgba(51, 65, 85, 0.45); background-color: #05070E !important; background: #05070E !important; position: relative !important; z-index: 10 !important; opacity: 1 !important;">
-    <div class="home-stage" style="display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center;">
-      <div style="font-family: var(--font-mono); font-size: 11px; color: #94A3B8; display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; align-items: center;">
-        <span>CARLOS ALBERTO | RISCOS, AUDITORIA EMPRESARIAL E FINANÇAS</span>
-        <span style="color: #334155;">|</span>
-        <span>Brasil · Bayeux - PB</span>
-        
-      </div>
+        <footer class="lp-footer site-footer">
+    <div class="home-stage site-footer-inner">
+      <span>CARLOS ALBERTO · CIÊNCIAS ATUARIAIS, RISCOS E FINANÇAS · BAYEUX - PB</span>
+      <nav class="site-footer-links" aria-label="Contato">
+        <a href="https://www.linkedin.com/in/carlosalbertogb" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/carloscj273" target="_blank" rel="noopener">GitHub</a>
+        <a href="mailto:carlos.alberto201437@gmail.com">E-mail</a>
+      </nav>
     </div>
   </footer>
 

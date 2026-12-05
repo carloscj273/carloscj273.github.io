@@ -11,7 +11,7 @@
     "category": "Finanças Quantitativas",
     "description": "Plataforma quantitativa que consolida dados CVM, cotações da B3 e otimiza carteiras eficientes pela teoria de Markowitz.",
     "runtime": "Python / Flask",
-    "studyUrl": "/tecnologias/umbrax.html",
+    "studyUrl": "/projetos/umbrax",
     "url": "https://umbrax-ql7x.onrender.com/"
   },
   {
@@ -21,7 +21,7 @@
     "category": "Ciências Atuariais",
     "description": "Plataforma atuarial com motores de Vida, Não-Vida, Saúde, Demografia, ERM e Contabilidade (API FastAPI + interface Next.js).",
     "runtime": "FastAPI + Next.js",
-    "studyUrl": "/projetos",
+    "studyUrl": "/projetos/actuariaos",
     "url": "https://atuaria-web.onrender.com/"
   }
 ];

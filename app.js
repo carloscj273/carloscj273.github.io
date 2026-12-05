@@ -1065,8 +1065,12 @@ function initContactForm() {
   if (projeto || tipo === 'validacao') {
     const templates = {
       'umbrax': {
-        subject: 'Validação Técnica de Código — Dashboard do Mercado Financeiro (B3 / CVM)',
-        msg: 'Olá Carlos,\n\nGostaria de solicitar uma sessão técnica de validação de código e arquitetura do projeto U.M.B.R.A.X. (Análise Quantitativa e Otimização B3).\n\nNossos principais pontos de interesse para avaliação:\n• Ingestão e tratamento dos demonstrativos contábeis oficiais da CVM (DFP/FCA)\n• Lógica de auditoria e cálculo automatizado dos múltiplos fundamentalistas\n• Modelagem matemática e algoritmo de otimização pela Teoria de Markowitz\n• Práticas de código limpo, testes e estabilidade em produção\n\nFico no aguardo do seu retorno para alinharmos um horário para a sessão técnica.\n\nAtenciosamente,'
+        subject: 'Acesso de demonstração — U.M.B.R.A.X.',
+        msg: 'Olá Carlos,\n\nVi o U.M.B.R.A.X. no seu portfólio e gostaria de um acesso de demonstração.\n\n'
+      },
+      'actuariaos': {
+        subject: 'Acesso de demonstração — ActuariaOS',
+        msg: 'Olá Carlos,\n\nVi o ActuariaOS no seu portfólio e gostaria de um acesso de demonstração.\n\n'
       },
       'emissor-de-nf': {
         subject: 'Validação Técnica de Código — Sistema de Emissão de Nota (NFS-e / RPA)',

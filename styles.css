@@ -6704,3 +6704,104 @@ body,
   margin: 0;
   display: block;
 }
+
+/* ==========================================================================
+   RODAPÉ, DESTAQUES EM 2 COLUNAS E MENU NO CELULAR (dez/2026)
+   ========================================================================== */
+.site-footer {
+  padding: 24px 0 20px;
+  border-top: 1px solid rgba(51, 65, 85, 0.45);
+  background: #05070E;
+  position: relative;
+  z-index: 10;
+}
+
+.site-footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px 24px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: #94A3B8;
+}
+
+.site-footer-links {
+  display: flex;
+  gap: 18px;
+}
+
+.site-footer-links a {
+  color: #CBD5E1;
+  text-decoration: none;
+}
+
+.site-footer-links a:hover {
+  color: var(--lp-accent);
+}
+
+@media (min-width: 1025px) {
+  .lp-featured-grid-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  /* A marca já leva ao início: sobra espaço para o menu numa linha só */
+  .lp-nav-home {
+    display: none;
+  }
+  .lp-nav {
+    gap: 14px;
+  }
+  .nav-dropdown-menu {
+    position: fixed;
+    top: 56px;
+    left: 12px;
+    right: 12px;
+    min-width: 0;
+  }
+  .site-footer-inner {
+    justify-content: center;
+    text-align: center;
+  }
+}
+
+.case-breadcrumb {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #64748B;
+  margin-bottom: 12px;
+}
+
+.case-breadcrumb a {
+  color: #38BDF8;
+  text-decoration: none;
+}
+
+@media (max-width: 680px) {
+  /* Itens nowrap esticavam a coluna além da tela e o texto era cortado */
+  .product-showcase-box > *,
+  .methodology-footer-bar > * {
+    min-width: 0;
+  }
+  .card-mini-pipeline {
+    flex-wrap: wrap;
+    white-space: normal;
+  }
+  .methodology-footer-bar {
+    flex-direction: column;
+    align-items: flex-start !important; /* regras base usam !important */
+  }
+  .methodology-stack-wrapper {
+    flex-wrap: wrap !important;
+    white-space: normal !important;
+  }
+  .methodology-stack-items {
+    white-space: normal !important; /* a regra base usa nowrap !important */
+    flex-shrink: 1 !important;
+  }
+}
