@@ -6805,3 +6805,53 @@ body,
     flex-shrink: 1 !important;
   }
 }
+
+/* Sobre: cards de pesquisa/universidade e lista de certificações */
+.about-cards-grid-3 {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  margin-bottom: 0;
+}
+
+.about-cert-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 12px;
+}
+
+.about-cert {
+  background: #0D1527;
+  border: 1px solid rgba(56, 189, 248, 0.22);
+  border-radius: 6px;
+  padding: 14px 18px;
+}
+
+.about-cert-name {
+  font-size: 14px;
+  font-weight: 700;
+  color: #F1F5F9;
+  line-height: 1.4;
+}
+
+.about-cert-meta {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: #38BDF8;
+  margin-top: 4px;
+}
+
+/* Selo de status para projetos ainda em construção */
+.dev-badge {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #FBBF24;
+  background: rgba(251, 191, 36, 0.1);
+  border: 1px solid rgba(251, 191, 36, 0.4);
+  border-radius: 4px;
+  padding: 3px 8px;
+  margin-bottom: 10px;
+  align-self: flex-start; /* não esticar em containers flex */
+}
