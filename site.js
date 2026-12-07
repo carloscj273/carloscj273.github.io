@@ -71,7 +71,9 @@
     news.forEach(function (n, i) {
       var o = a.childNodes[i];
       if (!o) { a.appendChild(n); return; }
-      if (o.nodeType !== n.nodeType || o.nodeName !== n.nodeName || o.namespaceURI !== n.namespaceURI) { a.replaceChild(n, o); return; }
+      // data-key diferente = outro conteúdo: recria o nó para as animações começarem do zero
+      if (o.nodeType !== n.nodeType || o.nodeName !== n.nodeName || o.namespaceURI !== n.namespaceURI ||
+          (n.nodeType === 1 && o.getAttribute('data-key') !== n.getAttribute('data-key'))) { a.replaceChild(n, o); return; }
       if (n.nodeType === 3) { if (o.data !== n.data) o.data = n.data; return; }
       if (n.nodeType !== 1) return;
       Array.prototype.slice.call(o.attributes).forEach(function (at) { if (!n.hasAttribute(at.name)) o.removeAttribute(at.name); });
