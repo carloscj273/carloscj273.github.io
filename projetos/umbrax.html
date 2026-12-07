@@ -17,289 +17,328 @@
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <!-- /compartilhamento -->
   <meta name="robots" content="index, follow">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700;1,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/styles.css?v=20261205c">
+  <link href="https://fonts.googleapis.com/css2?family=PT+Sans+Narrow:wght@400;700&amp;family=PT+Sans:wght@400;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:#774E2B;text-decoration:none}a:hover{text-decoration:underline}
+.w{max-width:1200px;margin:0 auto;padding:0 40px;box-sizing:border-box}
+.d{font-family:'PT Sans Narrow',sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.01em;line-height:1}
+.h2{margin:0;font-family:'PT Sans Narrow',sans-serif;font-weight:700;text-transform:uppercase;font-size:40px;line-height:1;color:#261D19;letter-spacing:.01em}
+.sub{margin:10px 0 0;font-size:16px;color:#675C54;max-width:640px}
+.sec{padding-top:88px;padding-bottom:88px}
+.btn{display:inline-block;font-size:15px;font-weight:600;border-radius:4px;padding:12px 22px;text-decoration:none!important}
+.bp{background:#D6A877;color:#261D19}
+.bn{background:#261D19;color:#FFFFFF}
+.bo{border:1px solid #D8CFC6;color:#261D19}
+.bod{border:1px solid #5A4F47;color:#FFFFFF}
+.card{background:#FFFFFF;border:1px solid #E7E0D8;border-radius:6px;box-sizing:border-box;min-width:0;overflow:hidden}
+.cat{font-size:13px;font-weight:600;color:#774E2B}
+.dev{font-size:13px;font-weight:600;color:#B45309}.ok{font-size:13px;font-weight:600;color:#047857}
+.meta{font-size:14px;color:#675C54}
+.ph{color:#B45309}
+.band{background:#F4EFEA;border-bottom:1px solid #E7E0D8}
+.lb{display:block;font-size:14px;font-weight:600;color:#261D19;margin-bottom:6px}
+.fld{width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #D8CFC6;border-radius:4px;padding:11px 12px;color:#261D19;font:15px 'PT Sans',sans-serif}
+.toc a{display:block;padding:7px 0 7px 14px;font-size:14px;color:#5A4F47;border-left:2px solid #E7E0D8}
+.s3{padding-top:44px}
+.s3 h2{margin:0 0 12px;font-size:24px;font-weight:600;color:#261D19;letter-spacing:-.01em}
+.s3 p{margin:0 0 14px}
+</style>
+<style>
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@keyframes grow{from{width:0}}
+@keyframes swap{from{opacity:.35}to{opacity:1}}
+.band h1,.band h1 + p{animation:rise .6s cubic-bezier(.2,.7,.2,1) both}
+.band h1 + p{animation-delay:.12s}
+header nav a:not(.btn){transition:color .15s,box-shadow .15s}
+header nav a:not(.btn):hover{color:#FFFFFF !important;text-decoration:none}
+.btn{transition:transform .15s,background-color .15s,border-color .15s,color .15s}
+.btn:hover{transform:translateY(-1px)}
+.bo:hover{border-color:#261D19}
+.bod:hover{border-color:#D8CFC6}
+</style>
+<style>
+@keyframes fline{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes fpop{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.fl{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));position:relative}
+.fl:before{content:"";position:absolute;top:17px;left:18px;right:12.5%;border-top:2px solid #D6A877;transform-origin:left;animation:fline 1.8s cubic-bezier(.4,0,.2,1) .2s both}
+.fl li{position:relative;padding-right:20px;animation:fpop .5s ease-out both;animation-delay:var(--d)}
+.fl .n{display:flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%;background:#261D19;color:#FFFFFF;font-family:'PT Sans Narrow',sans-serif;font-weight:700;font-size:18px;position:relative;transition:background .2s,transform .2s}
+.fl li:hover .n{background:#8E5F36;transform:scale(1.1)}
+.fl b{display:block;margin-top:14px;font-size:16px;color:#261D19}
+.fl .x{display:block;margin-top:4px;font-size:14px;line-height:1.5;color:#5A4F47}
+.md{margin:20px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:40px;border-top:2px solid #261D19}
+.md > div{display:flex;flex-direction:column;gap:2px;padding:14px 0 14px 12px;border-bottom:1px solid #E7E0D8;box-shadow:inset 0 0 0 #8E5F36;transition:box-shadow .2s,background .2s}
+.md > div:hover{box-shadow:inset 3px 0 0 #8E5F36;background:#F7F3EE}
+.md dt{font-weight:600;color:#261D19;font-size:16px}
+.md dt span{font-family:'PT Sans Narrow',sans-serif;font-weight:600;color:#A89C92;margin-right:10px}
+.md dd{margin:0;font-size:14px;color:#5A4F47}
+.md dd.ph{color:#B45309}
+.rs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:16px}
+.rs > div{padding:4px 20px;border-left:3px solid #E7E0D8;animation:fpop .5s ease-out both}
+.rs > div:first-child{border-left-color:#D6A877}
+.rs > div:nth-child(2){animation-delay:.12s}.rs > div:nth-child(3){animation-delay:.24s}
+.rs .d{font-size:48px;color:#261D19}
+main figure img{transition:transform .3s,box-shadow .3s}
+main figure:hover img{transform:translateY(-2px);box-shadow:0 18px 30px -20px rgba(38,29,25,.45)}
+</style>
+<style>
+.sh{padding:22px 24px;border:1px solid #E7E0D8;border-radius:6px;margin-top:16px}
+.sh-t{font-size:14px;font-weight:600;color:#261D19;margin-bottom:14px}
+.sh-r{display:flex;align-items:center;gap:16px;padding:8px 0;font-size:15px}
+.sh-r > span:first-child{flex:0 0 90px;color:#5A4F47}
+.sh-b{flex:1;height:14px;background:#F0EBE5;border-radius:2px;overflow:hidden}
+.sh-b i{display:block;height:100%;animation:grow 1.4s cubic-bezier(.2,.7,.2,1) .4s both}
+.sh-r b{flex:0 0 48px;text-align:right;font-family:'PT Sans Narrow',sans-serif;font-size:24px;color:#261D19}
+</style>
+<style>
+.lgh{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;aspect-ratio:21/8;padding:24px;border-radius:8px;text-align:center}
+.lgh img{width:132px;height:132px;object-fit:contain;animation:lgi .7s cubic-bezier(.2,.7,.2,1) both}
+.lgh .lw{font-size:40px;line-height:1;color:#FFFFFF;animation:lgi .7s .12s cubic-bezier(.2,.7,.2,1) both}
+.lgh .lt{font-size:14px;color:#A89C92;animation:lgi .7s .2s cubic-bezier(.2,.7,.2,1) both}
+.lgh .lt.ph{color:#F59E0B}
+@keyframes lgi{from{opacity:0;transform:translateY(8px) scale(.96)}to{opacity:1;transform:none}}
+.rs{border-top:1px solid #E7E0D8;border-bottom:1px solid #E7E0D8}
+.rs > div,.rs > div:first-child{padding:18px 10px;border-left:0;text-align:center}
+.rs > div + div{border-left:1px solid #E7E0D8}
+.md > div{padding-left:0;box-shadow:none;transition:background .2s,padding .2s}
+.md > div:hover{box-shadow:none;background:#F7F3EE;padding-left:10px}
+.tg{display:grid;gap:20px}
+.tgi{display:block;padding:0;border:1px solid #E7E0D8;border-radius:6px;overflow:hidden;background:none;cursor:zoom-in;transition:transform .25s,box-shadow .25s}
+.tgi:hover{transform:translateY(-2px);box-shadow:0 16px 32px -16px rgba(38,29,25,.35)}
+.tgi[aria-expanded="true"]{outline:2px solid #8E5F36;outline-offset:2px}
+.tgi img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top left}
+.tgz{position:relative;margin:20px 0 0;animation:tgz .35s ease both}
+.tgz img{display:block;width:100%;border:1px solid #E7E0D8;border-radius:6px;cursor:zoom-out}
+.tgx{position:absolute;top:12px;right:12px;display:grid;place-items:center;width:36px;height:36px;border:0;border-radius:50%;background:#261D19;color:#FFFFFF;font-size:20px;line-height:1;cursor:pointer}
+@keyframes tgz{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.lgh img,.lgh .lw,.lgh .lt,.tgz{animation:none}.tgi{transition:none}}
+@media (max-width:900px){.tg{grid-template-columns:1fr!important}.rs{grid-template-columns:1fr}.rs > div + div{border-left:0;border-top:1px solid #E7E0D8}}
+</style>
+<style>
+.md dt em{margin-left:10px;font-style:normal;font-weight:500;font-size:14px;color:#675C54}
+.md dd{line-height:1.5}
+</style>
+<style>
+.wk{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:64px;align-items:start;padding-top:56px;padding-bottom:96px}
+.wa{min-width:0;font-size:17px;line-height:1.75;color:#4A3E36}
+.wa p{margin:0 0 18px}
+.wa .wl{font-size:19px;line-height:1.7;color:#261D19}
+.wa b{color:#261D19;font-weight:600}
+.wa h2{margin:56px 0 18px;padding-bottom:10px;border-bottom:1px solid #E7E0D8;font-size:28px;line-height:1.2;color:#261D19}
+.wu{margin:0 0 24px;padding-left:20px}
+.wu li{margin:0 0 10px;padding-left:4px}
+.wu li::marker{color:#8E5F36}
+.dg{margin:28px 0;padding:24px;background:#F7F3EE;border-radius:8px}
+.dg figcaption,.wg figcaption{margin-top:14px;font-size:13px;line-height:1.5;color:#675C54}
+.dg svg{display:block;width:100%;height:auto;overflow:visible}
+.dg svg .t1{font-family:'PT Sans Narrow',sans-serif;font-weight:700;font-size:16px;letter-spacing:.03em}
+.dg svg .t2{font-family:'PT Sans',sans-serif;font-size:12px}
+.pp{display:flex;align-items:stretch}
+.pn{flex:1 1 0;min-width:0;display:flex;flex-direction:column;gap:4px;padding:12px;background:#FFFFFF;border:1px solid #D8CFC6;border-radius:6px}
+.pn b{font-family:'PT Sans Narrow',sans-serif;font-weight:700;font-size:16px;letter-spacing:.03em;color:#261D19}
+.pn span{font-size:12px;line-height:1.4;color:#5A4F47}
+.pn.ps{background:transparent;border-style:dashed}
+.pn.pk{background:#261D19;border-color:#261D19}
+.pn.pk b{color:#FFFFFF}.pn.pk span{color:#A89C92}
+.pa{position:relative;flex:0 0 22px;align-self:center;height:2px;background:#A89C92}
+.pa:after{content:"";position:absolute;right:-1px;top:-4px;border-left:7px solid #A89C92;border-top:5px solid transparent;border-bottom:5px solid transparent}
+.pp2{display:flex;justify-content:center;margin-top:16px}
+.pn.px{flex:0 0 auto;max-width:300px;border-style:dashed;text-align:center}
+.lg{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:12px;font-size:13px;color:#5A4F47}
+.lg span{display:inline-flex;align-items:center;gap:8px}
+.lg i{display:block;width:18px;height:10px;border-radius:2px}
+.wgl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 20px;margin-top:24px}
+.wg{margin:0}
+.wcta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 24px;margin-top:56px;padding:28px 0;border-top:1px solid #E7E0D8;border-bottom:1px solid #E7E0D8}
+.wcta p{margin:0;font-size:20px;font-weight:600;color:#261D19}
+.wbt{display:flex;flex-wrap:wrap;gap:12px}
+.wbt .bo{background:#FFFFFF}
+.wnx{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;margin-top:28px;font-weight:600}
+.ib{position:sticky;top:24px;overflow:hidden;background:#FFFFFF;border:1px solid #E7E0D8;border-radius:8px;font-size:14px}
+.ibl{display:flex;flex-direction:column;align-items:center;gap:10px;padding:28px 20px 24px;background:#000000;text-align:center}
+.ibl img{width:96px;height:96px;object-fit:contain}
+.ibl .d{font-size:26px;line-height:1;letter-spacing:.18em;color:#FFFFFF}
+.ibl small{font-size:12px;line-height:1.4;color:#A89C92}
+.ibk{padding:18px 20px;border-bottom:1px solid #E7E0D8}
+.ibh{margin-bottom:10px;font-size:13px;font-weight:600;color:#261D19}
+.ibr{display:grid;grid-template-columns:72px minmax(0,1fr) 40px;align-items:center;gap:10px;margin-top:6px;font-size:13px;color:#5A4F47}
+.ibb{height:8px;background:#F0EBE5;border-radius:2px;overflow:hidden}
+.ibb i{display:block;height:100%;background:#8E5F36;transform-origin:left;animation:ibg 1s .3s cubic-bezier(.2,.7,.2,1) both}
+@keyframes ibg{from{transform:scaleX(0)}to{transform:none}}
+.ibr b{font-size:22px;line-height:1;text-align:right;color:#261D19}
+.ibk p{margin:12px 0 0;font-size:13px;color:#675C54}
+.ibs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-bottom:1px solid #E7E0D8}
+.ibs div{display:flex;flex-direction:column;align-items:center;padding:14px 4px}
+.ibs div+div{border-left:1px solid #E7E0D8}
+.ibs b{font-size:28px;line-height:1;color:#261D19}
+.ibs span{margin-top:4px;font-size:12px;color:#675C54}
+.ibt{margin:0}
+.ibt div{display:grid;grid-template-columns:92px minmax(0,1fr);gap:10px;padding:10px 20px}
+.ibt div+div{border-top:1px solid #F0EBE5}
+.ibt dt{color:#675C54}
+.ibt dd{margin:0;color:#261D19}
+@media (prefers-reduced-motion:reduce){.ibb i{animation:none}}
+@media (max-width:1000px){.wk{grid-template-columns:1fr}.ib{position:static;order:-1}.pp{flex-direction:column}.pa{width:2px;height:18px;flex-basis:18px}.wgl{grid-template-columns:1fr}}
+</style>
+<style>
+.wk{display:block;padding-top:56px;padding-bottom:96px}
+.wk:after{content:"";display:table;clear:both}
+.ib{position:static;float:right;width:320px;margin:6px 0 16px 48px}
+.wa h2,.wa .dg,.wa .wu{display:flow-root}
+.wgp{margin-top:36px!important}
+.wgo{margin:24px 0 0;clear:both}
+.wgo img{display:block;width:100%;border:1px solid #E7E0D8;border-radius:6px}
+.wgo figcaption{margin-top:14px;font-size:13px;line-height:1.5;color:#675C54}
+@media (max-width:1000px){.ib{float:none;width:auto;margin:0 0 32px}}
+</style>
+<style>
+@media (max-width:600px){body .d[style*="font-size: 64px"]{font-size:44px!important}body .d[style*="font-size: 40px"]{font-size:32px!important}body .oht h3{font-size:26px}}
+</style>
+<style>
+/* 7. foco visível no teclado */
+:focus-visible{outline:2px solid #8E5F36;outline-offset:3px}
+header :focus-visible,footer :focus-visible,[style*="background: #261D19"] :focus-visible,[style*="background: #1E1713"] :focus-visible,.lbx :focus-visible{outline-color:#D6A877}
+/* 6. sublinhado que cresce nos links de texto */
+p a:not([class]){text-decoration:none;background-image:linear-gradient(currentColor,currentColor);background-repeat:no-repeat;background-position:0 100%;background-size:0 1px;transition:background-size .25s ease}
+p a:not([class]):hover{text-decoration:none;background-size:100% 1px}
+/* 8. cabeçalho fixo no desktop, com linha ao rolar */
+@media (min-width:701px){header{position:sticky;top:0;z-index:40}[id]{scroll-margin-top:96px}}
+@supports (animation-timeline: scroll()){
+@keyframes hdl{from{box-shadow:0 0 0 rgba(0,0,0,0)}to{box-shadow:0 1px 0 #4A3E36,0 12px 24px -18px rgba(0,0,0,.6)}}
+header{animation:hdl linear both;animation-timeline:scroll(root);animation-range:0 120px}
+}
+/* 1. animações esperam a seção aparecer */
+.rv-wait,.rv-wait *{animation-play-state:paused!important}
+.tlc.rv-io .ev .cd,.tlc.rv-io .yy span{animation-delay:.05s!important}
+/* 5. contagem dos números */
+.cn,.ibs .d{font-variant-numeric:tabular-nums}
+/* 9. transição suave entre páginas */
+@view-transition{navigation:auto}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.2s}
+/* 2. imagem ampliada */
+.zb{display:block;width:100%;padding:0;margin:0;border:0;background:none;cursor:zoom-in;text-align:inherit;font:inherit;color:inherit}
+.zb img{display:block}
+.lbx{position:fixed;inset:0;z-index:80;display:grid;place-items:center;padding:56px 4vw 32px;background:rgba(30,23,19,.95);cursor:zoom-out;animation:lbf .2s ease both}
+.lbx figure{margin:0;max-width:min(1400px,100%);display:flex;flex-direction:column;align-items:center}
+.lbx img{display:block;max-width:100%;max-height:calc(100vh - 140px);width:auto;height:auto;border-radius:6px;box-shadow:0 24px 60px -24px rgba(0,0,0,.7);animation:lbz .25s cubic-bezier(.2,.7,.2,1) both}
+.lbx figcaption{margin-top:14px;max-width:760px;font-size:14px;line-height:1.5;color:#D8CFC6;text-align:center}
+.lbc{position:fixed;top:16px;right:16px;display:grid;place-items:center;width:44px;height:44px;border:1px solid #4A3E36;border-radius:50%;background:#261D19;color:#FFFFFF;cursor:pointer}
+.lbc:hover{border-color:#D6A877}
+@keyframes lbf{from{opacity:0}}
+@keyframes lbz{from{opacity:0;transform:scale(.97)}}
+@media (prefers-reduced-motion:reduce){.lbx,.lbx img{animation:none}@view-transition{navigation:none}}
+</style>
+<style>
+/* 3. barra de progresso de leitura */
+.rdp{display:none}
+@supports (animation-timeline: scroll()){
+@keyframes rdp{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.rdp{display:block;position:fixed;left:0;right:0;top:0;height:3px;z-index:60;background:#D6A877;transform-origin:0 50%;transform:scaleX(0);animation:rdp linear both;animation-timeline:scroll(root)}
+}
+body .ib{top:100px}
+.tgi:hover{border-color:#8E5F36}
+</style>
 </head>
 <body>
-  <div class="grid-background"></div>
+<div id="dc-root"><div style="min-height: 100vh; background: #FFFFFF; color: #4A3E36; font-family: 'PT Sans', sans-serif; font-size: 16px; line-height: 1.6">
+<div class="rdp" aria-hidden="true"></div>
+<header style="background: #261D19; border-bottom: 1px solid #332821">
+<div class="w" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding-top: 16px; padding-bottom: 16px">
+<a href="/" style="display: flex; flex-direction: column; text-decoration: none"><span class="d" style="font-size: 26px; color: #FFFFFF">Carlos Alberto</span><span style="font-size: 12px; color: #A89C92">Ciências Atuariais · Gestão de Riscos</span></a>
+<nav aria-label="Principal" style="display: flex; flex-wrap: wrap; align-items: center; gap: 32px; font-size: 15px; font-weight: 500">
+<a href="/" style="color: #A89C92; padding: 6px 0">Início</a>
+<a href="/projetos" style="color: #FFFFFF; box-shadow: inset 0 -2px 0 #D6A877; padding: 6px 0">Projetos</a>
+<a href="/sobre" style="color: #A89C92; padding: 6px 0">Sobre</a>
+<a href="/contato" style="color: #A89C92; padding: 6px 0">Contato</a>
+</nav>
+</div>
+</header>
+<section class="band"><div class="w" style="padding-top: 44px; padding-bottom: 44px">
+<h1 class="d" style="margin: 0; font-size: 64px; color: #261D19">U.M.B.R.A.X.</h1></div></section>
+<div class="w wk"><article class="wa"><aside class="ib" aria-label="Ficha do projeto"><div class="ibl"><img src="/assets/site/umbrax-logo.svg" alt="Logo do U.M.B.R.A.X."><span class="d">U.M.B.R.A.X.</span><small>Unified Multi-factor Backtesting &amp; Risk Allocation eXecutor</small></div><div class="ibk"><div class="ibh">Melhor Sharpe fora da amostra</div><div class="ibr"><span>CHILLER</span><span class="ibb"><i style="width: 100%"></i></span><b class="d">0,46</b></div><div class="ibr"><span>Ibovespa</span><span class="ibb"><i style="width: 19.6%; background: #A89C92"></i></span><b class="d">0,09</b></div><p>3 de 7 carteiras superaram o Ibovespa</p></div><div class="ibs"><div><b class="d">7</b><span>carteiras</span></div><div><b class="d">10</b><span>cenários</span></div><div><b class="d">2013</b><span>início</span></div></div><dl class="ibt"><div><dt>Tipo</dt><dd>Montagem e avaliação de carteiras</dd></div><div><dt>Linguagem</dt><dd>Python</dd></div><div><dt>Tecnologias</dt><dd>Flask, Pandas, SciPy</dd></div><div><dt>Dados</dt><dd>CVM (DFP e ITR) e B3</dd></div><div><dt>Painel</dt><dd>RED KEY, BLACK KEY e GOLD KEY</dd></div></dl></aside><p class="wl"><b>U.M.B.R.A.X.</b> (Unified Multi-factor Backtesting &amp; Risk Allocation eXecutor) é um sistema que monta carteiras de ações da B3 a partir dos demonstrativos contábeis que as empresas entregam à CVM e as avalia fora da amostra, desde 2013, em comparação com o Ibovespa. Ele reúne sete maneiras diferentes de escolher ações, dos critérios clássicos de Benjamin Graham à paridade de risco de Ray Dalio, e mede todas com a mesma régua: mesmos dados, mesmos períodos e as mesmas métricas de risco e retorno.</p><p>O projeto nasceu como um único notebook de mais de 3.500 linhas e foi reorganizado em blocos independentes, servidos por um painel web. Os nomes seguem um tema automotivo, do motor ao painel, e cada bloco entrega à etapa seguinte um resultado já verificado.</p><h2>Como funciona</h2><figure class="dg"><div class="pp"><div class="pn ps"><b>Fontes</b><span>CVM (DFP e ITR) e B3</span></div><i class="pa" aria-hidden="true"></i><div class="pn"><b>I.N.T.A.K.E.</b><span>Universo de empresas e base contábil</span></div><i class="pa" aria-hidden="true"></i><div class="pn"><b>T.U.N.E.R.</b><span>Critérios e montagem das carteiras</span></div><i class="pa" aria-hidden="true"></i><div class="pn"><b>W.I.D.E.B.O.D.Y.</b><span>Desempenho, risco e cenários</span></div><i class="pa" aria-hidden="true"></i><div class="pn pk"><b>R.E.D.B.L.A.C.K.</b><span>Painel RED, BLACK e GOLD KEY</span></div></div><div class="pp2"><div class="pn px"><b>P.I.S.T.O.N.</b><span>Bancada de experimentos, fora do fluxo principal</span></div></div><figcaption>Fluxo do sistema, da coleta dos dados ao painel.</figcaption></figure><p>Na entrada, o <b>I.N.T.A.K.E.</b> monta o universo de empresas cruzando o cadastro da CVM com os ativos negociados, baixa os demonstrativos e calcula os indicadores contábeis. Antes de qualquer conta, uma etapa de sanidade descarta dados faltantes, zerados ou fora de uma faixa plausível, e trata os bancos à parte, porque indicadores como liquidez corrente não fazem sentido para eles.</p><p>O <b>T.U.N.E.R.</b> aplica os critérios de cada carteira e decide quais ações entram e com que peso. O <b>W.I.D.E.B.O.D.Y.</b> mede o desempenho, projeta cenários e acompanha o risco, e o <b>R.E.D.B.L.A.C.K.</b> transforma tudo isso no painel. À parte fica o <b>P.I.S.T.O.N.</b>, uma bancada onde as ideias novas são testadas antes de entrar no fluxo principal.</p><h2>As sete carteiras</h2><p>Cada carteira traduz uma escola de investimento em regras objetivas. Elas não disputam uma única resposta certa: a ideia é ver como abordagens diferentes se comportam nos mesmos mercados.</p><ul class="wu"><li><b>BIGBLOCK</b>: o investidor defensivo de Benjamin Graham. Empresas grandes, sólidas e com longo histórico de lucro e de dividendos, compradas a preço razoável.</li><li><b>TORQUE</b>: análise técnica, na linha de Murphy e Wilder. Segue tendência e força relativa e evita trocar ações por ruído de curto prazo.</li><li><b>TURBO</b>: o Investment Clock. Muda a ênfase conforme a fase do ciclo econômico, mantendo um piso de qualidade.</li><li><b>BALANCER</b>: Harry Markowitz. Otimiza a carteira como um todo, olhando como as ações se movem juntas.</li><li><b>CHILLER</b>: Geraldine Weiss. Dividendos consistentes e sustentáveis, longe de empresas que pagam mais do que conseguem manter.</li><li><b>SUPERCHARGER</b>: multifator. Combina as notas de outras quatro abordagens, com pesos que se ajustam usando só dados do passado.</li><li><b>ROLLCAGE</b>: o All Weather de Ray Dalio. Distribui o risco entre ativos pouco correlacionados.</li></ul><figure class="dg"><svg viewBox="0 0 720 236" role="img" aria-label="Quatro carteiras alimentam a SUPERCHARGER; TURBO e ROLLCAGE funcionam de forma independente"><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#A89C92"></path></marker></defs><rect x="0" y="8" width="176" height="44" rx="6" fill="#FFFFFF" stroke="#D8CFC6"></rect><text x="14" y="28" class="t1" fill="#261D19">BIGBLOCK</text><text x="14" y="44" class="t2" fill="#675C54">Benjamin Graham</text><rect x="0" y="64" width="176" height="44" rx="6" fill="#FFFFFF" stroke="#D8CFC6"></rect><text x="14" y="84" class="t1" fill="#261D19">TORQUE</text><text x="14" y="100" class="t2" fill="#675C54">Análise técnica</text><rect x="0" y="120" width="176" height="44" rx="6" fill="#FFFFFF" stroke="#D8CFC6"></rect><text x="14" y="140" class="t1" fill="#261D19">BALANCER</text><text x="14" y="156" class="t2" fill="#675C54">Harry Markowitz</text><rect x="0" y="176" width="176" height="44" rx="6" fill="#FFFFFF" stroke="#D8CFC6"></rect><text x="14" y="196" class="t1" fill="#261D19">CHILLER</text><text x="14" y="212" class="t2" fill="#675C54">Geraldine Weiss</text><path d="M176 30 C 236 30, 236 118, 296 118" fill="none" stroke="#A89C92" stroke-width="1.5" marker-end="url(#ah)"></path><path d="M176 86 C 236 86, 236 118, 296 118" fill="none" stroke="#A89C92" stroke-width="1.5" marker-end="url(#ah)"></path><path d="M176 142 C 236 142, 236 118, 296 118" fill="none" stroke="#A89C92" stroke-width="1.5" marker-end="url(#ah)"></path><path d="M176 198 C 236 198, 236 118, 296 118" fill="none" stroke="#A89C92" stroke-width="1.5" marker-end="url(#ah)"></path><rect x="298" y="94" width="188" height="48" rx="6" fill="#261D19" stroke="#261D19"></rect><text x="312" y="114" class="t1" fill="#FFFFFF">SUPERCHARGER</text><text x="312" y="130" class="t2" fill="#A89C92">Multifator</text><line x1="528" y1="10" x2="528" y2="226" stroke="#D8CFC6" stroke-dasharray="4 4"></line><text x="552" y="54" class="t2" fill="#675C54">Independentes</text><rect x="552" y="66" width="168" height="44" rx="6" fill="#FFFFFF" stroke="#D8CFC6"></rect><text x="566" y="86" class="t1" fill="#261D19">TURBO</text><text x="566" y="102" class="t2" fill="#675C54">Investment Clock</text><rect x="552" y="126" width="168" height="44" rx="6" fill="#FFFFFF" stroke="#D8CFC6"></rect><text x="566" y="146" class="t1" fill="#261D19">ROLLCAGE</text><text x="566" y="162" class="t2" fill="#675C54">Ray Dalio</text></svg><figcaption>A SUPERCHARGER combina as notas de quatro carteiras; TURBO e ROLLCAGE seguem lógicas próprias.</figcaption></figure><h2>Avaliação fora da amostra</h2><p>O ponto central do projeto é não se enganar com o passado. Uma estratégia ajustada nos mesmos dados em que é testada quase sempre parece boa. Por isso, cada decisão do U.M.B.R.A.X. usa apenas o que se sabia naquela data, e o resultado é medido no período seguinte, que a estratégia ainda não tinha visto. A janela avança no tempo e o processo se repete desde 2013.</p><figure class="dg"><svg viewBox="0 0 720 168" role="img" aria-label="A cada passo, a decisão usa só dados anteriores e é avaliada no período seguinte; a janela avança no tempo"><rect x="0" y="14" width="230" height="14" rx="2" fill="#D8CFC6"></rect><rect x="232" y="14" width="112" height="14" rx="2" fill="#8E5F36"></rect><rect x="115" y="44" width="230" height="14" rx="2" fill="#D8CFC6"></rect><rect x="347" y="44" width="112" height="14" rx="2" fill="#8E5F36"></rect><rect x="230" y="74" width="230" height="14" rx="2" fill="#D8CFC6"></rect><rect x="462" y="74" width="112" height="14" rx="2" fill="#8E5F36"></rect><rect x="345" y="104" width="230" height="14" rx="2" fill="#D8CFC6"></rect><rect x="577" y="104" width="112" height="14" rx="2" fill="#8E5F36"></rect><line x1="0" y1="138" x2="712" y2="138" stroke="#A89C92"></line><path d="M712 133L720 138L712 143z" fill="#A89C92"></path><line x1="232" y1="134" x2="232" y2="142" stroke="#A89C92"></line><text x="232" y="160" class="t2" fill="#675C54" text-anchor="middle">2013</text><text x="720" y="160" class="t2" fill="#675C54" text-anchor="end">hoje</text></svg><div class="lg"><span><i style="background: #D8CFC6"></i>Dados usados para decidir</span><span><i style="background: #8E5F36"></i>Período avaliado, fora da amostra</span></div><figcaption>Avaliação em janela móvel: nenhuma decisão vê o período em que será julgada.</figcaption></figure><p>Nesse teste, a melhor carteira, a CHILLER, chegou a um índice de Sharpe de 0,46, contra 0,09 do Ibovespa no mesmo período. Três das sete superaram o índice em retorno ajustado ao risco: BIGBLOCK, CHILLER e SUPERCHARGER. As outras ficaram abaixo, e o painel mostra isso com a mesma clareza. Desde outubro de 2024, um período reservado, que nenhuma escolha usou, serve como segunda checagem.</p><p>Além do histórico, um laboratório de estresse submete as carteiras a dez cenários adversos, como aperto monetário e disparada do dólar, para ver quais se protegem melhor, e uma simulação de Monte Carlo projeta a faixa de resultados possíveis.</p><h2>O painel</h2><p>Os resultados chegam a um painel web dividido em três chaves. Cada uma olha para os dados de um ângulo diferente, e é possível alternar entre elas a qualquer momento.</p><p>A <b>RED KEY</b> é a visão contábil. Ela parte dos demonstrativos que as empresas entregam à CVM e organiza, para cada companhia, as demonstrações, os indicadores calculados a partir delas e a evolução desses números ao longo dos anos. Também coloca duas empresas lado a lado, como no radar abaixo, que compara Vale e Petrobras na mesma escala.</p><p>A <b>BLACK KEY</b> é a visão de mercado. Em vez dos balanços, ela olha para os preços: como cada carteira se comportou na bolsa, quanto rendeu fora da amostra em comparação com o Ibovespa, quanto oscilou e quanto perdeu nos piores momentos. É nela que ficam o laboratório de estresse e o acompanhamento do mercado.</p><div class="wgl"><figure class="wg"><button type="button" class="tgi" aria-expanded="false" title="Ampliar imagem"><img src="/assets/site/umbrax-red-radar.webp" alt="RED KEY: radar que compara os indicadores de duas empresas, aqui Vale e Petrobras."></button><figcaption>RED KEY: radar que compara os indicadores de duas empresas, aqui Vale e Petrobras.</figcaption></figure><figure class="wg"><button type="button" class="tgi" aria-expanded="false" title="Ampliar imagem"><img src="/assets/site/umbrax-black-mercado.webp" alt="BLACK KEY: visão de mercado."></button><figcaption>BLACK KEY: visão de mercado.</figcaption></figure><figure class="wg"><button type="button" class="tgi" aria-expanded="false" title="Ampliar imagem"><img src="/assets/site/umbrax-black-desempenho.webp" alt="BLACK KEY: desempenho fora da amostra de cada carteira, desde 2013."></button><figcaption>BLACK KEY: desempenho fora da amostra de cada carteira, desde 2013.</figcaption></figure><figure class="wg"><button type="button" class="tgi" aria-expanded="false" title="Ampliar imagem"><img src="/assets/site/umbrax-black-estresse.webp" alt="BLACK KEY: laboratório de estresse, com as carteiras sob dez cenários."></button><figcaption>BLACK KEY: laboratório de estresse, com as carteiras sob dez cenários.</figcaption></figure></div><p class="wgp">A <b>GOLD KEY</b> leva tudo isso para a carteira de quem usa o sistema. A tela inicial pede a “chave”: a planilha com o histórico de compras e vendas. Ao ligar o motor, o sistema reconstrói as posições atuais e, em segundo plano, busca uma alocação mais eficiente para o perfil do investidor, em um universo que reúne ações, fundos imobiliários, ETFs e Tesouro Direto. O resultado aparece em abas que mostram a carteira como está hoje, a decisão da semana, a alocação sugerida, o comportamento da carteira em cenários adversos e uma montagem inicial para quem ainda vai começar.</p><figure class="wgo"><button type="button" class="zb" aria-label="Ampliar a tela da GOLD KEY"><img src="/assets/site/umbrax-gold-inicio.webp" alt="Tela inicial da GOLD KEY: conta-giros, área para inserir a planilha e botão Ligar o motor."></button><figcaption>GOLD KEY: tela inicial, onde se insere a planilha de transações antes de ligar o motor.</figcaption></figure><h2>Limitações e próximos passos</h2><p>Os resultados são históricos e não garantem desempenho futuro. O sistema depende de fontes públicas, que podem atrasar ou limitar o acesso, e a hospedagem no plano gratuito do Render faz o primeiro acesso levar cerca de um minuto.</p><p>O próximo passo é um relatório automatizado e periódico, que reúna os resultados das três visões em um só documento e sirva de apoio às decisões de investimento ao longo do tempo.</p><div class="wcta"><p>Quer ver o U.M.B.R.A.X. funcionando?</p><div class="wbt"><a href="https://umbrax-ql7x.onrender.com/" target="_blank" rel="noopener" class="btn bn">Acessar o sistema</a><a href="/contato" class="btn bo">Solicitar demonstração</a></div></div><nav aria-label="Outros projetos" class="wnx"><a href="/projetos">← Todos os projetos</a><a href="/projetos/actuariacore">Próximo projeto: ActuariaCore →</a></nav></article></div>
 
-  <header class="site-header site-header-narrow">
-    <div class="header-inner home-stage">
-      <a href="/" class="lp-brand-logo" aria-label="Carlos Alberto - Início">
-        <span class="lp-brand-text">CARLOS ALBERTO</span>
-      </a>
-      <nav class="lp-nav" aria-label="Navegação principal">
-        <a href="/" class="lp-nav-link lp-nav-home">INÍCIO</a>
-        <div class="nav-dropdown-wrapper">
-          <a href="/projetos" class="lp-nav-link has-dropdown active">PROJETOS <span class="nav-chevron">▾</span></a>
-          <div class="nav-dropdown-menu nav-dropdown-projects">
-            <div class="nav-projects-list">
-              <a href="/projetos/actuariaos" class="nav-project-row">
-                <div class="nav-proj-info">
-                  <span class="nav-proj-name">ActuariaOS</span>
-                  <span class="nav-proj-stack">Em desenvolvimento · Vida, Não-Vida, Saúde, ERM e IFRS 17</span>
-                </div>
-              </a>
-              <a href="/projetos/umbrax" class="nav-project-row">
-                <div class="nav-proj-info">
-                  <span class="nav-proj-name">U.M.B.R.A.X.</span>
-                  <span class="nav-proj-stack">Carteiras e risco na B3 com dados da CVM</span>
-                </div>
-              </a>
-              <a href="/projetos" class="nav-project-row">
-                <div class="nav-proj-info">
-                  <span class="nav-proj-name">Todos os projetos →</span>
-                </div>
-              </a>
-            </div>
-          </div>
-        </div>
-        <a href="/sobre" class="lp-nav-link">SOBRE</a>
-        <a href="/contato" class="lp-nav-link">CONTATO</a>
-      </nav>
-    </div>
-  </header>
+<footer style="background: #261D19; color: #A89C92">
+<div class="w" style="padding-top: 28px; padding-bottom: 28px; font-size: 13px; color: #675C54">© 2026 Carlos Alberto</div>
+</footer>
+</div>
+</div><!--/dc-root-->
+<template id="dc-tpl"><div style="min-height: 100vh; background: #FFFFFF; color: #4A3E36; font-family: 'PT Sans', sans-serif; font-size: 16px; line-height: 1.6">
+<div class="rdp" aria-hidden="true"></div>
+<header style="background: #261D19; border-bottom: 1px solid #332821">
+<div class="w" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding-top: 16px; padding-bottom: 16px">
+<a href="/" style="display: flex; flex-direction: column; text-decoration: none"><span class="d" style="font-size: 26px; color: #FFFFFF">Carlos Alberto</span><span style="font-size: 12px; color: #A89C92">Ciências Atuariais · Gestão de Riscos</span></a>
+<nav aria-label="Principal" style="display: flex; flex-wrap: wrap; align-items: center; gap: 32px; font-size: 15px; font-weight: 500">
+<a href="/" style="color: #A89C92; padding: 6px 0">Início</a>
+<a href="/projetos" style="color: #FFFFFF; box-shadow: inset 0 -2px 0 #D6A877; padding: 6px 0">Projetos</a>
+<a href="/sobre" style="color: #A89C92; padding: 6px 0">Sobre</a>
+<a href="/contato" style="color: #A89C92; padding: 6px 0">Contato</a>
+</nav>
+</div>
+</header>
+<section class="band"><div class="w" style="padding-top: 44px; padding-bottom: 44px">
+<h1 class="d" style="margin: 0; font-size: 64px; color: #261D19">U.M.B.R.A.X.</h1></div></section>
+<div class="w wk"><article class="wa"><aside class="ib" aria-label="Ficha do projeto"><div class="ibl"><img src="/assets/site/umbrax-logo.svg" alt="Logo do U.M.B.R.A.X."><span class="d">U.M.B.R.A.X.</span><small>Unified Multi-factor Backtesting &amp; Risk Allocation eXecutor</small></div><div class="ibk"><div class="ibh">Melhor Sharpe fora da amostra</div><div class="ibr"><span>CHILLER</span><span class="ibb"><i style="width: 100%"></i></span><b class="d">0,46</b></div><div class="ibr"><span>Ibovespa</span><span class="ibb"><i style="width: 19.6%; background: #A89C92"></i></span><b class="d">0,09</b></div><p>3 de 7 carteiras superaram o Ibovespa</p></div><div class="ibs"><div><b class="d">7</b><span>carteiras</span></div><div><b class="d">10</b><span>cenários</span></div><div><b class="d">2013</b><span>início</span></div></div><dl class="ibt"><div><dt>Tipo</dt><dd>Montagem e avaliação de carteiras</dd></div><div><dt>Linguagem</dt><dd>Python</dd></div><div><dt>Tecnologias</dt><dd>Flask, Pandas, SciPy</dd></div><div><dt>Dados</dt><dd>CVM (DFP e ITR) e B3</dd></div><div><dt>Painel</dt><dd>RED KEY, BLACK KEY e GOLD KEY</dd></div></dl></aside><p class="wl"><b>U.M.B.R.A.X.</b> (Unified Multi-factor Backtesting &amp; Risk Allocation eXecutor) é um sistema que monta carteiras de ações da B3 a partir dos demonstrativos contábeis que as empresas entregam à CVM e as avalia fora da amostra, desde 2013, em comparação com o Ibovespa. Ele reúne sete maneiras diferentes de escolher ações, dos critérios clássicos de Benjamin Graham à paridade de risco de Ray Dalio, e mede todas com a mesma régua: mesmos dados, mesmos períodos e as mesmas métricas de risco e retorno.</p><p>O projeto nasceu como um único notebook de mais de 3.500 linhas e foi reorganizado em blocos independentes, servidos por um painel web. Os nomes seguem um tema automotivo, do motor ao painel, e cada bloco entrega à etapa seguinte um resultado já verificado.</p><h2>Como funciona</h2><figure class="dg"><div class="pp"><div class="pn ps"><b>Fontes</b><span>CVM (DFP e ITR) e B3</span></div><i class="pa" aria-hidden="true"></i><div class="pn"><b>I.N.T.A.K.E.</b><span>Universo de empresas e base contábil</span></div><i class="pa" aria-hidden="true"></i><div class="pn"><b>T.U.N.E.R.</b><span>Critérios e montagem das carteiras</span></div><i class="pa" aria-hidden="true"></i><div class="pn"><b>W.I.D.E.B.O.D.Y.</b><span>Desempenho, risco e cenários</span></div><i class="pa" aria-hidden="true"></i><div class="pn pk"><b>R.E.D.B.L.A.C.K.</b><span>Painel RED, BLACK e GOLD KEY</span></div></div><div class="pp2"><div class="pn px"><b>P.I.S.T.O.N.</b><span>Bancada de experimentos, fora do fluxo principal</span></div></div><figcaption>Fluxo do sistema, da coleta dos dados ao painel.</figcaption></figure><p>Na entrada, o <b>I.N.T.A.K.E.</b> monta o universo de empresas cruzando o cadastro da CVM com os ativos negociados, baixa os demonstrativos e calcula os indicadores contábeis. Antes de qualquer conta, uma etapa de sanidade descarta dados faltantes, zerados ou fora de uma faixa plausível, e trata os bancos à parte, porque indicadores como liquidez corrente não fazem sentido para eles.</p><p>O <b>T.U.N.E.R.</b> aplica os critérios de cada carteira e decide quais ações entram e com que peso. O <b>W.I.D.E.B.O.D.Y.</b> mede o desempenho, projeta cenários e acompanha o risco, e o <b>R.E.D.B.L.A.C.K.</b> transforma tudo isso no painel. À parte fica o <b>P.I.S.T.O.N.</b>, uma bancada onde as ideias novas são testadas antes de entrar no fluxo principal.</p><h2>As sete carteiras</h2><p>Cada carteira traduz uma escola de investimento em regras objetivas. Elas não disputam uma única resposta certa: a ideia é ver como abordagens diferentes se comportam nos mesmos mercados.</p><ul class="wu"><li><b>BIGBLOCK</b>: o investidor defensivo de Benjamin Graham. Empresas grandes, sólidas e com longo histórico de lucro e de dividendos, compradas a preço razoável.</li><li><b>TORQUE</b>: análise técnica, na linha de Murphy e Wilder. Segue tendência e força relativa e evita trocar ações por ruído de curto prazo.</li><li><b>TURBO</b>: o Investment Clock. Muda a ênfase conforme a fase do ciclo econômico, mantendo um piso de qualidade.</li><li><b>BALANCER</b>: Harry Markowitz. Otimiza a carteira como um todo, olhando como as ações se movem juntas.</li><li><b>CHILLER</b>: Geraldine Weiss. Dividendos consistentes e sustentáveis, longe de empresas que pagam mais do que conseguem manter.</li><li><b>SUPERCHARGER</b>: multifator. Combina as notas de outras quatro abordagens, com pesos que se ajustam usando só dados do passado.</li><li><b>ROLLCAGE</b>: o All Weather de Ray Dalio. Distribui o risco entre ativos pouco correlacionados.</li></ul><figure class="dg"><svg viewBox="0 0 720 236" role="img" aria-label="Quatro carteiras alimentam a SUPERCHARGER; TURBO e ROLLCAGE funcionam de forma independente"><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#A89C92"></path></marker></defs><rect x="0" y="8" width="176" height="44" rx="6" fill="#FFFFFF" stroke="#D8CFC6"></rect><text x="14" y="28" class="t1" fill="#261D19">BIGBLOCK</text><text x="14" y="44" class="t2" fill="#675C54">Benjamin Graham</text><rect x="0" y="64" width="176" height="44" rx="6" fill="#FFFFFF" stroke="#D8CFC6"></rect><text x="14" y="84" class="t1" fill="#261D19">TORQUE</text><text x="14" y="100" class="t2" fill="#675C54">Análise técnica</text><rect x="0" y="120" width="176" height="44" rx="6" fill="#FFFFFF" stroke="#D8CFC6"></rect><text x="14" y="140" class="t1" fill="#261D19">BALANCER</text><text x="14" y="156" class="t2" fill="#675C54">Harry Markowitz</text><rect x="0" y="176" width="176" height="44" rx="6" fill="#FFFFFF" stroke="#D8CFC6"></rect><text x="14" y="196" class="t1" fill="#261D19">CHILLER</text><text x="14" y="212" class="t2" fill="#675C54">Geraldine Weiss</text><path d="M176 30 C 236 30, 236 118, 296 118" fill="none" stroke="#A89C92" stroke-width="1.5" marker-end="url(#ah)"></path><path d="M176 86 C 236 86, 236 118, 296 118" fill="none" stroke="#A89C92" stroke-width="1.5" marker-end="url(#ah)"></path><path d="M176 142 C 236 142, 236 118, 296 118" fill="none" stroke="#A89C92" stroke-width="1.5" marker-end="url(#ah)"></path><path d="M176 198 C 236 198, 236 118, 296 118" fill="none" stroke="#A89C92" stroke-width="1.5" marker-end="url(#ah)"></path><rect x="298" y="94" width="188" height="48" rx="6" fill="#261D19" stroke="#261D19"></rect><text x="312" y="114" class="t1" fill="#FFFFFF">SUPERCHARGER</text><text x="312" y="130" class="t2" fill="#A89C92">Multifator</text><line x1="528" y1="10" x2="528" y2="226" stroke="#D8CFC6" stroke-dasharray="4 4"></line><text x="552" y="54" class="t2" fill="#675C54">Independentes</text><rect x="552" y="66" width="168" height="44" rx="6" fill="#FFFFFF" stroke="#D8CFC6"></rect><text x="566" y="86" class="t1" fill="#261D19">TURBO</text><text x="566" y="102" class="t2" fill="#675C54">Investment Clock</text><rect x="552" y="126" width="168" height="44" rx="6" fill="#FFFFFF" stroke="#D8CFC6"></rect><text x="566" y="146" class="t1" fill="#261D19">ROLLCAGE</text><text x="566" y="162" class="t2" fill="#675C54">Ray Dalio</text></svg><figcaption>A SUPERCHARGER combina as notas de quatro carteiras; TURBO e ROLLCAGE seguem lógicas próprias.</figcaption></figure><h2>Avaliação fora da amostra</h2><p>O ponto central do projeto é não se enganar com o passado. Uma estratégia ajustada nos mesmos dados em que é testada quase sempre parece boa. Por isso, cada decisão do U.M.B.R.A.X. usa apenas o que se sabia naquela data, e o resultado é medido no período seguinte, que a estratégia ainda não tinha visto. A janela avança no tempo e o processo se repete desde 2013.</p><figure class="dg"><svg viewBox="0 0 720 168" role="img" aria-label="A cada passo, a decisão usa só dados anteriores e é avaliada no período seguinte; a janela avança no tempo"><rect x="0" y="14" width="230" height="14" rx="2" fill="#D8CFC6"></rect><rect x="232" y="14" width="112" height="14" rx="2" fill="#8E5F36"></rect><rect x="115" y="44" width="230" height="14" rx="2" fill="#D8CFC6"></rect><rect x="347" y="44" width="112" height="14" rx="2" fill="#8E5F36"></rect><rect x="230" y="74" width="230" height="14" rx="2" fill="#D8CFC6"></rect><rect x="462" y="74" width="112" height="14" rx="2" fill="#8E5F36"></rect><rect x="345" y="104" width="230" height="14" rx="2" fill="#D8CFC6"></rect><rect x="577" y="104" width="112" height="14" rx="2" fill="#8E5F36"></rect><line x1="0" y1="138" x2="712" y2="138" stroke="#A89C92"></line><path d="M712 133L720 138L712 143z" fill="#A89C92"></path><line x1="232" y1="134" x2="232" y2="142" stroke="#A89C92"></line><text x="232" y="160" class="t2" fill="#675C54" text-anchor="middle">2013</text><text x="720" y="160" class="t2" fill="#675C54" text-anchor="end">hoje</text></svg><div class="lg"><span><i style="background: #D8CFC6"></i>Dados usados para decidir</span><span><i style="background: #8E5F36"></i>Período avaliado, fora da amostra</span></div><figcaption>Avaliação em janela móvel: nenhuma decisão vê o período em que será julgada.</figcaption></figure><p>Nesse teste, a melhor carteira, a CHILLER, chegou a um índice de Sharpe de 0,46, contra 0,09 do Ibovespa no mesmo período. Três das sete superaram o índice em retorno ajustado ao risco: BIGBLOCK, CHILLER e SUPERCHARGER. As outras ficaram abaixo, e o painel mostra isso com a mesma clareza. Desde outubro de 2024, um período reservado, que nenhuma escolha usou, serve como segunda checagem.</p><p>Além do histórico, um laboratório de estresse submete as carteiras a dez cenários adversos, como aperto monetário e disparada do dólar, para ver quais se protegem melhor, e uma simulação de Monte Carlo projeta a faixa de resultados possíveis.</p><h2>O painel</h2><p>Os resultados chegam a um painel web dividido em três chaves. Cada uma olha para os dados de um ângulo diferente, e é possível alternar entre elas a qualquer momento.</p><p>A <b>RED KEY</b> é a visão contábil. Ela parte dos demonstrativos que as empresas entregam à CVM e organiza, para cada companhia, as demonstrações, os indicadores calculados a partir delas e a evolução desses números ao longo dos anos. Também coloca duas empresas lado a lado, como no radar abaixo, que compara Vale e Petrobras na mesma escala.</p><p>A <b>BLACK KEY</b> é a visão de mercado. Em vez dos balanços, ela olha para os preços: como cada carteira se comportou na bolsa, quanto rendeu fora da amostra em comparação com o Ibovespa, quanto oscilou e quanto perdeu nos piores momentos. É nela que ficam o laboratório de estresse e o acompanhamento do mercado.</p><div class="wgl"><figure class="wg"><button type="button" class="tgi" onClick="{{tz.t0}}" aria-expanded="{{tz.e0}}" title="Ampliar imagem"><img src="/assets/site/umbrax-red-radar.webp" alt="RED KEY: radar que compara os indicadores de duas empresas, aqui Vale e Petrobras."></button><figcaption>RED KEY: radar que compara os indicadores de duas empresas, aqui Vale e Petrobras.</figcaption></figure><figure class="wg"><button type="button" class="tgi" onClick="{{tz.t1}}" aria-expanded="{{tz.e1}}" title="Ampliar imagem"><img src="/assets/site/umbrax-black-mercado.webp" alt="BLACK KEY: visão de mercado."></button><figcaption>BLACK KEY: visão de mercado.</figcaption></figure><figure class="wg"><button type="button" class="tgi" onClick="{{tz.t2}}" aria-expanded="{{tz.e2}}" title="Ampliar imagem"><img src="/assets/site/umbrax-black-desempenho.webp" alt="BLACK KEY: desempenho fora da amostra de cada carteira, desde 2013."></button><figcaption>BLACK KEY: desempenho fora da amostra de cada carteira, desde 2013.</figcaption></figure><figure class="wg"><button type="button" class="tgi" onClick="{{tz.t3}}" aria-expanded="{{tz.e3}}" title="Ampliar imagem"><img src="/assets/site/umbrax-black-estresse.webp" alt="BLACK KEY: laboratório de estresse, com as carteiras sob dez cenários."></button><figcaption>BLACK KEY: laboratório de estresse, com as carteiras sob dez cenários.</figcaption></figure></div><sc-if value="{{tz.on}}" hint-placeholder-val="{{ false }}"><div class="lbx" role="dialog" aria-modal="true" aria-label="Imagem ampliada" onClick="{{tz.c}}" onKeyDown="{{tz.k}}"><figure><img src="{{tz.src}}" alt="{{tz.alt}}"><figcaption>{{tz.alt}}</figcaption></figure><button type="button" class="lbc" aria-label="Fechar imagem" onClick="{{tz.c}}"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg></button></div></sc-if><p class="wgp">A <b>GOLD KEY</b> leva tudo isso para a carteira de quem usa o sistema. A tela inicial pede a “chave”: a planilha com o histórico de compras e vendas. Ao ligar o motor, o sistema reconstrói as posições atuais e, em segundo plano, busca uma alocação mais eficiente para o perfil do investidor, em um universo que reúne ações, fundos imobiliários, ETFs e Tesouro Direto. O resultado aparece em abas que mostram a carteira como está hoje, a decisão da semana, a alocação sugerida, o comportamento da carteira em cenários adversos e uma montagem inicial para quem ainda vai começar.</p><figure class="wgo"><button type="button" class="zb" onClick="{{tz.g}}" aria-label="Ampliar a tela da GOLD KEY"><img src="/assets/site/umbrax-gold-inicio.webp" alt="Tela inicial da GOLD KEY: conta-giros, área para inserir a planilha e botão Ligar o motor."></button><figcaption>GOLD KEY: tela inicial, onde se insere a planilha de transações antes de ligar o motor.</figcaption></figure><h2>Limitações e próximos passos</h2><p>Os resultados são históricos e não garantem desempenho futuro. O sistema depende de fontes públicas, que podem atrasar ou limitar o acesso, e a hospedagem no plano gratuito do Render faz o primeiro acesso levar cerca de um minuto.</p><p>O próximo passo é um relatório automatizado e periódico, que reúna os resultados das três visões em um só documento e sirva de apoio às decisões de investimento ao longo do tempo.</p><div class="wcta"><p>Quer ver o U.M.B.R.A.X. funcionando?</p><div class="wbt"><a href="https://umbrax-ql7x.onrender.com/" target="_blank" rel="noopener" class="btn bn">Acessar o sistema</a><a href="/contato" class="btn bo">Solicitar demonstração</a></div></div><nav aria-label="Outros projetos" class="wnx"><a href="/projetos">← Todos os projetos</a><a href="/projetos/actuariacore">Próximo projeto: ActuariaCore →</a></nav></article></div>
 
-  <main class="study-container home-stage" style="padding-top: clamp(20px, 3vh, 36px); padding-bottom: 64px;">
+<footer style="background: #261D19; color: #A89C92">
+<div class="w" style="padding-top: 28px; padding-bottom: 28px; font-size: 13px; color: #675C54">© 2026 Carlos Alberto</div>
+</footer>
+</div>
+</template>
+<script src="/site.js?v=20261207"></script>
+<script>
+class Component extends DCLogic {
+  fxMount() {
+    if (this._fx) return; this._fx = 1;
+    if ('MutationObserver' in window && document.querySelector('.zb, .zbs, .tgi')) {
+      let open = false;
+      new MutationObserver(() => { const b = document.querySelector('.lbx .lbc');
+        if (b && !open) { open = true; try { b.focus({ preventScroll: true }); } catch (e) {} }
+        if (!b) open = false; }).observe(document.body, { childList: true, subtree: true });
+    }
+    const rm = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (rm || !('IntersectionObserver' in window)) return;
+    const count = (el) => {
+      const t = el.textContent.trim(), m = t.match(/^(\d{1,3}(?:\.\d{3})+|\d+)(?:,(\d+))?$/);
+      if (!m) return;
+      const dec = m[2] ? m[2].length : 0, v = parseFloat(m[1].replace(/\./g, '') + (dec ? '.' + m[2] : ''));
+      const f = (x) => x.toLocaleString('pt-BR', { minimumFractionDigits: dec, maximumFractionDigits: dec });
+      const t0 = performance.now(), D = 900;
+      const step = (now) => { const p = Math.min(1, (now - t0) / D), e = 1 - Math.pow(1 - p, 3);
+        el.textContent = p < 1 ? f(v * e) : t; if (p < 1) requestAnimationFrame(step); };
+      el.textContent = f(0); requestAnimationFrame(step);
+    };
+    const io = new IntersectionObserver((es) => { if (!es.some((e) => e.isIntersecting)) return;
+      const lim = window.innerHeight * 0.88;
+      document.querySelectorAll('.rv-wait').forEach((x) => { if (x.getBoundingClientRect().top < lim) { x.classList.remove('rv-wait'); io.unobserve(x); } }); }, { rootMargin: '0px 0px -12% 0px' });
+    const cio = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { cio.unobserve(e.target); count(e.target); } }), { threshold: 0.6 });
+    requestAnimationFrame(() => {
+      const vh = window.innerHeight;
+      document.querySelectorAll('.tlc').forEach((t) => t.classList.add('rv-io'));
+      document.querySelectorAll('.hz, .tlc, .tlc .yy, .tlc .ev').forEach((el) => {
+        if (el.getBoundingClientRect().top > vh * 0.88) { el.classList.add('rv-wait'); io.observe(el); }
+      });
+      document.querySelectorAll('.cn, .ibs .d').forEach((el) => { if (el.getBoundingClientRect().top > 0) cio.observe(el); });
+    });
+  }
 
-    <section class="case-sales-hero">
-      <div class="case-sales-grid">
-        <div>
-          <nav class="case-breadcrumb" aria-label="Você está em"><a href="/projetos">Projetos</a> / <span>U.M.B.R.A.X.</span></nav>
-          <h1 class="case-pitch-headline">
-            U.M.B.R.A.X.: <span>carteiras de ações testadas com dados da CVM e da B3</span>
-          </h1>
-          <p class="case-pitch-sub">
-            Painel em Python que reúne balanços da CVM e cotações da B3, monta 7 carteiras com regras de investidores conhecidos e mede, com dados que o modelo não viu, quanto cada uma rende e quanto arrisca.
-          </p>
-
-          <div class="case-roi-strip">
-            <div class="case-roi-box">
-              <span class="case-roi-num accent">7 estratégias</span>
-              <span class="case-roi-label">comparadas com Ibovespa e S&amp;P 500</span>
-            </div>
-            <div class="case-roi-box">
-              <span class="case-roi-num emerald">Desde 2013</span>
-              <span class="case-roi-label">backtest fora da amostra</span>
-            </div>
-            <div class="case-roi-box">
-              <span class="case-roi-num accent">10 cenários</span>
-              <span class="case-roi-label">de estresse macroeconômico</span>
-            </div>
-          </div>
-
-          <div style="display: flex; gap: 12px; flex-wrap: wrap;">
-            <button type="button" class="lp-btn lp-btn-solid" data-launch-app="umbrax" style="padding: 12px 24px; font-size: 13px;"><span>Abrir sistema</span></button>
-            <a href="#telas" class="lp-btn lp-btn-outline" style="padding: 12px 24px; font-size: 13px;">Ver as telas</a>
-          </div>
-        </div>
-
-        <div>
-          <div class="showcase-browser-stage" id="galeria-telas">
-            <div class="showcase-main-viewport" id="showcase-main-viewport" title="Clique para ampliar">
-              <img src="/assets/imagens_projetos/umbrax/tela_01.webp" id="showcase-active-img" class="showcase-main-img" alt="Visão geral: desempenho das carteiras fora da amostra" width="1600" height="1000">
-            </div>
-            <div class="showcase-caption-bar">
-              <div class="showcase-caption-text">
-                <span class="showcase-caption-step" id="showcase-caption-step">01 · VISÃO GERAL</span>
-                <div class="showcase-caption-title" id="showcase-caption-title">Desempenho fora da amostra</div>
-                <div class="showcase-caption-desc" id="showcase-caption-desc">Sharpe, CAGR, volatilidade e máxima queda de cada carteira desde 2013, ao lado do Ibovespa e do S&amp;P 500.</div>
-              </div>
-            </div>
-          </div>
-
-          <div class="showcase-thumbs-grid">
-            <button class="showcase-thumb-btn active" data-img="/assets/imagens_projetos/umbrax/tela_01.webp" data-step="01 · VISÃO GERAL" data-title="Desempenho fora da amostra" data-desc="Sharpe, CAGR, volatilidade e máxima queda de cada carteira desde 2013, ao lado do Ibovespa e do S&amp;P 500." aria-label="Visão geral">
-              <div class="showcase-thumb-img-wrap"><img src="/assets/imagens_projetos/umbrax/tela_01.webp" alt="" loading="lazy"></div>
-              <div class="showcase-thumb-meta"><span class="showcase-thumb-tag">01</span><span class="showcase-thumb-label">Visão geral</span></div>
-            </button>
-            <button class="showcase-thumb-btn" data-img="/assets/imagens_projetos/umbrax/tela_02.webp" data-step="02 · CENÁRIOS" data-title="Laboratório de estresse" data-desc="As 7 carteiras sob 10 cenários (corte e alta de juros, dólar, recessão), com probabilidade e ranking em cada um." aria-label="Cenários">
-              <div class="showcase-thumb-img-wrap"><img src="/assets/imagens_projetos/umbrax/tela_02.webp" alt="" loading="lazy"></div>
-              <div class="showcase-thumb-meta"><span class="showcase-thumb-tag">02</span><span class="showcase-thumb-label">Cenários</span></div>
-            </button>
-            <button class="showcase-thumb-btn" data-img="/assets/imagens_projetos/umbrax/tela_03.webp" data-step="03 · RISCO" data-title="Risco por carteira" data-desc="Volatilidade, máxima queda, VaR 95%, correlação média, diversificação e beta, mais o drawdown ao longo do tempo." aria-label="Risco">
-              <div class="showcase-thumb-img-wrap"><img src="/assets/imagens_projetos/umbrax/tela_03.webp" alt="" loading="lazy"></div>
-              <div class="showcase-thumb-meta"><span class="showcase-thumb-tag">03</span><span class="showcase-thumb-label">Risco</span></div>
-            </button>
-            <button class="showcase-thumb-btn" data-img="/assets/imagens_projetos/umbrax/tela_04.webp" data-step="04 · MERCADO" data-title="Comparação de ativos" data-desc="Qualquer ação da B3 lado a lado: preço, Sharpe, CAGR, volatilidade e retorno acumulado." aria-label="Mercado">
-              <div class="showcase-thumb-img-wrap"><img src="/assets/imagens_projetos/umbrax/tela_04.webp" alt="" loading="lazy"></div>
-              <div class="showcase-thumb-meta"><span class="showcase-thumb-tag">04</span><span class="showcase-thumb-label">Mercado</span></div>
-            </button>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section style="margin-top: 56px;" id="telas">
-      <div style="text-align: center; max-width: 740px; margin: 0 auto 36px;">
-        <h2 style="font-family: var(--font-sans); font-size: clamp(24px, 3vw, 34px); font-weight: 800; color: #F8FAFC; margin: 10px 0;">O que cada tela faz</h2>
-      </div>
-
-      <div class="screen-story-grid">
-        <article class="screen-story-card">
-          <div class="screen-story-visual" data-zoom-img="/assets/imagens_projetos/umbrax/tela_01.webp" data-zoom-title="Visão geral: desempenho fora da amostra" title="Clique para ampliar">
-            <img src="/assets/imagens_projetos/umbrax/tela_01.webp" alt="Tabela de desempenho das carteiras fora da amostra" loading="lazy">
-          </div>
-          <div class="screen-story-copy">
-            <span class="screen-story-badge">01 · VISÃO GERAL</span>
-            <h3 class="screen-story-title">Resultado medido onde o modelo não treinou</h3>
-            <p class="screen-story-desc">
-              Cada carteira é escolhida com dados até uma data e avaliada depois dela. A tela mostra o desempenho desde 2013 e uma validação num período reservado (desde 10/2024), comparando a escolha com as alternativas que o próprio sistema descartou.
-            </p>
-            <ul class="screen-story-bullets">
-              <li><span class="screen-story-check">✓</span><span><strong>Métricas:</strong> Sharpe, CAGR, volatilidade, máxima queda e retorno total.</span></li>
-              <li><span class="screen-story-check">✓</span><span><strong>Referências:</strong> Ibovespa e S&amp;P 500 convertido para reais.</span></li>
-              <li><span class="screen-story-check">✓</span><span><strong>Resultado honesto:</strong> melhor Sharpe de 0,46 contra 0,09 do Ibovespa no período, sem esconder as carteiras que ficaram abaixo.</span></li>
-            </ul>
-          </div>
-        </article>
-
-        <article class="screen-story-card reverse">
-          <div class="screen-story-visual" data-zoom-img="/assets/imagens_projetos/umbrax/tela_02.webp" data-zoom-title="Laboratório de estresse" title="Clique para ampliar">
-            <img src="/assets/imagens_projetos/umbrax/tela_02.webp" alt="Laboratório de estresse com 10 cenários" loading="lazy">
-          </div>
-          <div class="screen-story-copy">
-            <span class="screen-story-badge">02 · CENÁRIOS</span>
-            <h3 class="screen-story-title">Como cada carteira reage a choques</h3>
-            <p class="screen-story-desc">
-              Dez cenários macroeconômicos com probabilidade estimada para 1 ano: consenso de mercado, corte e alta da Selic, salto do dólar, recessão, entre outros. O efeito em cada ação depende de setor, endividamento, margem e dividendos tirados dos balanços.
-            </p>
-            <ul class="screen-story-bullets">
-              <li><span class="screen-story-check">✓</span><span><strong>Horizontes:</strong> 6 meses, 1 ano e 2 anos.</span></li>
-              <li><span class="screen-story-check">✓</span><span><strong>Ranking por cenário:</strong> carteira campeã e carteira mais sensível.</span></li>
-            </ul>
-          </div>
-        </article>
-
-        <article class="screen-story-card">
-          <div class="screen-story-visual" data-zoom-img="/assets/imagens_projetos/umbrax/tela_03.webp" data-zoom-title="Risco por carteira" title="Clique para ampliar">
-            <img src="/assets/imagens_projetos/umbrax/tela_03.webp" alt="Tabela de risco por carteira e drawdown" loading="lazy">
-          </div>
-          <div class="screen-story-copy">
-            <span class="screen-story-badge">03 · RISCO</span>
-            <h3 class="screen-story-title">Risco lado a lado com o retorno</h3>
-            <p class="screen-story-desc">
-              Volatilidade anualizada, máxima queda, VaR 95%, correlação média, índice de diversificação e beta contra o Ibovespa, além do gráfico de drawdown de todas as carteiras.
-            </p>
-            <ul class="screen-story-bullets">
-              <li><span class="screen-story-check">✓</span><span><strong>Covariância estável:</strong> encolhimento de Ledoit-Wolf para os pesos não oscilarem demais.</span></li>
-              <li><span class="screen-story-check">✓</span><span><strong>Três modos:</strong> carteira otimizada, comparação e pesos iguais (1/N).</span></li>
-            </ul>
-          </div>
-        </article>
-
-        <article class="screen-story-card reverse">
-          <div class="screen-story-visual" data-zoom-img="/assets/imagens_projetos/umbrax/tela_04.webp" data-zoom-title="Comparação de ativos" title="Clique para ampliar">
-            <img src="/assets/imagens_projetos/umbrax/tela_04.webp" alt="Comparação de ações da B3" loading="lazy">
-          </div>
-          <div class="screen-story-copy">
-            <span class="screen-story-badge">04 · MERCADO</span>
-            <h3 class="screen-story-title">Qualquer ação da B3 em segundos</h3>
-            <p class="screen-story-desc">
-              Digite os códigos e o painel mostra preço atual, Sharpe, CAGR, volatilidade, máxima queda e o retorno acumulado no período escolhido.
-            </p>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section class="engineering-grid" style="margin-top: 56px;">
-      <div class="eng-card">
-        <h3 class="eng-card-title">Por que construí</h3>
-        <p class="eng-card-text">
-          Queria testar, com dados reais, se as teorias de carteira que estudei funcionam na bolsa brasileira, e medir o risco de cada escolha em vez de olhar só o retorno.
-        </p>
-      </div>
-      <div class="eng-card">
-        <h3 class="eng-card-title">As 7 estratégias</h3>
-        <p class="eng-card-text">
-          Investidor defensivo de Graham, análise técnica (Murphy e Wilder), ciclo econômico (Investment Clock), Markowitz, All Weather de Dalio, dividendos de Geraldine Weiss e uma carteira multifator. Os pesos saem de máximo Sharpe, mínima variância, paridade de risco ou pesos iguais.
-        </p>
-      </div>
-      <div class="eng-card">
-        <h3 class="eng-card-title">O que aprendi</h3>
-        <p class="eng-card-text">
-          Resultado bonito dentro da amostra quase sempre cai fora dela. Por isso o painel separa os períodos e compara cada escolha com as alternativas, em vez de mostrar só o melhor número.
-        </p>
-      </div>
-    </section>
-
-    <section class="methodology-box" style="margin-top: 40px;">
-      <h2 style="font-size: 16px; font-weight: 600; color: var(--color-text-main); margin-bottom: 8px;">Como funciona por dentro</h2>
-      <p style="font-size: 13px; color: var(--color-text-muted); margin-bottom: 20px;">Do dado bruto à tela.</p>
-      <div class="block-diagram">
-        <div class="block-step">
-          <div class="block-step-num">01 · DADOS</div>
-          <h4 class="block-step-title">CVM e B3</h4>
-          <p class="block-step-desc">Demonstrações padronizadas (DFP/ITR) da CVM e séries de preço da B3.</p>
-        </div>
-        <div class="block-step">
-          <div class="block-step-num">02 · TRATAMENTO</div>
-          <h4 class="block-step-title">Pandas e NumPy</h4>
-          <p class="block-step-desc">Indicadores contábeis, retornos e covariâncias, com tratamento de dados faltantes.</p>
-        </div>
-        <div class="block-step">
-          <div class="block-step-num">03 · MODELOS</div>
-          <h4 class="block-step-title">SciPy e scikit-learn</h4>
-          <p class="block-step-desc">Seleção de ativos, otimização dos pesos, backtest, Monte Carlo e estresse.</p>
-        </div>
-        <div class="block-step">
-          <div class="block-step-num">04 · TELA</div>
-          <h4 class="block-step-title">Flask e Plotly</h4>
-          <p class="block-step-desc">Painel web com login, navegação rápida entre telas e gráficos interativos.</p>
-        </div>
-      </div>
-      <div class="methodology-footer-bar">
-        <div class="methodology-stack-wrapper">
-          <span class="methodology-stack-label">STACK:</span>
-          <span class="methodology-stack-items">Python · Pandas · NumPy · SciPy · scikit-learn · Flask · Plotly · pytest · Render</span>
-        </div>
-        <div style="display: flex; gap: 10px; flex-wrap: wrap; align-items: center;">
-          <button type="button" class="btn btn-primary methodology-stack-btn" data-launch-app="umbrax" style="background: rgba(16, 185, 129, 0.14); border-color: rgba(16, 185, 129, 0.45); color: #34D399;"><span>Abrir sistema</span></button>
-        </div>
-      </div>
-    </section>
-
-    <div class="integrity-box" style="margin-top: 36px;">
-      <div class="integrity-icon">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#38BDF8" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
-      </div>
-      <p class="integrity-text">
-        <strong>Aviso:</strong> projeto de estudo, não é recomendação de investimento. Os números mudam conforme os dados são atualizados. O sistema tem login e roda no plano gratuito do Render (o primeiro acesso pode levar cerca de 1 minuto); para um usuário de demonstração, <a href="/contato?projeto=umbrax" style="color: #38BDF8;">fale comigo</a>.
-      </p>
-    </div>
-
-    <section class="executive-cta-card" style="margin-top: 48px;">
-      <h2 class="executive-cta-title">Veja também o ActuariaOS</h2>
-      <p class="executive-cta-desc">Sistema de cálculo atuarial com Vida, Não-Vida, Saúde, ERM e IFRS 17.</p>
-      <div class="executive-cta-btns">
-        <a href="/projetos/actuariaos" class="lp-btn lp-btn-solid" style="padding: 12px 28px; font-size: 13px;">Estudo de caso do ActuariaOS</a>
-        <a href="/projetos" class="lp-btn lp-btn-outline" style="padding: 12px 28px; font-size: 13px;">Voltar para projetos</a>
-      </div>
-    </section>
-  </main>
-
-  <div class="screenshot-lightbox-modal" id="screenshot-lightbox" role="dialog" aria-modal="true" aria-label="Imagem ampliada">
-    <div class="screenshot-lightbox-inner">
-      <div class="screenshot-lightbox-top">
-        <span id="lightbox-title">Imagem ampliada</span>
-        <button class="screenshot-lightbox-close" id="lightbox-close" aria-label="Fechar">FECHAR [ESC]</button>
-      </div>
-      <img src="" id="lightbox-img" class="screenshot-lightbox-img" alt="Tela ampliada">
-    </div>
-  </div>
-
-            <footer class="lp-footer site-footer">
-    <div class="home-stage site-footer-inner">
-      <span>CARLOS ALBERTO · CIÊNCIAS ATUARIAIS, RISCOS E FINANÇAS · BAYEUX - PB</span>
-    </div>
-  </footer>
-
-  <script src="/app.js"></script>
-  <script src="/apps-launcher.js"></script>
+  constructor(props) { super(props); this.state = { z: -1 }; }
+  componentDidMount() { this.fxMount(); this.ek = (e) => { if (e.key === 'Escape' && this.state.z >= 0) this.setState({ z: -1 }); }; document.addEventListener('keydown', this.ek); }
+  componentWillUnmount() { document.removeEventListener('keydown', this.ek); }
+  renderVals() {
+    const z = this.state.z, I = [{"src": "/assets/site/umbrax-red-radar.webp", "alt": "RED KEY: radar que compara os indicadores de duas empresas, aqui Vale e Petrobras."}, {"src": "/assets/site/umbrax-black-mercado.webp", "alt": "BLACK KEY: visão de mercado."}, {"src": "/assets/site/umbrax-black-desempenho.webp", "alt": "BLACK KEY: desempenho fora da amostra de cada carteira, desde 2013."}, {"src": "/assets/site/umbrax-black-estresse.webp", "alt": "BLACK KEY: laboratório de estresse, com as carteiras sob dez cenários."}];
+    I.push({ src: '/assets/site/umbrax-gold-inicio.webp', alt: 'Tela inicial da GOLD KEY: conta-giros, área para inserir a planilha e botão Ligar o motor.' });
+    const tz = { on: z >= 0, src: z >= 0 ? I[z].src : '', alt: z >= 0 ? I[z].alt : '', c: () => this.setState({ z: -1 }), k: (e) => { if (e.key === 'Tab') e.preventDefault(); if (e.key === 'Escape') this.setState({ z: -1 }); } };
+    tz.g = () => this.setState({ z: I.length - 1 });
+    I.forEach((x, i) => { tz['t' + i] = () => this.setState({ z: z === i ? -1 : i }); tz['e' + i] = z === i ? 'true' : 'false'; });
+    return { tz };
+  }
+}
+dcMount(Component);
+</script>
 </body>
 </html>

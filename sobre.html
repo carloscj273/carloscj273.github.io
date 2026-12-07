@@ -17,379 +17,388 @@
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <!-- /compartilhamento -->
+  <meta name="robots" content="index, follow">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700;1,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/styles.css?v=20261205c">
+  <link href="https://fonts.googleapis.com/css2?family=PT+Sans+Narrow:wght@400;700&amp;family=PT+Sans:wght@400;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:#774E2B;text-decoration:none}a:hover{text-decoration:underline}
+.w{max-width:1200px;margin:0 auto;padding:0 40px;box-sizing:border-box}
+.d{font-family:'PT Sans Narrow',sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.01em;line-height:1}
+.h2{margin:0;font-family:'PT Sans Narrow',sans-serif;font-weight:700;text-transform:uppercase;font-size:40px;line-height:1;color:#261D19;letter-spacing:.01em}
+.sub{margin:10px 0 0;font-size:16px;color:#675C54;max-width:640px}
+.sec{padding-top:88px;padding-bottom:88px}
+.btn{display:inline-block;font-size:15px;font-weight:600;border-radius:4px;padding:12px 22px;text-decoration:none!important}
+.bp{background:#D6A877;color:#261D19}
+.bn{background:#261D19;color:#FFFFFF}
+.bo{border:1px solid #D8CFC6;color:#261D19}
+.bod{border:1px solid #5A4F47;color:#FFFFFF}
+.card{background:#FFFFFF;border:1px solid #E7E0D8;border-radius:6px;box-sizing:border-box;min-width:0;overflow:hidden}
+.cat{font-size:13px;font-weight:600;color:#774E2B}
+.dev{font-size:13px;font-weight:600;color:#B45309}.ok{font-size:13px;font-weight:600;color:#047857}
+.meta{font-size:14px;color:#675C54}
+.ph{color:#B45309}
+.band{background:#F4EFEA;border-bottom:1px solid #E7E0D8}
+.lb{display:block;font-size:14px;font-weight:600;color:#261D19;margin-bottom:6px}
+.fld{width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #D8CFC6;border-radius:4px;padding:11px 12px;color:#261D19;font:15px 'PT Sans',sans-serif}
+.toc a{display:block;padding:7px 0 7px 14px;font-size:14px;color:#5A4F47;border-left:2px solid #E7E0D8}
+.s3{padding-top:44px}
+.s3 h2{margin:0 0 12px;font-size:24px;font-weight:600;color:#261D19;letter-spacing:-.01em}
+.s3 p{margin:0 0 14px}
+</style>
+<style>
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@keyframes grow{from{width:0}}
+@keyframes swap{from{opacity:.35}to{opacity:1}}
+.band h1,.band h1 + p{animation:rise .6s cubic-bezier(.2,.7,.2,1) both}
+.band h1 + p{animation-delay:.12s}
+header nav a:not(.btn){transition:color .15s,box-shadow .15s}
+header nav a:not(.btn):hover{color:#FFFFFF !important;text-decoration:none}
+.btn{transition:transform .15s,background-color .15s,border-color .15s,color .15s}
+.btn:hover{transform:translateY(-1px)}
+.bo:hover{border-color:#261D19}
+.bod:hover{border-color:#D8CFC6}
+</style>
+<style>
+.ce{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:32px;border-top:2px solid #261D19}
+.ce li{display:flex;flex-direction:column;gap:2px;padding:14px 0;border-bottom:1px solid #E7E0D8;transition:padding .2s}
+.ce li:hover{padding-left:8px}
+.ce b{font-weight:600;font-size:15px;color:#261D19}
+.ce span{font-size:13px;color:#675C54}
+</style>
+<style>
+.ce li{animation:rise .5s ease-out both}
+.ce li:nth-child(2){animation-delay:.05s}.ce li:nth-child(3){animation-delay:.1s}.ce li:nth-child(4){animation-delay:.15s}
+.ce li:nth-child(5){animation-delay:.2s}.ce li:nth-child(6){animation-delay:.25s}.ce li:nth-child(7){animation-delay:.3s}
+.ce li:nth-child(8){animation-delay:.35s}.ce li:nth-child(9){animation-delay:.4s}
+</style>
+<style>
+.nx{background:#F7F3EE}
+.nxr{position:relative;height:212px;width:12px;margin:-113px auto 0}
+.nxl{position:absolute;left:5px;top:0;width:2px;height:188px;background:#D6A877;transform-origin:top;animation:nxg 1s cubic-bezier(.2,.7,.2,1) both}
+.nxd{position:absolute;left:0;top:188px;width:12px;height:12px;border-radius:50%;background:#8E5F36;animation:rise .4s ease-out .8s both}
+.nxd::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #8E5F36;animation:ring 2.4s ease-out 1.2s infinite}
+@keyframes nxg{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+.nxk{font-size:18px;color:#8E5F36;letter-spacing:.04em;animation:rise .5s ease-out .9s both}
+.nxh{margin:28px auto 0;max-width:900px;animation:rise .6s cubic-bezier(.2,.7,.2,1) 1s both}
+.nxp{margin:18px auto 0;max-width:560px;font-size:17px;color:#5A4F47;animation:rise .6s ease-out 1.1s both}
+.nxb{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:28px;animation:rise .6s ease-out 1.2s both}
+@media (prefers-reduced-motion: reduce){.nxl,.nxd,.nxd::after,.nxk,.nxh,.nxp,.nxb{animation:none}}
+</style>
+<style>
+.tw .du{margin-top:10px}
+.tw .du .lb{justify-content:flex-start;gap:6px;margin-top:0;font-size:13px}
+.tw .du .lb span+span:before{content:"· ";color:#A89C92}
+.sec.tw{padding-bottom:40px}
+.nx .nxr{height:112px;margin-top:-64px}
+.nx .nxl{height:88px}
+.nx .nxd{top:88px}
+.ev + .ev{margin-top:-64px}
+.btn.ic{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;font-size:16px}
+.btn.ic .ar{transition:transform .2s}.btn.ic:hover .ar{transform:translateX(4px)}
+.nxb a.btn:hover{transform:translateY(-2px)}
+@media (max-width:800px){.ev + .ev{margin-top:0}}
+</style>
+<style>
+.pf{padding-top:64px;padding-bottom:64px}
+.sec.tw{padding-top:72px}
+.pfg{display:grid;grid-template-columns:380px minmax(0,1fr);gap:72px;align-items:center}
+.pfph{position:relative;margin:0 16px 16px 0}
+.pfph:before{content:"";position:absolute;inset:16px -16px -16px 16px;background:#261D19;border-radius:6px;transition:transform .4s cubic-bezier(.2,.7,.2,1)}
+.pfph img{position:relative;display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center top;border-radius:6px;transition:transform .4s cubic-bezier(.2,.7,.2,1)}
+.pfph:hover img{transform:translate(-4px,-4px)}
+.pfph:hover:before{transform:translate(4px,4px)}
+.pfl{margin:18px 0 0;font-size:22px;line-height:1.5;color:#261D19}
+.pfb{margin:14px 0 0;font-size:16px;color:#5A4F47}
+.pff{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:28px 0 0;padding:20px 0 0;border-top:1px solid #E7E0D8}
+.pff dt{font-size:13px;font-weight:600;color:#675C54}
+.pff dd{margin:4px 0 0;font-size:15px;line-height:1.5;color:#261D19}
+.pfa{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:24px;font-size:15px;font-weight:600}
+.pfa a{color:#8E5F36}
+.pfa a span{display:inline-block;transition:transform .2s}
+.pfa a:hover{text-decoration:none}.pfa a:hover span{transform:translate(3px,-1px)}
+.pc{margin-top:80px}
+.pcl{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:2px solid #261D19}
+.pcl li{display:flex;flex-direction:column;gap:6px;padding:20px 24px 22px 0;border-bottom:1px solid #E7E0D8;transition:background-color .2s,padding .2s}
+.pcl li+li{padding-left:24px;border-left:1px solid #E7E0D8}
+.pcl li:hover{background:#F7F3EE}
+.pck{font-size:13px;font-weight:600;color:#8E5F36}
+.pcl b{font-size:18px;font-weight:600;line-height:1.35;color:#261D19}
+.pco{margin:16px 0 0;font-size:14px;color:#675C54}
+@media (prefers-reduced-motion:reduce){.pfph img,.pfph:before{transition:none}}
+@media (max-width:900px){.pfg{grid-template-columns:1fr}.pfph{max-width:380px}.pff,.pcl{grid-template-columns:1fr}.pcl li+li{padding-left:0;border-left:0}}
+</style>
+<style>
+.pff{grid-template-columns:1fr 1fr}
+.pfi{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:22px;padding-top:18px;border-top:1px solid #E7E0D8}
+.pfi>div{display:flex;flex-direction:column;line-height:1.35}
+.pfi .d{font-size:30px;line-height:1;color:#D8CFC6;transition:color .2s}
+.pfi>div:first-child .d{color:#8E5F36}
+.pfi>div:hover .d{color:#8E5F36}
+.pfi b{margin-top:8px;font-size:15px;font-weight:600;color:#261D19}
+.pfi span:not(.d){font-size:13px;color:#675C54}
+.pfi em{margin-top:4px;font-style:normal;font-size:12px;color:#A89C92}
+.pfo{margin:20px 0 0;font-size:15px;color:#5A4F47}
+@media (max-width:900px){.pfi{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<style>
+@media (max-width:800px){
+body .tlc{overflow-x:clip}
+body .tlc .rail,body .tlc .fill{left:8px}
+body .tlc .yy{text-align:left}
+body .tlc .yy span{padding-left:28px;font-size:32px}
+body .tlc .ev,body .tlc .ev.l,body .tlc .ev.r{width:100%;margin-left:0;padding-left:36px;padding-right:0}
+body .tlc .ev.l .dot,body .tlc .ev.r .dot{left:2px;right:auto}
+body .tlc .ev .tick{display:none}
+}
+</style>
+<style>
+body .tlc .fill{background:#8E5F36}
+</style>
+<style>
+@media (max-width:600px){body .d[style*="font-size: 64px"]{font-size:44px!important}body .d[style*="font-size: 40px"]{font-size:32px!important}body .oht h3{font-size:26px}}
+</style>
+<style>
+/* 7. foco visível no teclado */
+:focus-visible{outline:2px solid #8E5F36;outline-offset:3px}
+header :focus-visible,footer :focus-visible,[style*="background: #261D19"] :focus-visible,[style*="background: #1E1713"] :focus-visible,.lbx :focus-visible{outline-color:#D6A877}
+/* 6. sublinhado que cresce nos links de texto */
+p a:not([class]){text-decoration:none;background-image:linear-gradient(currentColor,currentColor);background-repeat:no-repeat;background-position:0 100%;background-size:0 1px;transition:background-size .25s ease}
+p a:not([class]):hover{text-decoration:none;background-size:100% 1px}
+/* 8. cabeçalho fixo no desktop, com linha ao rolar */
+@media (min-width:701px){header{position:sticky;top:0;z-index:40}[id]{scroll-margin-top:96px}}
+@supports (animation-timeline: scroll()){
+@keyframes hdl{from{box-shadow:0 0 0 rgba(0,0,0,0)}to{box-shadow:0 1px 0 #4A3E36,0 12px 24px -18px rgba(0,0,0,.6)}}
+header{animation:hdl linear both;animation-timeline:scroll(root);animation-range:0 120px}
+}
+/* 1. animações esperam a seção aparecer */
+.rv-wait,.rv-wait *{animation-play-state:paused!important}
+.tlc.rv-io .ev .cd,.tlc.rv-io .yy span{animation-delay:.05s!important}
+/* 5. contagem dos números */
+.cn,.ibs .d{font-variant-numeric:tabular-nums}
+/* 9. transição suave entre páginas */
+@view-transition{navigation:auto}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.2s}
+/* 2. imagem ampliada */
+.zb{display:block;width:100%;padding:0;margin:0;border:0;background:none;cursor:zoom-in;text-align:inherit;font:inherit;color:inherit}
+.zb img{display:block}
+.lbx{position:fixed;inset:0;z-index:80;display:grid;place-items:center;padding:56px 4vw 32px;background:rgba(30,23,19,.95);cursor:zoom-out;animation:lbf .2s ease both}
+.lbx figure{margin:0;max-width:min(1400px,100%);display:flex;flex-direction:column;align-items:center}
+.lbx img{display:block;max-width:100%;max-height:calc(100vh - 140px);width:auto;height:auto;border-radius:6px;box-shadow:0 24px 60px -24px rgba(0,0,0,.7);animation:lbz .25s cubic-bezier(.2,.7,.2,1) both}
+.lbx figcaption{margin-top:14px;max-width:760px;font-size:14px;line-height:1.5;color:#D8CFC6;text-align:center}
+.lbc{position:fixed;top:16px;right:16px;display:grid;place-items:center;width:44px;height:44px;border:1px solid #4A3E36;border-radius:50%;background:#261D19;color:#FFFFFF;cursor:pointer}
+.lbc:hover{border-color:#D6A877}
+@keyframes lbf{from{opacity:0}}
+@keyframes lbz{from{opacity:0;transform:scale(.97)}}
+@media (prefers-reduced-motion:reduce){.lbx,.lbx img{animation:none}@view-transition{navigation:none}}
+</style>
+<style>
+/* ---------- entradas (tocam ao carregar e ao clicar em Reproduzir) ---------- */
+@keyframes ln0{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@keyframes ln1{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@keyframes inL0{from{opacity:0;transform:translateX(-48px)}to{opacity:1;transform:none}}
+@keyframes inL1{from{opacity:0;transform:translateX(-48px)}to{opacity:1;transform:none}}
+@keyframes inR0{from{opacity:0;transform:translateX(48px)}to{opacity:1;transform:none}}
+@keyframes inR1{from{opacity:0;transform:translateX(48px)}to{opacity:1;transform:none}}
+@keyframes yy0{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes yy1{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes br0{from{width:0}to{width:var(--w)}}
+@keyframes br1{from{width:0}to{width:var(--w)}}
+@keyframes ring{0%{transform:scale(1);opacity:.7}100%{transform:scale(2.6);opacity:0}}
+@keyframes mq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes mqr{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+@keyframes rot{0%,20%{transform:translateY(0)}25%,45%{transform:translateY(-25%)}50%,70%{transform:translateY(-50%)}75%,95%{transform:translateY(-75%)}100%{transform:translateY(0)}}
+
+.tw{position:relative}
+.lg{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 28px;margin-top:18px;font-size:14px;font-weight:600}
+.lg span{cursor:default;padding:4px 0;border-bottom:2px solid transparent;transition:border-color .2s}
+.lg span:hover{border-bottom-color:currentColor}
+.lg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:8px;background:currentColor}
+.tw:has(.lg [data-k=t]:hover) .ev:not([data-k=t]),
+.tw:has(.lg [data-k=u]:hover) .ev:not([data-k=u]),
+.tw:has(.lg [data-k=r]:hover) .ev:not([data-k=r]){opacity:.18 !important;filter:grayscale(1)}
+
+.tlc{position:relative;margin-top:64px}
+.tlc .rail{position:absolute;left:50%;top:0;bottom:0;width:2px;margin-left:-1px;background:#E7E0D8}
+.tlc .fill{position:absolute;left:50%;top:0;bottom:0;width:2px;margin-left:-1px;background:#D6A877;transform-origin:top;animation:var(--ln) 3.2s cubic-bezier(.4,0,.2,1) both}
+.yy{position:relative;text-align:center;margin:12px 0 32px}
+.yy span{display:inline-block;background:#F7F3EE;padding:6px 18px;font-family:'PT Sans Narrow',sans-serif;font-weight:700;font-size:40px;line-height:1;color:#261D19;position:relative;animation:var(--yy) .5s ease-out both;animation-delay:var(--d)}
+.ev{position:relative;width:50%;box-sizing:border-box;margin-bottom:24px;transition:opacity .25s,filter .25s}
+.ev.l{padding-right:52px}
+.ev.r{margin-left:50%;padding-left:52px}
+.ev.l .cd{animation:var(--inl) .7s cubic-bezier(.2,.7,.2,1) both;animation-delay:var(--d)}
+.ev.r .cd{animation:var(--inr) .7s cubic-bezier(.2,.7,.2,1) both;animation-delay:var(--d)}
+.ev .dot{position:absolute;top:26px;width:14px;height:14px;border-radius:50%;background:#FFFFFF;border:2px solid var(--c);box-sizing:border-box;z-index:1;transition:background .2s}
+.ev.l .dot{right:-7px}.ev.r .dot{left:-7px}
+.ev .tick{position:absolute;top:32px;width:40px;border-top:1px solid #D8CFC6;transition:border-color .2s}
+.ev.l .tick{right:7px}.ev.r .tick{left:7px}
+.ev.now .dot:before{content:"";position:absolute;inset:-2px;border-radius:50%;border:2px solid var(--c);animation:ring 2s ease-out infinite}
+.cd{display:flex;gap:18px;align-items:flex-start;background:#FFFFFF;border:1px solid #E7E0D8;border-radius:6px;padding:18px 20px;transition:transform .2s,border-color .2s,box-shadow .2s}
+.ev:hover .cd{transform:translateY(-2px);border-color:var(--c);box-shadow:0 10px 24px -14px rgba(38,29,25,.35)}
+.ev:hover .dot{background:var(--c)}
+.ev:hover .tick{border-color:var(--c)}
+.cd .bd{flex:1;min-width:0}
+.cd .k{font-size:13px;font-weight:600;color:var(--c)}
+.cd b{display:block;margin-top:4px;font-size:18px;font-weight:600;color:#261D19;line-height:1.35}
+.cd .s{display:block;margin-top:2px;font-size:15px;color:#675C54}
+.cd .ds{max-height:0;opacity:0;overflow:hidden;margin:0;font-size:14px;color:#4A3E36;transition:max-height .35s,opacity .35s,margin .35s}
+.ev:hover .ds{max-height:90px;opacity:1;margin-top:10px}
+.du{margin-top:12px}
+.du .tr{height:6px;background:#F0EBE5;border-radius:3px;overflow:hidden}
+.du .bf{height:6px;border-radius:3px;background:var(--c);animation:var(--br) 1.2s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--d) + .5s)}
+.du .lb{display:flex;justify-content:space-between;margin-top:6px;font-size:12px;color:#675C54}
+.cv{flex:0 0 52px;height:66px;background:#261D19;border-radius:3px;display:flex;flex-direction:column;justify-content:space-between;padding:7px 7px 6px;box-sizing:border-box;transition:transform .25s}
+.ev:hover .cv{transform:rotate(-4deg)}
+.cv i{display:block;height:2px;background:#4A3E36;margin-bottom:3px}
+.cv i:first-child{background:#D6A877;width:60%}
+.cv span{font-family:'PT Sans Narrow',sans-serif;font-weight:700;font-size:13px;line-height:1;color:#FFFFFF;text-transform:uppercase}
+.rp{font:inherit;font-size:14px;font-weight:600;color:#774E2B;background:transparent;border:1px solid #D8CFC6;border-radius:4px;padding:8px 14px;cursor:pointer}
+.rp:hover{border-color:#774E2B}
+
+/* ---------- competências em faixas ---------- */
+.mqw{overflow:hidden;border-top:1px solid #E7E0D8;border-bottom:1px solid #E7E0D8;padding:22px 0}
+.mqw + .mqw{border-top:0}
+.mqt{display:flex;width:max-content;animation:mq 48s linear infinite}
+.mqw.rv .mqt{animation-name:mqr;animation-duration:56s}
+.mqw:hover .mqt{animation-play-state:paused}
+.mqt span{font-family:'PT Sans Narrow',sans-serif;font-weight:700;text-transform:uppercase;font-size:56px;line-height:1;color:#D8CFC6;padding:0 26px;white-space:nowrap;transition:color .2s}
+.mqt span:hover{color:#261D19}
+.mqt em{font-style:normal;color:#D6A877;font-size:40px;align-self:center}
+
+/* ---------- contato ---------- */
+.rw{display:inline-block;height:1.15em;overflow:hidden;vertical-align:bottom}
+.rw > span{display:flex;flex-direction:column;animation:rot 10s cubic-bezier(.7,0,.3,1) infinite}
+.rw > span > span{height:1.15em;line-height:1.15em;color:#8E5F36}
+.cta a.btn{transition:transform .2s}
+.cta a.btn:hover{transform:translateY(-2px)}
+</style>
 </head>
 <body>
-  <div class="grid-background"></div>
+<div id="dc-root"><div style="min-height: 100vh; background: #FFFFFF; color: #4A3E36; font-family: 'PT Sans', sans-serif; font-size: 16px; line-height: 1.6">
+<header style="background: #261D19; border-bottom: 1px solid #332821">
+<div class="w" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding-top: 16px; padding-bottom: 16px">
+<a href="/" style="display: flex; flex-direction: column; text-decoration: none"><span class="d" style="font-size: 26px; color: #FFFFFF">Carlos Alberto</span><span style="font-size: 12px; color: #A89C92">Ciências Atuariais · Gestão de Riscos</span></a>
+<nav aria-label="Principal" style="display: flex; flex-wrap: wrap; align-items: center; gap: 32px; font-size: 15px; font-weight: 500">
+<a href="/" style="color: #A89C92; padding: 6px 0">Início</a>
+<a href="/projetos" style="color: #A89C92; padding: 6px 0">Projetos</a>
+<a href="/sobre" style="color: #FFFFFF; box-shadow: inset 0 -2px 0 #D6A877; padding: 6px 0">Sobre</a>
+<a href="/contato" style="color: #A89C92; padding: 6px 0">Contato</a>
+</nav>
+</div>
+</header>
+<section class="band"><div class="w" style="padding-top: 44px; padding-bottom: 44px">
+<h1 class="d" style="margin: 0; font-size: 64px; color: #261D19">Sobre mim</h1>
+</div></section>
+<div class="w pf">
+<div class="pfg"><figure class="pfph"><img src="/assets/perfil-sobre.jpg" alt="Carlos Alberto"></figure><div class="pft"><h2 class="h2" style="font-size: 34px">Perfil</h2><p class="pfl">Minha atuação se apoia no rigor técnico, na rastreabilidade dos dados e na construção de processos auditáveis.</p><p class="pfb">Não parto de suposições: valido a origem de cada dado, cruzo informações entre sistemas até zerar as divergências e fundamento cada conclusão em evidência empírica. Uma entrega só tem valor real se for transparente e replicável; por isso documento as regras de negócio e construo a governança desde a base. Prefiro soluções diretas, limpas e funcionais a enfeites, e transformo tarefas repetitivas em rotinas automatizadas para evitar falhas manuais.</p><dl class="pff"><div><dt>Formação</dt><dd>Ciências Atuariais, UFPB<br>conclusão em mar. 2027</dd></div><div><dt>Atendimento</dt><dd>Remoto, projetos<br>sob demanda</dd></div></dl><div class="pfi" role="list" aria-label="Idiomas"><div role="listitem"><span class="d">EN</span><b>Inglês</b><span>avançado</span></div><div role="listitem"><span class="d">FR</span><b>Francês</b><span>intermediário</span></div><div role="listitem"><span class="d">DE</span><b>Alemão</b><span>básico</span></div><div role="listitem"><span class="d">JA</span><b>Japonês</b><span>básico</span></div></div><div class="pfa"><a href="https://www.linkedin.com/in/carlosalbertogb" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a><a href="https://github.com/carloscj273" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a><a href="/contato">Enviar mensagem <span aria-hidden="true">→</span></a></div></div></div>
+<section class="pc"><h2 class="h2" style="font-size: 34px">Certificações</h2><ol class="pcl"><li><span class="pck">Enap · 2024</span><b>Introdução à Gestão de Riscos</b></li><li><span class="pck">Udemy · 2025</span><b>Gestão de Riscos e Compliance</b></li><li><span class="pck">Udemy · 2025</span><b>Fraud Risk Analytics and Prevention</b></li></ol><p class="pco">Outros cursos: Gestão de Crises no Setor Público, Gestão de Conflitos e Negociação, Gestão Pessoal e Emotional Intelligence (Enap, 2025); Comunicação e Oratória (Udemy, 2026).</p></section>
+</div>
+<section style="border-top: 1px solid #E7E0D8; background: #F7F3EE">
+<div class="w sec tw" style="--ln: ln0; --inl: inL0; --inr: inR0; --yy: yy0; --br: br0">
+<div style="text-align: center">
+<h2 class="h2">Trajetória</h2>
+</div>
+<div class="tlc"><div class="rail"></div><div class="fill"></div><div class="yy"><span style="--d: 0.20s">2021</span></div><div class="ev l now" data-k="u" style="--c: #8E5F36; --d: 0.35s"><span class="tick"></span><span class="dot"></span><div class="cd"><div class="bd"><div class="k">Universidade · ago.</div><b>Bacharelado em Ciências Atuariais</b><span class="s">Universidade Federal da Paraíba</span><div class="du"><div class="lb"><span>ago. 2021</span><span>conclusão em mar. 2027</span></div></div><p class="ds">Instrutor de seis minicursos no COLABORATUÁRIOS.</p></div></div></div><div class="yy"><span style="--d: 0.57s">2023</span></div><div class="ev l" data-k="u" style="--c: #8E5F36; --d: 0.72s"><span class="tick"></span><span class="dot"></span><div class="cd"><div class="bd"><div class="k">Universidade · jun.</div><b>Cofundador e CEO da Aegis Jr.</b><span class="s">Consultoria Atuarial Jr.</span><div class="du"><div class="lb"><span>jun. 2023</span><span>até nov. 2026</span></div></div><p class="ds">Diretoria executiva e governança: código de ética, procedimentos, NDAs e LGPD. Programa de trainee com 12 aulas.</p></div></div></div><div class="ev r now" data-k="t" style="--c: #261D19; --d: 0.94s"><span class="tick"></span><span class="dot"></span><div class="cd"><div class="bd"><div class="k">Trabalho · desde jul.</div><b>Auxiliar de Escritório, Orçamentos</b><span class="s">Prefeitura Municipal de Bayeux</span><div class="du"><div class="lb"><span>jul. 2023</span><span>até hoje</span></div></div><p class="ds">Execução orçamentária, controle de despesas, gestão documental e trilhas de auditoria.</p></div></div></div><div class="yy"><span style="--d: 1.16s">2024</span></div><div class="ev l" data-k="u" style="--c: #8E5F36; --d: 1.31s"><span class="tick"></span><span class="dot"></span><div class="cd"><div class="bd"><div class="k">Universidade</div><b>Monitor de Teoria Atuarial I</b><span class="s">UFPB</span><p class="ds">Monitoria da disciplina de Teoria Atuarial I.</p></div></div></div><div class="ev r" data-k="r" style="--c: #B45309; --d: 1.53s"><span class="tick"></span><span class="dot"></span><div class="cd"><div class="bd"><div class="k">Competição</div><b>CAS e Swiss Re</b><span class="s">Competição universitária</span><p class="ds">Seguros Gerais (P&amp;C): sinistralidade e modelagem de riscos.</p></div></div></div><div class="yy"><span style="--d: 1.75s">2025</span></div><div class="ev l" data-k="r" style="--c: #B45309; --d: 1.90s"><span class="tick"></span><span class="dot"></span><div class="cd"><div class="bd"><div class="k">Programa internacional</div><b>CAS Student Central Summer Program</b><span class="s">Casualty Actuarial Society</span><p class="ds">Programa de oito semanas: política de descontos de um seguro residencial.</p></div></div></div><div class="ev r now" data-k="u" style="--c: #8E5F36; --d: 2.12s"><span class="tick"></span><span class="dot"></span><div class="cd"><div class="bd"><div class="k">Universidade · desde 2025</div><b>Presidente do Centro Acadêmico</b><span class="s">Ciências Atuariais, UFPB</span><p class="ds">Representação estudantil do curso.</p></div></div></div><div class="ev l" data-k="r" style="--c: #B45309; --d: 2.34s"><span class="tick"></span><span class="dot"></span><div class="cd"><div class="bd"><div class="k">Prêmio · ago.</div><b>Melhor Artigo de Ciências Atuariais</b><span class="s">11º CONCICAT</span><p class="ds">“Aderência de tábuas de mortalidade versus ajustes de leis de mortalidade”, com o Prof. Luiz Carlos Santos Júnior.</p></div></div></div><div class="ev r now" data-k="t" style="--c: #261D19; --d: 2.56s"><span class="tick"></span><span class="dot"></span><div class="cd"><div class="bd"><div class="k">Trabalho · desde out.</div><b>Estagiário em BPO Financeiro</b><span class="s">ASSET Gestão Financeira</span><div class="du"><div class="lb"><span>out. 2025</span><span>até hoje</span></div></div><p class="ds">Controles preventivos e detectivos em contas a pagar e a receber, conciliação bancária e fechamento mensal.</p></div></div></div><div class="yy"><span style="--d: 2.78s">2026</span></div><div class="ev l" data-k="r" style="--c: #B45309; --d: 2.93s"><span class="tick"></span><span class="dot"></span><div class="cd"><div class="bd"><div class="k">Publicação</div><b>Artigo na USP International Conference on Accounting</b><span class="s">26ª edição</span><p class="ds">“Quanto vale o amanhã: o peso de tábuas teóricas e estimadas sobre a precificação atuarial”.</p></div></div></div><div class="ev r" data-k="r" style="--c: #B45309; --d: 3.15s"><span class="tick"></span><span class="dot"></span><div class="cd"><div class="bd"><div class="k">Competição</div><b>CAS e WTW · 3ª Competição de Casos</b><span class="s">Seguros de automóvel</span><p class="ds">Suficiência da tarifa de RC Automóvel: base de sinistros, ULAE e projeção para 2027.</p></div></div></div></div>
+</div>
+</section>
+<section class="nx"><div class="w" style="padding-top: 0; padding-bottom: 104px; text-align: center">
+<div class="nxr" aria-hidden="true"><span class="nxl"></span><span class="nxd"></span></div>
+<h2 class="h2 nxh" style="font-size: 56px; line-height: 1.05">A trajetória continua.<br>O próximo passo pode ser no seu projeto.</h2>
+<p class="nxp">Cada etapa acima começou com uma conversa. A próxima pode começar com uma mensagem sua.</p>
+<div class="nxb"><a href="/contato" class="btn bn ic"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 7l9 6 9-6"></path></svg>Entrar em contato<span class="ar" aria-hidden="true">→</span></a></div>
+</div></section>
 
-    <header class="site-header site-header-narrow">
-    <div class="header-inner home-stage">
-      <a href="/" class="lp-brand-logo" aria-label="Carlos Alberto - Início">
-        <span class="lp-brand-text">CARLOS ALBERTO</span>
-      </a>
-      <nav class="lp-nav" aria-label="Navegação principal">
-        <a href="/" class="lp-nav-link lp-nav-home">INÍCIO</a>
-        <div class="nav-dropdown-wrapper">
-          <a href="/projetos" class="lp-nav-link has-dropdown">PROJETOS <span class="nav-chevron">▾</span></a>
-          <div class="nav-dropdown-menu nav-dropdown-projects">
-            <div class="nav-projects-list">
-              <a href="/projetos/actuariaos" class="nav-project-row">
-                <div class="nav-proj-info">
-                  <span class="nav-proj-name">ActuariaOS</span>
-                  <span class="nav-proj-stack">Em desenvolvimento · Vida, Não-Vida, Saúde, ERM e IFRS 17</span>
-                </div>
-              </a>
-              <a href="/projetos/umbrax" class="nav-project-row">
-                <div class="nav-proj-info">
-                  <span class="nav-proj-name">U.M.B.R.A.X.</span>
-                  <span class="nav-proj-stack">Carteiras e risco na B3 com dados da CVM</span>
-                </div>
-              </a>
-              <a href="/projetos" class="nav-project-row">
-                <div class="nav-proj-info">
-                  <span class="nav-proj-name">Todos os projetos →</span>
-                </div>
-              </a>
-            </div>
-          </div>
-        </div>
-        <a href="/sobre" class="lp-nav-link active">SOBRE</a>
-        <a href="/contato" class="lp-nav-link">CONTATO</a>
-      </nav>
-    </div>
-  </header>
+<footer style="background: #261D19; color: #A89C92">
+<div class="w" style="padding-top: 28px; padding-bottom: 28px; font-size: 13px; color: #675C54">© 2026 Carlos Alberto</div>
+</footer>
+</div>
+</div><!--/dc-root-->
+<template id="dc-tpl"><div style="min-height: 100vh; background: #FFFFFF; color: #4A3E36; font-family: 'PT Sans', sans-serif; font-size: 16px; line-height: 1.6">
+<header style="background: #261D19; border-bottom: 1px solid #332821">
+<div class="w" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding-top: 16px; padding-bottom: 16px">
+<a href="/" style="display: flex; flex-direction: column; text-decoration: none"><span class="d" style="font-size: 26px; color: #FFFFFF">Carlos Alberto</span><span style="font-size: 12px; color: #A89C92">Ciências Atuariais · Gestão de Riscos</span></a>
+<nav aria-label="Principal" style="display: flex; flex-wrap: wrap; align-items: center; gap: 32px; font-size: 15px; font-weight: 500">
+<a href="/" style="color: #A89C92; padding: 6px 0">Início</a>
+<a href="/projetos" style="color: #A89C92; padding: 6px 0">Projetos</a>
+<a href="/sobre" style="color: #FFFFFF; box-shadow: inset 0 -2px 0 #D6A877; padding: 6px 0">Sobre</a>
+<a href="/contato" style="color: #A89C92; padding: 6px 0">Contato</a>
+</nav>
+</div>
+</header>
+<section class="band"><div class="w" style="padding-top: 44px; padding-bottom: 44px">
+<h1 class="d" style="margin: 0; font-size: 64px; color: #261D19">Sobre mim</h1>
+</div></section>
+<div class="w pf">
+<div class="pfg"><figure class="pfph"><img src="/assets/perfil-sobre.jpg" alt="Carlos Alberto"></figure><div class="pft"><h2 class="h2" style="font-size: 34px">Perfil</h2><p class="pfl">Minha atuação se apoia no rigor técnico, na rastreabilidade dos dados e na construção de processos auditáveis.</p><p class="pfb">Não parto de suposições: valido a origem de cada dado, cruzo informações entre sistemas até zerar as divergências e fundamento cada conclusão em evidência empírica. Uma entrega só tem valor real se for transparente e replicável; por isso documento as regras de negócio e construo a governança desde a base. Prefiro soluções diretas, limpas e funcionais a enfeites, e transformo tarefas repetitivas em rotinas automatizadas para evitar falhas manuais.</p><dl class="pff"><div><dt>Formação</dt><dd>Ciências Atuariais, UFPB<br>conclusão em mar. 2027</dd></div><div><dt>Atendimento</dt><dd>Remoto, projetos<br>sob demanda</dd></div></dl><div class="pfi" role="list" aria-label="Idiomas"><div role="listitem"><span class="d">EN</span><b>Inglês</b><span>avançado</span></div><div role="listitem"><span class="d">FR</span><b>Francês</b><span>intermediário</span></div><div role="listitem"><span class="d">DE</span><b>Alemão</b><span>básico</span></div><div role="listitem"><span class="d">JA</span><b>Japonês</b><span>básico</span></div></div><div class="pfa"><a href="https://www.linkedin.com/in/carlosalbertogb" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a><a href="https://github.com/carloscj273" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a><a href="/contato">Enviar mensagem <span aria-hidden="true">→</span></a></div></div></div>
+<section class="pc"><h2 class="h2" style="font-size: 34px">Certificações</h2><ol class="pcl"><li><span class="pck">Enap · 2024</span><b>Introdução à Gestão de Riscos</b></li><li><span class="pck">Udemy · 2025</span><b>Gestão de Riscos e Compliance</b></li><li><span class="pck">Udemy · 2025</span><b>Fraud Risk Analytics and Prevention</b></li></ol><p class="pco">Outros cursos: Gestão de Crises no Setor Público, Gestão de Conflitos e Negociação, Gestão Pessoal e Emotional Intelligence (Enap, 2025); Comunicação e Oratória (Udemy, 2026).</p></section>
+</div>
+<section style="border-top: 1px solid #E7E0D8; background: #F7F3EE">
+<div class="w sec tw" style="--ln: {{a.ln}}; --inl: {{a.l}}; --inr: {{a.r}}; --yy: {{a.y}}; --br: {{a.b}}">
+<div style="text-align: center">
+<h2 class="h2">Trajetória</h2>
+</div>
+<div class="tlc"><div class="rail"></div><div class="fill"></div><div class="yy"><span style="--d: 0.20s">2021</span></div><div class="ev l now" data-k="u" style="--c: #8E5F36; --d: 0.35s"><span class="tick"></span><span class="dot"></span><div class="cd"><div class="bd"><div class="k">Universidade · ago.</div><b>Bacharelado em Ciências Atuariais</b><span class="s">Universidade Federal da Paraíba</span><div class="du"><div class="lb"><span>ago. 2021</span><span>conclusão em mar. 2027</span></div></div><p class="ds">Instrutor de seis minicursos no COLABORATUÁRIOS.</p></div></div></div><div class="yy"><span style="--d: 0.57s">2023</span></div><div class="ev l" data-k="u" style="--c: #8E5F36; --d: 0.72s"><span class="tick"></span><span class="dot"></span><div class="cd"><div class="bd"><div class="k">Universidade · jun.</div><b>Cofundador e CEO da Aegis Jr.</b><span class="s">Consultoria Atuarial Jr.</span><div class="du"><div class="lb"><span>jun. 2023</span><span>até nov. 2026</span></div></div><p class="ds">Diretoria executiva e governança: código de ética, procedimentos, NDAs e LGPD. Programa de trainee com 12 aulas.</p></div></div></div><div class="ev r now" data-k="t" style="--c: #261D19; --d: 0.94s"><span class="tick"></span><span class="dot"></span><div class="cd"><div class="bd"><div class="k">Trabalho · desde jul.</div><b>Auxiliar de Escritório, Orçamentos</b><span class="s">Prefeitura Municipal de Bayeux</span><div class="du"><div class="lb"><span>jul. 2023</span><span>até hoje</span></div></div><p class="ds">Execução orçamentária, controle de despesas, gestão documental e trilhas de auditoria.</p></div></div></div><div class="yy"><span style="--d: 1.16s">2024</span></div><div class="ev l" data-k="u" style="--c: #8E5F36; --d: 1.31s"><span class="tick"></span><span class="dot"></span><div class="cd"><div class="bd"><div class="k">Universidade</div><b>Monitor de Teoria Atuarial I</b><span class="s">UFPB</span><p class="ds">Monitoria da disciplina de Teoria Atuarial I.</p></div></div></div><div class="ev r" data-k="r" style="--c: #B45309; --d: 1.53s"><span class="tick"></span><span class="dot"></span><div class="cd"><div class="bd"><div class="k">Competição</div><b>CAS e Swiss Re</b><span class="s">Competição universitária</span><p class="ds">Seguros Gerais (P&amp;C): sinistralidade e modelagem de riscos.</p></div></div></div><div class="yy"><span style="--d: 1.75s">2025</span></div><div class="ev l" data-k="r" style="--c: #B45309; --d: 1.90s"><span class="tick"></span><span class="dot"></span><div class="cd"><div class="bd"><div class="k">Programa internacional</div><b>CAS Student Central Summer Program</b><span class="s">Casualty Actuarial Society</span><p class="ds">Programa de oito semanas: política de descontos de um seguro residencial.</p></div></div></div><div class="ev r now" data-k="u" style="--c: #8E5F36; --d: 2.12s"><span class="tick"></span><span class="dot"></span><div class="cd"><div class="bd"><div class="k">Universidade · desde 2025</div><b>Presidente do Centro Acadêmico</b><span class="s">Ciências Atuariais, UFPB</span><p class="ds">Representação estudantil do curso.</p></div></div></div><div class="ev l" data-k="r" style="--c: #B45309; --d: 2.34s"><span class="tick"></span><span class="dot"></span><div class="cd"><div class="bd"><div class="k">Prêmio · ago.</div><b>Melhor Artigo de Ciências Atuariais</b><span class="s">11º CONCICAT</span><p class="ds">“Aderência de tábuas de mortalidade versus ajustes de leis de mortalidade”, com o Prof. Luiz Carlos Santos Júnior.</p></div></div></div><div class="ev r now" data-k="t" style="--c: #261D19; --d: 2.56s"><span class="tick"></span><span class="dot"></span><div class="cd"><div class="bd"><div class="k">Trabalho · desde out.</div><b>Estagiário em BPO Financeiro</b><span class="s">ASSET Gestão Financeira</span><div class="du"><div class="lb"><span>out. 2025</span><span>até hoje</span></div></div><p class="ds">Controles preventivos e detectivos em contas a pagar e a receber, conciliação bancária e fechamento mensal.</p></div></div></div><div class="yy"><span style="--d: 2.78s">2026</span></div><div class="ev l" data-k="r" style="--c: #B45309; --d: 2.93s"><span class="tick"></span><span class="dot"></span><div class="cd"><div class="bd"><div class="k">Publicação</div><b>Artigo na USP International Conference on Accounting</b><span class="s">26ª edição</span><p class="ds">“Quanto vale o amanhã: o peso de tábuas teóricas e estimadas sobre a precificação atuarial”.</p></div></div></div><div class="ev r" data-k="r" style="--c: #B45309; --d: 3.15s"><span class="tick"></span><span class="dot"></span><div class="cd"><div class="bd"><div class="k">Competição</div><b>CAS e WTW · 3ª Competição de Casos</b><span class="s">Seguros de automóvel</span><p class="ds">Suficiência da tarifa de RC Automóvel: base de sinistros, ULAE e projeção para 2027.</p></div></div></div></div>
+</div>
+</section>
+<section class="nx"><div class="w" style="padding-top: 0; padding-bottom: 104px; text-align: center">
+<div class="nxr" aria-hidden="true"><span class="nxl"></span><span class="nxd"></span></div>
+<h2 class="h2 nxh" style="font-size: 56px; line-height: 1.05">A trajetória continua.<br>O próximo passo pode ser no seu projeto.</h2>
+<p class="nxp">Cada etapa acima começou com uma conversa. A próxima pode começar com uma mensagem sua.</p>
+<div class="nxb"><a href="/contato" class="btn bn ic"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 7l9 6 9-6"></path></svg>Entrar em contato<span class="ar" aria-hidden="true">→</span></a></div>
+</div></section>
 
-  <main class="home-stage" style="padding-top: clamp(24px, 4vh, 44px); padding-bottom: 72px;">
-    
-    <!-- CARD PRINCIPAL DE AUTORIDADE -->
-    <article class="about-hero-card">
-      <div class="about-photo-wrap">
-        <img src="/assets/perfil-sobre.jpg" alt="Foto de Carlos Alberto" style="width: 100%; height: 100%; object-fit: cover; object-position: center top; border-radius: inherit;" />
-      </div>
+<footer style="background: #261D19; color: #A89C92">
+<div class="w" style="padding-top: 28px; padding-bottom: 28px; font-size: 13px; color: #675C54">© 2026 Carlos Alberto</div>
+</footer>
+</div>
+</template>
+<script src="/site.js?v=20261207"></script>
+<script>
+class Component extends DCLogic {
+  componentDidMount() { this.fxMount(); }
+  fxMount() {
+    if (this._fx) return; this._fx = 1;
+    if ('MutationObserver' in window && document.querySelector('.zb, .zbs, .tgi')) {
+      let open = false;
+      new MutationObserver(() => { const b = document.querySelector('.lbx .lbc');
+        if (b && !open) { open = true; try { b.focus({ preventScroll: true }); } catch (e) {} }
+        if (!b) open = false; }).observe(document.body, { childList: true, subtree: true });
+    }
+    const rm = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (rm || !('IntersectionObserver' in window)) return;
+    const count = (el) => {
+      const t = el.textContent.trim(), m = t.match(/^(\d{1,3}(?:\.\d{3})+|\d+)(?:,(\d+))?$/);
+      if (!m) return;
+      const dec = m[2] ? m[2].length : 0, v = parseFloat(m[1].replace(/\./g, '') + (dec ? '.' + m[2] : ''));
+      const f = (x) => x.toLocaleString('pt-BR', { minimumFractionDigits: dec, maximumFractionDigits: dec });
+      const t0 = performance.now(), D = 900;
+      const step = (now) => { const p = Math.min(1, (now - t0) / D), e = 1 - Math.pow(1 - p, 3);
+        el.textContent = p < 1 ? f(v * e) : t; if (p < 1) requestAnimationFrame(step); };
+      el.textContent = f(0); requestAnimationFrame(step);
+    };
+    const io = new IntersectionObserver((es) => { if (!es.some((e) => e.isIntersecting)) return;
+      const lim = window.innerHeight * 0.88;
+      document.querySelectorAll('.rv-wait').forEach((x) => { if (x.getBoundingClientRect().top < lim) { x.classList.remove('rv-wait'); io.unobserve(x); } }); }, { rootMargin: '0px 0px -12% 0px' });
+    const cio = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { cio.unobserve(e.target); count(e.target); } }), { threshold: 0.6 });
+    requestAnimationFrame(() => {
+      const vh = window.innerHeight;
+      document.querySelectorAll('.tlc').forEach((t) => t.classList.add('rv-io'));
+      document.querySelectorAll('.hz, .tlc, .tlc .yy, .tlc .ev').forEach((el) => {
+        if (el.getBoundingClientRect().top > vh * 0.88) { el.classList.add('rv-wait'); io.observe(el); }
+      });
+      document.querySelectorAll('.cn, .ibs .d').forEach((el) => { if (el.getBoundingClientRect().top > 0) cio.observe(el); });
+    });
+  }
 
-      <div>
-        <h1 style="font-family: var(--font-sans); font-size: clamp(26px, 3.5vw, 36px); font-weight: 700; color: #F8FAFC; margin-bottom: 8px;">
-          Carlos Alberto
-        </h1>
-        <div style="font-family: var(--font-mono); font-size: 13px; color: #38BDF8; font-weight: 600; margin-bottom: 18px;">
-          Ciências Atuariais (UFPB) · Gestão de Riscos · Controles Internos &amp; Auditoria
-        </div>
-        <p style="color: #94A3B8; font-size: 14.5px; line-height: 1.65; margin-bottom: 14px;">
-          Graduando em <strong>Ciências Atuariais na Universidade Federal da Paraíba (UFPB)</strong>, com experiência prática em controles internos, operações financeiras e orçamento público. Hoje sou estagiário de BPO financeiro na <strong>ASSET Gestão Financeira</strong> e atuo no setor de Orçamentos da Secretaria de Finanças da <strong>Prefeitura de Bayeux</strong>.
-        </p>
-        <p style="color: #94A3B8; font-size: 14.5px; line-height: 1.65; margin-bottom: 24px;">
-          Na universidade, cofundei e dirigi a Aegis Consultoria Atuarial Jr., presido o Centro Acadêmico e tive um artigo premiado no 11º CONCICAT. Para praticar modelagem fora da sala de aula, construí o <a href="/projetos/actuariaos" style="color: #38BDF8;">ActuariaOS</a> (em desenvolvimento) e o <a href="/projetos/umbrax" style="color: #38BDF8;">U.M.B.R.A.X.</a> Procuro vagas de análise de riscos e controles internos.
-        </p>
-
-        <!-- Faixa de Credenciais Oficiais -->
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; background: #090E1A; border: 1px solid rgba(51, 65, 85, 0.4); border-radius: 8px; padding: 14px;">
-          <div>
-            <div style="font-family: var(--font-mono); font-size: 10px; color: #64748B;">FORMAÇÃO ACADÊMICA</div>
-            <div style="font-family: var(--font-sans); font-size: 12.5px; font-weight: 600; color: #F1F5F9; margin-top: 2px;">
-              Universidade Federal da Paraíba (UFPB)
-            </div>
-            <div style="font-family: var(--font-mono); font-size: 11px; color: #38BDF8; margin-top: 1px;">
-              Ciências Atuariais (2021 — previsão 2027)
-            </div>
-          </div>
-          <div>
-            <div style="font-family: var(--font-mono); font-size: 10px; color: #64748B;">EXPERIÊNCIA PRÁTICA</div>
-            <div style="font-family: var(--font-sans); font-size: 12.5px; font-weight: 600; color: #F1F5F9; margin-top: 2px;">
-              ASSET Gestão Financeira · Pref. de Bayeux
-            </div>
-            <div style="font-family: var(--font-mono); font-size: 11px; color: #94A3B8; margin-top: 1px;">
-              BPO financeiro e orçamento público
-            </div>
-          </div>
-          <div>
-            <div style="font-family: var(--font-mono); font-size: 10px; color: #64748B;">RECONHECIMENTO</div>
-            <div style="font-family: var(--font-sans); font-size: 12.5px; font-weight: 600; color: #38BDF8; margin-top: 2px;">
-              Melhor Artigo de Ciências Atuariais
-            </div>
-            <div style="font-family: var(--font-mono); font-size: 11px; color: #94A3B8; margin-top: 1px;">
-              11º CONCICAT (2025)
-            </div>
-          </div>
-        </div>
-      </div>
-    </article>
-
-    <!-- PRINCÍPIOS DE TRABALHO -->
-    <section class="process-section" style="margin-top: 56px;">
-      <div style="text-align: center; max-width: 680px; margin: 0 auto;">
-        
-        <h2 style="font-family: var(--font-sans); font-size: 24px; font-weight: 700; color: #F8FAFC; margin-top: 6px;">
-          Como eu trabalho
-        </h2>
-        <p style="color: #94A3B8; font-size: 13px; margin-top: 6px;">
-          O que levo para cada análise, no trabalho e nos projetos.
-        </p>
-      </div>
-
-      <div class="manifesto-grid">
-        <div class="manifesto-card">
-          <div class="manifesto-num">01</div>
-          <div class="manifesto-title">Foco em Riscos e Prevenção de Perdas</div>
-          <div class="manifesto-text">
-            Identificar vulnerabilidades antes que se convertam em perdas financeiras ou passivos. Mapeamento sistemático de riscos de mercado, liquidez, crédito e falhas de processos internos.
-          </div>
-        </div>
-
-        <div class="manifesto-card">
-          <div class="manifesto-num">02</div>
-          <div class="manifesto-title">Rigor Contábil Centavo a Centavo</div>
-          <div class="manifesto-text">
-            Em finanças, pequenas diferenças se acumulam. Por isso confiro cada lançamento e cada saldo até fechar, e deixo o caminho do cálculo registrado.
-          </div>
-        </div>
-
-        <div class="manifesto-card">
-          <div class="manifesto-num">03</div>
-          <div class="manifesto-title">Eficiência e Automação de Processos</div>
-          <div class="manifesto-text">
-            Quando uma rotina se repete, vale automatizar. O tempo que sobra vai para a análise, não para copiar e colar dados entre sistemas.
-          </div>
-        </div>
-
-        <div class="manifesto-card">
-          <div class="manifesto-num">04</div>
-          <div class="manifesto-title">Clareza Executiva e Governança</div>
-          <div class="manifesto-text">
-            Número bom é número que outra pessoa entende e consegue conferir. Prefiro relatórios simples, com a fonte e a premissa à vista, e atenção às normas.
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- LINHA DO TEMPO e MARCOS DE IMPACTO -->
-    <section class="career-timeline-container">
-      <div style="margin-bottom: 32px;">
-        <h2 style="font-family: var(--font-sans); font-size: 24px; font-weight: 700; color: #F8FAFC; margin-top: 0;">
-          Trajetória
-        </h2>
-        <p style="color: #94A3B8; font-size: 13px; margin-top: 4px;">
-          Experiência profissional, formação e projetos.
-        </p>
-      </div>
-
-      <div class="timeline-track">
-        <div class="timeline-item">
-          <div class="timeline-node"></div>
-          <div class="timeline-date">PROJETOS PRÓPRIOS</div>
-          <div class="timeline-title">ActuariaOS (em desenvolvimento) e U.M.B.R.A.X.</div>
-          <div class="timeline-desc">
-            Dois sistemas que construí do zero e publiquei: um de cálculo atuarial (Vida, Não-Vida, Saúde, ERM e IFRS 17), ainda em desenvolvimento, e outro de carteiras e risco na B3 com dados da CVM. Python, FastAPI, Next.js e Flask, com mais de mil testes automatizados. <a href="/projetos" style="color: #38BDF8;">Ver projetos →</a>
-          </div>
-        </div>
-
-        <div class="timeline-item">
-          <div class="timeline-node"></div>
-          <div class="timeline-date">OUTUBRO DE 2025 — PRESENTE</div>
-          <div class="timeline-title">Estagiário em BPO Financeiro · ASSET Gestão Financeira</div>
-          <div class="timeline-desc">
-            João Pessoa, Paraíba.<br>
-            Execução de controles financeiros preventivos e detectivos nas rotinas de contas a pagar e a receber, conciliação bancária e fechamento mensal no Conta Azul. Conferência documental, validação fiscal (emissão e auditoria de notas fiscais) e projeção de fluxo de caixa. Desenvolvo e acompanho indicadores (KPIs) e dashboards em Power BI e Excel e participo das reuniões de alinhamento com clientes sobre prazos e previsibilidade financeira.
-          </div>
-        </div>
-
-        <div class="timeline-item">
-          <div class="timeline-node"></div>
-          <div class="timeline-date">JULHO DE 2023 — PRESENTE</div>
-          <div class="timeline-title">Auxiliar de Escritório · Prefeitura Municipal de Bayeux</div>
-          <div class="timeline-desc">
-            Bayeux, Paraíba. Contrato temporário.<br>
-            Setor de Orçamentos da Secretaria de Finanças: apoio à execução orçamentária, ao controle de despesas e aos fluxos financeiros do órgão. Gestão documental, manutenção de trilhas de auditoria e verificação de aderência às normas internas do setor público, além do mapeamento de fluxos administrativos para reduzir gargalos.
-          </div>
-        </div>
-
-        <div class="timeline-item">
-          <div class="timeline-node"></div>
-          <div class="timeline-date">JUNHO DE 2023 — NOVEMBRO DE 2026</div>
-          <div class="timeline-title">Cofundador e CEO · Aegis Consultoria Atuarial Jr.</div>
-          <div class="timeline-desc">
-            Empresa júnior de Ciências Atuariais da UFPB.<br>
-            Liderei a diretoria executiva (Projetos, Administrativo-Financeiro, Marketing e DHO) e estruturei a governança da entidade: Código de Ética e Conduta, procedimentos operacionais padrão, manual de transição de gestão, acordos de confidencialidade e diretrizes de LGPD. Conduzi a revisão do Estatuto Social e da Ata de Fundação para a regularização da empresa, um programa de trainee de 12 aulas (Excel, Vida, Não-Vida e Gestão de Riscos) e a definição dos serviços: gestão de riscos, auditoria atuarial, previdência e finanças, incluindo a prospecção de um acordo de cooperação com Regimes Próprios de Previdência Social (RPPS).
-          </div>
-        </div>
-
-        <div class="timeline-item">
-          <div class="timeline-node"></div>
-          <div class="timeline-date">AGOSTO DE 2021 — MARÇO DE 2027 (PREVISÃO)</div>
-          <div class="timeline-title">Bacharelado em Ciências Atuariais · UFPB</div>
-          <div class="timeline-desc">
-            Base em probabilidade, estatística e matemática atuarial. Nos estudos e projetos práticos (R, Python e Excel), o foco foi gestão de riscos: modelagem de perdas, análise de cenários, testes de estresse, auditoria atuarial, avaliação de capital e ERM.
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- PESQUISA E COMPETIÇÕES -->
-    <section class="career-timeline-container" style="margin-top: 56px;">
-      <div style="margin-bottom: 8px;">
-        <h2 style="font-family: var(--font-sans); font-size: 24px; font-weight: 700; color: #F8FAFC; margin-top: 0;">
-          Pesquisa e competições
-        </h2>
-        <p style="color: #94A3B8; font-size: 13px; margin-top: 4px;">
-          Artigos publicados e competições de casos da Casualty Actuarial Society (CAS).
-        </p>
-      </div>
-      <div class="about-cards-grid about-cards-grid-3">
-        <div class="about-card">
-          <div class="about-card-tag">Prêmio · Agosto de 2025</div>
-          <div class="about-card-title">Melhor Artigo de Ciências Atuariais · 11º CONCICAT</div>
-          <div class="about-card-body">“Aderência de tábuas de mortalidade versus ajustes de leis de mortalidade”, com o Prof. Luiz Carlos Santos Júnior. Compara a aderência de tábuas biométricas padrão a leis paramétricas de mortalidade com testes estatísticos, pensando no risco biométrico e de longevidade em planos previdenciários.</div>
-        </div>
-        <div class="about-card">
-          <div class="about-card-tag">Publicação · Julho de 2026</div>
-          <div class="about-card-title">Quanto vale o amanhã: o peso de tábuas teóricas e estimadas sobre a precificação atuarial</div>
-          <div class="about-card-body">Anais do 26º USP International Conference on Accounting e do 23º Congresso USP de Iniciação Científica em Contabilidade (área de Finanças, Riscos e Atuária). Mede o impacto da escolha da tábua biométrica no prêmio, no risco biométrico e nas reservas técnicas.</div>
-        </div>
-        <div class="about-card">
-          <div class="about-card-tag">Competição · Setembro a outubro de 2026</div>
-          <div class="about-card-title">CAS, WTW e ACTEX Learning</div>
-          <div class="about-card-body">3ª Competição de Casos no Brasil. Avaliação da suficiência da tarifa de Responsabilidade Civil Automóvel (histórico 2022–2024): tratamento de inconsistências na base de sinistros, pagamentos parciais, despesas de regulação (ULAE) e projeção tarifária para 2027 pela Equação Fundamental do Seguro.</div>
-        </div>
-        <div class="about-card">
-          <div class="about-card-tag">Programa internacional · Junho a agosto de 2025</div>
-          <div class="about-card-title">CAS Student Central Summer Program</div>
-          <div class="about-card-body">Programa de 8 semanas da Casualty Actuarial Society. No projeto final, revisão da política de descontos de um seguro residencial: benchmark ponderado de mercado, fatores por perigo sem subsídio cruzado e três cenários financeiros equilibrando competitividade, conformidade regulatória e margem de solvência acima de 20%.</div>
-        </div>
-        <div class="about-card">
-          <div class="about-card-tag">Competição · Setembro a outubro de 2024</div>
-          <div class="about-card-title">CAS e Swiss Re · Seguros Gerais (P&amp;C)</div>
-          <div class="about-card-body">Competição universitária com estudos de caso de sinistralidade e modelagem de riscos no mercado de seguros gerais.</div>
-        </div>
-      </div>
-    </section>
-
-    <!-- UNIVERSIDADE -->
-    <section class="career-timeline-container" style="margin-top: 56px;">
-      <div style="margin-bottom: 8px;">
-        <h2 style="font-family: var(--font-sans); font-size: 24px; font-weight: 700; color: #F8FAFC; margin-top: 0;">
-          Na universidade
-        </h2>
-        <p style="color: #94A3B8; font-size: 13px; margin-top: 4px;">
-          Representação estudantil, monitoria e minicursos.
-        </p>
-      </div>
-      <div class="about-cards-grid about-cards-grid-3">
-        <div class="about-card">
-          <div class="about-card-tag">Julho de 2025 — presente</div>
-          <div class="about-card-title">Presidente do Centro Acadêmico de Ciências Atuariais</div>
-          <div class="about-card-body">Eleito pela chapa Inova+. Governança, conformidade estatutária e prestação de contas em assembleias gerais. Antes, atuei na secretaria e criei o projeto de mentoria do Centro Acadêmico (disciplinas quantitativas, Excel, R e Python).</div>
-        </div>
-        <div class="about-card">
-          <div class="about-card-tag">COLABORATUÁRIOS · 2025 e 2026</div>
-          <div class="about-card-title">Instrutor de minicursos</div>
-          <div class="about-card-body">Seis minicursos nas duas edições do evento da Coordenação de Ciências Atuariais: auditoria atuarial e modelagem preditiva para detecção de fraudes em seguros; Notas Técnicas Atuariais (NTA); comunicação de análises atuariais; análise de investimentos; oratória; e do tema à publicação de trabalhos científicos.</div>
-        </div>
-        <div class="about-card">
-          <div class="about-card-tag">Março a outubro de 2024</div>
-          <div class="about-card-title">Monitor de Teoria Atuarial I</div>
-          <div class="about-card-body">Projeto de Ensino “Cálculo Atuarial e Demografia”: suporte aos alunos em matemática atuarial, tábuas biométricas, cálculo de prêmios e provisões matemáticas, com material de apoio quantitativo.</div>
-        </div>
-      </div>
-    </section>
-
-    <!-- CERTIFICAÇÕES E IDIOMAS -->
-    <section class="career-timeline-container" style="margin-top: 56px; margin-bottom: 40px;">
-      <div style="margin-bottom: 28px;">
-        <h2 style="font-family: var(--lp-font-display, var(--font-sans)); font-size: 24px; font-weight: 700; color: #F8FAFC; margin-top: 0; text-transform: uppercase;">
-          Certificações e idiomas
-        </h2>
-        <p style="color: #94A3B8; font-size: 13.5px; margin-top: 4px;">
-          Cursos concluídos, com credencial verificável no LinkedIn.
-        </p>
-      </div>
-
-      <div class="about-cert-grid">
-        <div class="about-cert">
-          <div class="about-cert-name">Introdução à Gestão de Riscos</div>
-          <div class="about-cert-meta">Enap · nov. 2024</div>
-        </div>
-        <div class="about-cert">
-          <div class="about-cert-name">Gestão de Riscos e Compliance</div>
-          <div class="about-cert-meta">Udemy · ago. 2025</div>
-        </div>
-        <div class="about-cert">
-          <div class="about-cert-name">Fraud Risk Analytics (Excel &amp; AI based tools) and Prevention</div>
-          <div class="about-cert-meta">Udemy · out. 2025</div>
-        </div>
-        <div class="about-cert">
-          <div class="about-cert-name">CAS Student Central Summer Program</div>
-          <div class="about-cert-meta">Casualty Actuarial Society · ago. 2025</div>
-        </div>
-        <div class="about-cert">
-          <div class="about-cert-name">Gestão de Crises no Setor Público</div>
-          <div class="about-cert-meta">Enap · abr. 2025</div>
-        </div>
-        <div class="about-cert">
-          <div class="about-cert-name">Gestão de Conflitos e Negociação</div>
-          <div class="about-cert-meta">Enap · mar. 2025</div>
-        </div>
-        <div class="about-cert">
-          <div class="about-cert-name">Gestão Pessoal: Base da Liderança</div>
-          <div class="about-cert-meta">Enap · abr. 2025</div>
-        </div>
-        <div class="about-cert">
-          <div class="about-cert-name">Emotional Intelligence</div>
-          <div class="about-cert-meta">Enap · abr. 2025</div>
-        </div>
-        <div class="about-cert">
-          <div class="about-cert-name">Comunicação e Oratória</div>
-          <div class="about-cert-meta">Udemy · jan. 2026</div>
-        </div>
-      </div>
-
-      <!-- Barra de Idiomas -->
-      <div style="margin-top: 20px; background: #0A0F1D; border: 1px solid rgba(56, 189, 248, 0.2); border-radius: 6px; padding: 18px 24px; display: flex; flex-wrap: wrap; justify-content: space-around; gap: 16px; text-align: center;">
-        <div>
-          <span style="font-family: var(--font-mono); font-size: 11px; color: #64748B; display: block; font-weight: 600; letter-spacing: 0.05em;">INGLÊS</span>
-          <span style="font-size: 14px; font-weight: 700; color: #F1F5F9;">Avançado</span>
-        </div>
-        <div>
-          <span style="font-family: var(--font-mono); font-size: 11px; color: #64748B; display: block; font-weight: 600; letter-spacing: 0.05em;">FRANCÊS</span>
-          <span style="font-size: 14px; font-weight: 700; color: #F1F5F9;">Intermediário</span>
-        </div>
-        <div>
-          <span style="font-family: var(--font-mono); font-size: 11px; color: #64748B; display: block; font-weight: 600; letter-spacing: 0.05em;">ALEMÃO</span>
-          <span style="font-size: 14px; font-weight: 700; color: #F1F5F9;">Básico</span>
-        </div>
-        <div>
-          <span style="font-family: var(--font-mono); font-size: 11px; color: #64748B; display: block; font-weight: 600; letter-spacing: 0.05em;">JAPONÊS</span>
-          <span style="font-size: 14px; font-weight: 700; color: #F1F5F9;">Básico</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- EXECUTIVE CTA BANNER -->
-    <section class="executive-cta-card">
-      <h2 class="executive-cta-title">
-        Vamos conversar?
-      </h2>
-      <p class="executive-cta-desc">
-        Estou aberto a oportunidades em atuária, gestão de riscos e finanças, e a apresentar os projetos.
-      </p>
-      <div class="executive-cta-btns">
-        <a href="/contato" class="lp-btn lp-btn-solid" style="padding: 12px 28px; font-size: 13px;">
-          Entrar em contato <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" class="btn-arrow-svg"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-        </a>
-        <a href="/projetos" class="lp-btn lp-btn-outline" style="padding: 12px 28px; font-size: 13px;">
-          Ver projetos
-        </a>
-      </div>
-    </section>
-  </main>
-
-          <footer class="lp-footer site-footer">
-    <div class="home-stage site-footer-inner">
-      <span>CARLOS ALBERTO · CIÊNCIAS ATUARIAIS, RISCOS E FINANÇAS · BAYEUX - PB</span>
-    </div>
-  </footer>
-  <script src="/app.js"></script>
+  constructor(props) { super(props); this.state = { k: 0 }; }
+  renderVals() {
+    const z = this.state.k % 2;
+    return { a: { ln: 'ln' + z, l: 'inL' + z, r: 'inR' + z, y: 'yy' + z, b: 'br' + z, replay: () => this.setState({ k: this.state.k + 1 }) } };
+  }
+}
+dcMount(Component);
+</script>
 </body>
 </html>

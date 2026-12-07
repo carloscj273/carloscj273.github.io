@@ -21,7 +21,7 @@
     "category": "Ciências Atuariais",
     "description": "Plataforma atuarial com motores de Vida, Não-Vida, Saúde, Demografia, ERM e Contabilidade (API FastAPI + interface Next.js).",
     "runtime": "FastAPI + Next.js",
-    "studyUrl": "/projetos/actuariaos",
+    "studyUrl": "/projetos/actuariacore",
     "url": "https://atuaria-web.onrender.com/"
   }
 ];

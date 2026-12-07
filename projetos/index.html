@@ -4,286 +4,396 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Projetos | Carlos Alberto</title>
-  <meta name="description" content="ActuariaOS e U.M.B.R.A.X.: sistemas de Ciências Atuariais e de risco de carteiras construídos por Carlos Alberto, com dados oficiais, testes automatizados e publicação na nuvem.">
+  <meta name="description" content="ActuariaCore e U.M.B.R.A.X.: sistemas de Ciências Atuariais e de risco de carteiras construídos por Carlos Alberto, com dados oficiais, testes automatizados e publicação na nuvem.">
   <!-- compartilhamento -->
   <link rel="canonical" href="https://carloscj273.github.io/projetos">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:site_name" content="Carlos Alberto">
   <meta property="og:title" content="Projetos | Carlos Alberto">
-  <meta property="og:description" content="ActuariaOS e U.M.B.R.A.X.: sistemas de Ciências Atuariais e de risco de carteiras construídos por Carlos Alberto, com dados oficiais, testes automatizados e publicação na nuvem.">
+  <meta property="og:description" content="ActuariaCore e U.M.B.R.A.X.: sistemas de Ciências Atuariais e de risco de carteiras construídos por Carlos Alberto, com dados oficiais, testes automatizados e publicação na nuvem.">
   <meta property="og:url" content="https://carloscj273.github.io/projetos">
   <meta property="og:image" content="https://carloscj273.github.io/assets/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <!-- /compartilhamento -->
+  <meta name="robots" content="index, follow">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700;1,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/styles.css?v=20261205c">
+  <link href="https://fonts.googleapis.com/css2?family=PT+Sans+Narrow:wght@400;700&amp;family=PT+Sans:wght@400;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:#774E2B;text-decoration:none}a:hover{text-decoration:underline}
+.w{max-width:1200px;margin:0 auto;padding:0 40px;box-sizing:border-box}
+.d{font-family:'PT Sans Narrow',sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.01em;line-height:1}
+.h2{margin:0;font-family:'PT Sans Narrow',sans-serif;font-weight:700;text-transform:uppercase;font-size:40px;line-height:1;color:#261D19;letter-spacing:.01em}
+.sub{margin:10px 0 0;font-size:16px;color:#675C54;max-width:640px}
+.sec{padding-top:88px;padding-bottom:88px}
+.btn{display:inline-block;font-size:15px;font-weight:600;border-radius:4px;padding:12px 22px;text-decoration:none!important}
+.bp{background:#D6A877;color:#261D19}
+.bn{background:#261D19;color:#FFFFFF}
+.bo{border:1px solid #D8CFC6;color:#261D19}
+.bod{border:1px solid #5A4F47;color:#FFFFFF}
+.card{background:#FFFFFF;border:1px solid #E7E0D8;border-radius:6px;box-sizing:border-box;min-width:0;overflow:hidden}
+.cat{font-size:13px;font-weight:600;color:#774E2B}
+.dev{font-size:13px;font-weight:600;color:#B45309}.ok{font-size:13px;font-weight:600;color:#047857}
+.meta{font-size:14px;color:#675C54}
+.ph{color:#B45309}
+.band{background:#F4EFEA;border-bottom:1px solid #E7E0D8}
+.lb{display:block;font-size:14px;font-weight:600;color:#261D19;margin-bottom:6px}
+.fld{width:100%;box-sizing:border-box;background:#FFFFFF;border:1px solid #D8CFC6;border-radius:4px;padding:11px 12px;color:#261D19;font:15px 'PT Sans',sans-serif}
+.toc a{display:block;padding:7px 0 7px 14px;font-size:14px;color:#5A4F47;border-left:2px solid #E7E0D8}
+.s3{padding-top:44px}
+.s3 h2{margin:0 0 12px;font-size:24px;font-weight:600;color:#261D19;letter-spacing:-.01em}
+.s3 p{margin:0 0 14px}
+</style>
+<style>
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@keyframes grow{from{width:0}}
+@keyframes swap0{from{opacity:.35}to{opacity:1}}
+@keyframes swap1{from{opacity:.35}to{opacity:1}}
+.band h1,.band h1 + p{animation:rise .6s cubic-bezier(.2,.7,.2,1) both}
+.band h1 + p{animation-delay:.12s}
+header nav a:not(.btn){transition:color .15s,box-shadow .15s}
+header nav a:not(.btn):hover{color:#FFFFFF !important;text-decoration:none}
+.btn{transition:transform .15s,background-color .15s,border-color .15s,color .15s}
+.btn:hover{transform:translateY(-1px)}
+.bo:hover{border-color:#261D19}
+.bod:hover{border-color:#D8CFC6}
+</style>
+<style>
+.lp{aspect-ratio:16/10;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:24px}
+.frame .lp img{width:120px;height:120px;aspect-ratio:auto;object-fit:contain;animation:lpi .6s cubic-bezier(.2,.7,.2,1) both}
+@keyframes lpi{from{opacity:0;transform:scale(.85)}to{opacity:1;transform:none}}
+.lw{font-size:44px}
+.lt{font-size:13px;color:#A89C92}
+.xl{list-style:none;margin:36px 0 0;padding:0;border-top:2px solid #261D19}
+.xl li{border-bottom:1px solid #E7E0D8;animation:rise .5s ease-out both;animation-delay:var(--d)}
+.xl a{display:flex;align-items:center;gap:28px;padding:22px 8px;color:#4A3E36;text-decoration:none;transition:background-color .2s,padding .2s}
+.xl a:hover{background:#F7F3EE;padding-left:16px}
+.xy{flex:0 0 76px;font-size:34px;color:#261D19}
+.xl .cv{flex:0 0 52px;height:66px;background:#261D19;border-radius:3px;display:flex;flex-direction:column;justify-content:space-between;padding:7px 7px 6px;box-sizing:border-box;transition:transform .25s}
+.xl a:hover .cv{transform:rotate(-4deg)}
+.xl .cv i{display:block;height:2px;background:#4A3E36;margin-bottom:3px}
+.xl .cv i:first-child{background:#D6A877;width:60%}
+.xl .cv b{font-family:'PT Sans Narrow',sans-serif;font-weight:700;font-size:13px;line-height:1;color:#FFFFFF;text-transform:uppercase}
+.xt{flex:1;min-width:0}
+.xt .xk{display:block;font-size:13px;font-weight:600;color:#B45309}
+.xt b{display:block;margin-top:4px;font-size:19px;font-weight:600;color:#261D19}
+.xt>span:last-child{display:block;margin-top:4px;font-size:15px;color:#5A4F47}
+.thumbs .tb{align-self:start}
+.xa{flex:0 0 24px;font-size:20px;color:#A89C92;transition:transform .2s,color .2s}
+.xl a:hover .xa{transform:translateX(4px);color:#8E5F36}
+</style>
+<style>
+.shx{aspect-ratio:16/10;box-sizing:border-box;border:1px solid #4A3E36;border-radius:6px;padding:10px 14px;display:flex;flex-direction:column;justify-content:center;gap:6px;font-size:12px;line-height:1.4}
+.shx>div{gap:8px !important}
+.thumbs img{box-sizing:border-box}
+.kpi>div,.kpi>div+div{padding:16px 10px;text-align:center}
+</style>
+<style>
+.oh{list-style:none;margin:40px 0 0;padding:0}
+.ohr{padding:72px 0}
+.ohr.dk{background:#261D19}
+.ohw{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:40px 72px;align-items:center}
+.ohr.rv .ohw{grid-template-columns:minmax(0,1fr) minmax(0,1.25fr)}
+.ohr.rv .ohg{order:2}
+.ohf{transform:none;transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s}
+.ohr.rv .ohf{transform:none}
+.ohr:hover .ohf{transform:none}
+.ohi{position:relative;display:block;width:100%;padding:0;margin:0;border:0;background:none;cursor:zoom-in}
+.ohi img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top left}
+.ohi[aria-expanded="true"]{outline:2px solid #8E5F36;outline-offset:2px}
+.ohr.dk .ohi[aria-expanded="true"]{outline-color:#D6A877}
+.oht h3{margin:0;font-size:40px;line-height:1.05;text-transform:uppercase;color:#261D19}
+.oht p{margin:16px 0 0;font-size:16px;color:#5A4F47}
+.oht p.ohe{margin-top:22px;padding-top:16px;border-top:1px solid #E7E0D8;font-size:16px;color:#261D19}
+.ohe span{display:block;font-size:13px;font-weight:600;color:#675C54;margin-bottom:2px}
+.ohr.dk .oht h3{color:#FFFFFF}
+.ohr.dk .oht p{color:#D8CFC6}
+.ohr.dk .oht p.ohe{color:#FFFFFF;border-color:#4A3E36}
+.ohr.dk .ohe span{color:#A89C92}
+.ohz{grid-column:1/-1;order:3;position:relative;border:1px solid #D8CFC6;border-radius:8px;overflow:hidden;box-shadow:0 24px 48px -24px rgba(38,29,25,.35);animation:ohin .35s ease both}
+.ohr.dk .ohz{border-color:#4A3E36}
+.ohz img{display:block;width:100%;cursor:zoom-out}
+.ohx{position:absolute;top:12px;right:12px;width:36px;height:36px;border:0;border-radius:4px;background:rgba(38,29,25,.85);color:#FFFFFF;font-size:22px;line-height:1;cursor:pointer}
+.ohx:hover{background:#261D19}
+@keyframes ohin{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+.btn.ic{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;font-size:16px}
+.btn.ic .ar{transition:transform .2s}.btn.ic:hover .ar{transform:translateX(4px)}
+.cta a.btn:hover{transform:translateY(-2px)}
+@media (prefers-reduced-motion:reduce){.ohf,.ohr.rv .ohf{transform:none;transition:none}}
+@media (max-width:800px){.ohw{grid-template-columns:1fr}.ohr.rv .ohg{order:0}}
+</style>
+<style>
+@media (max-width:600px){body .d[style*="font-size: 64px"]{font-size:44px!important}body .d[style*="font-size: 40px"]{font-size:32px!important}body .oht h3{font-size:26px}}
+</style>
+<style>
+/* 7. foco visível no teclado */
+:focus-visible{outline:2px solid #8E5F36;outline-offset:3px}
+header :focus-visible,footer :focus-visible,[style*="background: #261D19"] :focus-visible,[style*="background: #1E1713"] :focus-visible,.lbx :focus-visible{outline-color:#D6A877}
+/* 6. sublinhado que cresce nos links de texto */
+p a:not([class]){text-decoration:none;background-image:linear-gradient(currentColor,currentColor);background-repeat:no-repeat;background-position:0 100%;background-size:0 1px;transition:background-size .25s ease}
+p a:not([class]):hover{text-decoration:none;background-size:100% 1px}
+/* 8. cabeçalho fixo no desktop, com linha ao rolar */
+@media (min-width:701px){header{position:sticky;top:0;z-index:40}[id]{scroll-margin-top:96px}}
+@supports (animation-timeline: scroll()){
+@keyframes hdl{from{box-shadow:0 0 0 rgba(0,0,0,0)}to{box-shadow:0 1px 0 #4A3E36,0 12px 24px -18px rgba(0,0,0,.6)}}
+header{animation:hdl linear both;animation-timeline:scroll(root);animation-range:0 120px}
+}
+/* 1. animações esperam a seção aparecer */
+.rv-wait,.rv-wait *{animation-play-state:paused!important}
+.tlc.rv-io .ev .cd,.tlc.rv-io .yy span{animation-delay:.05s!important}
+/* 5. contagem dos números */
+.cn,.ibs .d{font-variant-numeric:tabular-nums}
+/* 9. transição suave entre páginas */
+@view-transition{navigation:auto}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.2s}
+/* 2. imagem ampliada */
+.zb{display:block;width:100%;padding:0;margin:0;border:0;background:none;cursor:zoom-in;text-align:inherit;font:inherit;color:inherit}
+.zb img{display:block}
+.lbx{position:fixed;inset:0;z-index:80;display:grid;place-items:center;padding:56px 4vw 32px;background:rgba(30,23,19,.95);cursor:zoom-out;animation:lbf .2s ease both}
+.lbx figure{margin:0;max-width:min(1400px,100%);display:flex;flex-direction:column;align-items:center}
+.lbx img{display:block;max-width:100%;max-height:calc(100vh - 140px);width:auto;height:auto;border-radius:6px;box-shadow:0 24px 60px -24px rgba(0,0,0,.7);animation:lbz .25s cubic-bezier(.2,.7,.2,1) both}
+.lbx figcaption{margin-top:14px;max-width:760px;font-size:14px;line-height:1.5;color:#D8CFC6;text-align:center}
+.lbc{position:fixed;top:16px;right:16px;display:grid;place-items:center;width:44px;height:44px;border:1px solid #4A3E36;border-radius:50%;background:#261D19;color:#FFFFFF;cursor:pointer}
+.lbc:hover{border-color:#D6A877}
+@keyframes lbf{from{opacity:0}}
+@keyframes lbz{from{opacity:0;transform:scale(.97)}}
+@media (prefers-reduced-motion:reduce){.lbx,.lbx img{animation:none}@view-transition{navigation:none}}
+</style>
+<style>
+.frame{background:#FFFFFF;border:1px solid #D8CFC6;border-radius:8px;overflow:hidden;box-shadow:0 24px 48px -24px rgba(38,29,25,.35)}
+.frame .bar{display:flex;align-items:center;gap:6px;padding:9px 12px;background:#F0EBE5;border-bottom:1px solid #E7E0D8}
+.frame .bar i{width:9px;height:9px;border-radius:50%;background:#D8CFC6;display:block}
+.frame .bar span{margin-left:10px;font-size:12px;color:#675C54}
+.frame img{width:100%;display:block;aspect-ratio:16/10;object-fit:cover;object-position:top left}
+.dk .frame{border-color:#4A3E36;box-shadow:0 24px 48px -24px rgba(0,0,0,.8)}
+.dk .frame .bar{background:#332821;border-color:#4A3E36}
+.dk .frame .bar i{background:#5A4F47}
+.dk .frame .bar span{color:#A89C92}
+.kpi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:28px;border-top:1px solid #E7E0D8;border-bottom:1px solid #E7E0D8}
+.kpi>div{padding:16px 16px 16px 0}
+.kpi>div+div{padding-left:16px;border-left:1px solid #E7E0D8}
+.dk .kpi,.dk .kpi>div+div{border-color:#4A3E36}
+.thumbs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:12px}
+.thumbs img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top left;display:block;border:1px solid #D8CFC6;border-radius:6px}
+.dk .thumbs img{border-color:#4A3E36}
+.cmp{width:100%;border-collapse:collapse;font-size:15px}
+.cmp th,.cmp td{text-align:left;padding:14px 18px;border-bottom:1px solid #E7E0D8;vertical-align:top}
+.cmp thead th{font-family:'PT Sans Narrow',sans-serif;font-weight:700;text-transform:uppercase;font-size:24px;color:#261D19;border-bottom:2px solid #261D19}
+.cmp tbody th{font-size:14px;font-weight:600;color:#675C54;width:180px}
+.cmp td{color:#261D19}
+.thumbs.t3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.tb{display:block;padding:0;border:0;background:none;cursor:pointer;text-align:left;font:inherit;transition:transform .2s}
+.tb:hover{transform:translateY(-2px)}
+.tb img{outline:2px solid var(--o);outline-offset:3px}
+.tb span{display:block;margin-top:8px;font-size:13px;color:#675C54}
+.dk .tb span{color:#A89C92}
+.shb{animation:grow 1.4s cubic-bezier(.2,.7,.2,1) .4s both}
+.dk .thumbs.t3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.band a[href^="#"]{animation:rise .6s cubic-bezier(.2,.7,.2,1) .2s both}
+.band a[href^="#"] + a[href^="#"]{animation-delay:.32s}
+.cmp tbody tr{animation:rise .5s ease-out both}
+.cmp tbody tr:nth-child(2){animation-delay:.08s}.cmp tbody tr:nth-child(3){animation-delay:.16s}
+.cmp tbody tr:nth-child(4){animation-delay:.24s}.cmp tbody tr:nth-child(5){animation-delay:.32s}.cmp tbody tr:nth-child(6){animation-delay:.4s}
+.cmp tbody tr:hover th,.cmp tbody tr:hover td{background:#F7F3EE}
+</style>
 </head>
-<body class="lp-body">
+<body>
+<div id="dc-root"><div style="min-height: 100vh; background: #FFFFFF; color: #4A3E36; font-family: 'PT Sans', sans-serif; font-size: 16px; line-height: 1.6">
+<header style="background: #261D19; border-bottom: 1px solid #332821">
+<div class="w" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding-top: 16px; padding-bottom: 16px">
+<a href="/" style="display: flex; flex-direction: column; text-decoration: none"><span class="d" style="font-size: 26px; color: #FFFFFF">Carlos Alberto</span><span style="font-size: 12px; color: #A89C92">Ciências Atuariais · Gestão de Riscos</span></a>
+<nav aria-label="Principal" style="display: flex; flex-wrap: wrap; align-items: center; gap: 32px; font-size: 15px; font-weight: 500">
+<a href="/" style="color: #A89C92; padding: 6px 0">Início</a>
+<a href="/projetos" style="color: #FFFFFF; box-shadow: inset 0 -2px 0 #D6A877; padding: 6px 0">Projetos</a>
+<a href="/sobre" style="color: #A89C92; padding: 6px 0">Sobre</a>
+<a href="/contato" style="color: #A89C92; padding: 6px 0">Contato</a>
+</nav>
+</div>
+</header>
 
-  <header class="site-header site-header-narrow">
-    <div class="header-inner home-stage">
-      <a href="/" class="lp-brand-logo" aria-label="Carlos Alberto - Início">
-        <span class="lp-brand-text">CARLOS ALBERTO</span>
-      </a>
-      <nav class="lp-nav" aria-label="Navegação principal">
-        <a href="/" class="lp-nav-link lp-nav-home">INÍCIO</a>
-        <div class="nav-dropdown-wrapper">
-          <a href="/projetos" class="lp-nav-link has-dropdown active">PROJETOS <span class="nav-chevron">▾</span></a>
-          <div class="nav-dropdown-menu nav-dropdown-projects">
-            <div class="nav-projects-list">
-              <a href="/projetos/actuariaos" class="nav-project-row">
-                <div class="nav-proj-info">
-                  <span class="nav-proj-name">ActuariaOS</span>
-                  <span class="nav-proj-stack">Em desenvolvimento · Vida, Não-Vida, Saúde, ERM e IFRS 17</span>
-                </div>
-              </a>
-              <a href="/projetos/umbrax" class="nav-project-row">
-                <div class="nav-proj-info">
-                  <span class="nav-proj-name">U.M.B.R.A.X.</span>
-                  <span class="nav-proj-stack">Carteiras e risco na B3 com dados da CVM</span>
-                </div>
-              </a>
-              <a href="/projetos" class="nav-project-row">
-                <div class="nav-proj-info">
-                  <span class="nav-proj-name">Todos os projetos →</span>
-                </div>
-              </a>
-            </div>
-          </div>
-        </div>
-        <a href="/sobre" class="lp-nav-link">SOBRE</a>
-        <a href="/contato" class="lp-nav-link">CONTATO</a>
-      </nav>
-    </div>
-  </header>
+<section class="band"><div class="w" style="padding-top: 44px; padding-bottom: 44px">
+<h1 class="d" style="margin: 0; font-size: 64px; color: #261D19">Projetos</h1>
+</div></section>
+<section id="umbrax" class="dk" style="background: #261D19; color: #D8CFC6">
+<div class="w" style="padding-top: 96px; padding-bottom: 96px; display: flex; flex-wrap: wrap-reverse; gap: 48px 64px; align-items: flex-start">
+<div style="flex: 1.3 1 520px; min-width: 0">
+<div class="frame"><div class="bar"><i></i><i></i><i></i><span>U.M.B.R.A.X.</span></div><div class="lp" style="background: #000000; animation: swap0 .45s ease both"><img src="/assets/site/umbrax-logo.svg" alt="Logo do U.M.B.R.A.X."><span class="d lw" style="color: #FFFFFF; letter-spacing: .18em">U.M.B.R.A.X.</span><span class="lt">Unified Multi-factor Backtesting &amp; Risk Allocation eXecutor</span></div></div>
+<div class="thumbs t3"><button type="button" class="tb" aria-pressed="false" title="RED KEY · Radar, Vale vs Petrobras" style="--o: transparent"><img src="/assets/site/umbrax-red-radar.webp" alt="RED KEY · Radar, Vale vs Petrobras"></button><button type="button" class="tb" aria-pressed="false" title="BLACK KEY · Mercado" style="--o: transparent"><img src="/assets/site/umbrax-black-mercado.webp" alt="BLACK KEY · Mercado"></button><div class="shx">
+<div style="color: #A89C92">Sharpe fora da amostra</div>
+<div style="display: flex; align-items: center; gap: 10px"><span style="flex: 0 0 54px">CHILLER</span><span style="flex: 1; height: 10px; background: #332821"><span class="shb" style="display: block; width: 100%; height: 100%; background: #D6A877"></span></span><b style="color: #FFFFFF">0,46</b></div>
+<div style="display: flex; align-items: center; gap: 10px"><span style="flex: 0 0 54px">Ibovespa</span><span style="flex: 1; height: 10px; background: #332821"><span class="shb" style="display: block; width: 20%; height: 100%; background: #675C54"></span></span><b style="color: #FFFFFF">0,09</b></div>
+</div></div>
+</div>
+<div style="flex: 1 1 420px; min-width: 0">
+<div style="display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline"><span class="d" style="font-size: 20px; color: #D6A877">01</span><span style="font-size: 13px; font-weight: 600; color: #D6A877">Finanças quantitativas</span></div>
+<h2 class="d" style="margin: 10px 0 0; font-size: 64px; color: #FFFFFF">U.M.B.R.A.X.</h2>
+<p style="margin: 18px 0 0; font-size: 17px">Sistema que constrói carteiras de ações da B3 a partir dos demonstrativos contábeis entregues à CVM (DFP e ITR) e avalia cada uma fora da amostra, desde 2013, comparando com o Ibovespa.</p>
+<p style="margin: 12px 0 0; font-size: 17px">São sete carteiras, montadas com métodos como Markowitz e paridade de risco e submetidas a dez cenários de estresse.</p>
+<div class="kpi"><div><div class="d cn" style="font-size: 40px; color: #FFFFFF">7</div><div style="font-size: 14px; color: #A89C92">carteiras</div></div><div><div class="d cn" style="font-size: 40px; color: #D6A877">0,46</div><div style="font-size: 14px; color: #A89C92">Sharpe (Ibovespa: 0,09)</div></div><div><div class="d cn" style="font-size: 40px; color: #FFFFFF">10</div><div style="font-size: 14px; color: #A89C92">cenários de estresse</div></div></div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px"><a href="/projetos/umbrax" class="btn bp">Ler estudo de caso</a><a href="https://umbrax-ql7x.onrender.com/" target="_blank" rel="noopener" class="btn bod">Acessar o sistema</a></div>
+</div>
+</div>
+</section>
 
-  <main class="home-stage" style="padding-top: clamp(32px, 5vh, 52px); padding-bottom: 80px;">
-    <div class="page-header" style="margin-bottom: 32px;">
-      <div class="page-tag">PROJETOS</div>
-      <h1 class="page-title" style="margin-left: 0;">Sistemas que construí para aplicar atuária e finanças</h1>
-      <p class="page-description" style="max-width: 780px;">
-        Dois projetos pessoais, feitos do zero e publicados na internet. Cada um junta a teoria da graduação com dados oficiais, testes automatizados e uma interface pensada para ser usada. O ActuariaOS ainda está em desenvolvimento; o U.M.B.R.A.X. já está completo.
-      </p>
-    </div>
+<section id="actuariaos" class="w" style="padding-top: 96px; padding-bottom: 96px; display: flex; flex-wrap: wrap; gap: 48px 64px; align-items: flex-start">
+<div style="flex: 1 1 420px; min-width: 0">
+<div style="display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline"><span class="d" style="font-size: 20px; color: #8E5F36">02</span><span class="cat">Sistema atuarial</span><span aria-hidden="true" style="font-size: 13px; color: #A89C92">·</span><span class="dev">Em desenvolvimento</span></div>
+<h2 class="d" style="margin: 10px 0 0; font-size: 64px; color: #261D19">ActuariaCore</h2>
+<p style="margin: 18px 0 0; font-size: 17px">Plataforma que reúne nove áreas da prática atuarial: Vida e Previdência, Não-Vida, Saúde Suplementar, Contabilidade (IFRS 17), ERM e outras. O usuário informa as premissas, a API executa o cálculo e o relatório técnico é gerado a partir do mesmo resultado.</p>
+<p style="margin: 12px 0 0; font-size: 17px">Os cálculos usam dados públicos do Banco Central, da SUSEP e do IBGE.</p>
+<div class="kpi"><div><div class="d cn" style="font-size: 40px; color: #261D19">9</div><div class="meta">módulos</div></div><div><div class="d cn" style="font-size: 40px; color: #261D19">1.093</div><div class="meta">testes automatizados</div></div><div><div class="d cn" style="font-size: 40px; color: #261D19">94</div><div class="meta">tábuas biométricas</div></div></div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px"><a href="/projetos/actuariacore" class="btn bn">Ler estudo de caso</a><a href="https://atuaria-web.onrender.com/" target="_blank" rel="noopener" class="btn bo">Acessar o sistema</a></div>
+</div>
+<div style="flex: 1.3 1 520px; min-width: 0">
+<div class="frame"><div class="bar"><i></i><i></i><i></i><span>ActuariaCore</span></div><div class="lp" style="background: #1E1713; animation: swap0 .45s ease both"><img src="/assets/site/actuariacore-logo.svg" alt="Logo do ActuariaCore"><span class="d lw" style="color: #FFFFFF">ActuariaCore</span></div></div>
+<div class="thumbs"><button type="button" class="tb" aria-pressed="false" title="Contabilidade (IFRS 17)" style="--o: transparent"><img src="/assets/site/actuariacore-contabilidade.webp" alt="Contabilidade (IFRS 17)"></button><button type="button" class="tb" aria-pressed="false" title="Demografia e Seguridade" style="--o: transparent"><img src="/assets/site/actuariacore-demografia.webp" alt="Demografia e Seguridade"></button></div>
+</div>
+</section>
 
-    <div class="telemetry-overview-bar" aria-label="Resumo dos projetos" style="margin-bottom: 36px;">
-      <div class="telemetry-kpi">
-        <span class="telemetry-kpi-label">SISTEMAS NO AR</span>
-        <span class="telemetry-kpi-value">ActuariaOS · U.M.B.R.A.X.</span>
-      </div>
-      <div class="telemetry-kpi">
-        <span class="telemetry-kpi-label">TESTES AUTOMATIZADOS</span>
-        <span class="telemetry-kpi-value">1.151 (pytest)</span>
-      </div>
-      <div class="telemetry-kpi">
-        <span class="telemetry-kpi-label">DADOS OFICIAIS</span>
-        <span class="telemetry-kpi-value">BCB · SUSEP · IBGE · CVM · B3</span>
-      </div>
-      <div class="telemetry-kpi">
-        <span class="telemetry-kpi-label">STACK</span>
-        <span class="telemetry-kpi-value">Python · FastAPI · Next.js · Flask</span>
-      </div>
-    </div>
+<section style="border-top: 1px solid #E7E0D8; padding-top: 88px">
+<div class="w"><h2 class="h2" style="text-align: center">Onde isso ajuda você</h2></div>
+<ol class="oh"><li class="ohr"><div class="w ohw"><div class="ohg"><div class="frame ohf"><div class="bar"><i></i><i></i><i></i></div><button type="button" class="ohi" aria-expanded="false" title="Ampliar imagem"><img src="/assets/site/actuariacore-vida.webp" alt="ActuariaCore, precificação e reserva matemática de um seguro de vida (exemplo didático)"></button></div></div><div class="oht"><h3 class="d">O prêmio do seu produto cobre o risco?</h3><p>Calculo prêmio puro, prêmio comercial e reserva matemática de seguros de vida e planos de previdência, com a tábua e os juros que você definir.</p><p class="ohe"><span>Você recebe</span>Nota técnica atuarial em PDF.</p></div></div></li><li class="ohr rv dk"><div class="w ohw"><div class="ohg"><div class="frame ohf"><div class="bar"><i></i><i></i><i></i></div><button type="button" class="ohi" aria-expanded="false" title="Ampliar imagem"><img src="/assets/site/actuariacore-nao-vida.webp" alt="ActuariaCore, triângulo de sinistros e provisão IBNR (exemplo ilustrativo)"></button></div></div><div class="oht"><h3 class="d">Suas provisões cobrem os sinistros que ainda vão aparecer?</h3><p>Estimo o IBNR a partir do seu triângulo de sinistros, por Chain-Ladder, com o erro padrão de Mack para medir a incerteza da estimativa.</p><p class="ohe"><span>Você recebe</span>Relatório de provisões em PDF.</p></div></div></li><li class="ohr"><div class="w ohw"><div class="ohg"><div class="frame ohf"><div class="bar"><i></i><i></i><i></i></div><button type="button" class="ohi" aria-expanded="false" title="Ampliar imagem"><img src="/assets/site/umbrax-black-cenarios.webp" alt="U.M.B.R.A.X., cenários de estresse de uma carteira no horizonte de 2 anos"></button></div></div><div class="oht"><h3 class="d">Sua carteira aguentaria uma crise?</h3><p>Testo carteiras de ações da B3 fora da amostra, desde 2013, e em dez cenários de estresse, sempre comparando com o Ibovespa.</p><p class="ohe"><span>Você recebe</span>Resultado por carteira e por cenário, lado a lado com o Ibovespa.</p></div></div></li></ol>
+<div class="w cta" style="text-align: center; padding-top: 72px; padding-bottom: 88px"><p style="margin: 0 auto; max-width: 560px; font-size: 17px; color: #5A4F47">Seu caso se parece com algum desses? Mande os dados que você tem e eu digo o que dá para calcular.</p><div style="display: flex; justify-content: center; margin-top: 24px"><a href="/contato" class="btn bn ic"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 7l9 6 9-6"></path></svg>Entrar em contato<span class="ar" aria-hidden="true">→</span></a></div></div>
+</section>
 
-    <section style="display: flex; flex-direction: column; gap: 32px;">
-      <article class="product-showcase-box" id="actuariaos">
-        <div>
-          <span class="dev-badge">Em desenvolvimento</span>
-          <h2 class="prod-title">ActuariaOS · Sistema integrado de Ciências Atuariais</h2>
-          <p class="prod-lead">
-            Plataforma de cálculo que cobre as principais áreas da atuária: Vida e Previdência, Seguros Gerais, Saúde Suplementar, Demografia e Seguridade, ERM/Solvência e Contabilidade (IFRS 17 e IAS 19). Os cálculos rodam numa API em Python; a tela envia as premissas e mostra o resultado com a memória de cálculo de cada indicador.
-          </p>
-          <div class="card-mini-pipeline" style="margin-bottom: 20px;">
-            <span>Premissas</span>
-            <span class="pipe-arrow">→</span>
-            <span>API FastAPI</span>
-            <span class="pipe-arrow">→</span>
-            <span>Motores atuariais</span>
-            <span class="pipe-arrow">→</span>
-            <span>Tela, NTA e laudo em PDF</span>
-          </div>
-          <div class="prod-features-list">
-            <div class="prod-feature-item">
-              <svg class="prod-feature-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-              <span>Vida: prêmios e reservas para até 4 vidas, comutação, Zillmer e provisões SUSEP</span>
-            </div>
-            <div class="prod-feature-item">
-              <svg class="prod-feature-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-              <span>Não-Vida: IBNR por Chain-Ladder, Mack, Bornhuetter-Ferguson e Cape Cod, aceitando o triângulo do usuário</span>
-            </div>
-            <div class="prod-feature-item">
-              <svg class="prod-feature-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-              <span>Saúde (ANS): preço por faixa etária (RN 563/2022), PEONA e remissão</span>
-            </div>
-            <div class="prod-feature-item">
-              <svg class="prod-feature-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-              <span>Selic, IPCA e curva de juros buscados na hora no Banco Central e na SUSEP</span>
-            </div>
-          </div>
-          <div class="prod-actions" style="flex-wrap: wrap;">
-            <a href="/projetos/actuariaos" class="lp-btn lp-btn-solid" style="padding: 10px 20px; font-size: 12px;">Ver estudo de caso</a>
-            <button type="button" class="lp-btn lp-btn-outline" data-launch-app="sistema-atuarial" style="padding: 10px 18px; font-size: 12px; border-color: rgba(16, 185, 129, 0.55); color: #34D399;"><span>Abrir sistema</span></button>
-          </div>
-        </div>
+<footer style="background: #261D19; color: #A89C92">
+<div class="w" style="padding-top: 28px; padding-bottom: 28px; font-size: 13px; color: #675C54">© 2026 Carlos Alberto</div>
+</footer>
+</div>
+</div><!--/dc-root-->
+<template id="dc-tpl"><div style="min-height: 100vh; background: #FFFFFF; color: #4A3E36; font-family: 'PT Sans', sans-serif; font-size: 16px; line-height: 1.6">
+<header style="background: #261D19; border-bottom: 1px solid #332821">
+<div class="w" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding-top: 16px; padding-bottom: 16px">
+<a href="/" style="display: flex; flex-direction: column; text-decoration: none"><span class="d" style="font-size: 26px; color: #FFFFFF">Carlos Alberto</span><span style="font-size: 12px; color: #A89C92">Ciências Atuariais · Gestão de Riscos</span></a>
+<nav aria-label="Principal" style="display: flex; flex-wrap: wrap; align-items: center; gap: 32px; font-size: 15px; font-weight: 500">
+<a href="/" style="color: #A89C92; padding: 6px 0">Início</a>
+<a href="/projetos" style="color: #FFFFFF; box-shadow: inset 0 -2px 0 #D6A877; padding: 6px 0">Projetos</a>
+<a href="/sobre" style="color: #A89C92; padding: 6px 0">Sobre</a>
+<a href="/contato" style="color: #A89C92; padding: 6px 0">Contato</a>
+</nav>
+</div>
+</header>
 
-        <div class="prod-side-panel">
-          <div style="font-family: var(--font-mono); font-size: 11px; font-weight: 700; color: #38BDF8; letter-spacing: 0.05em; border-bottom: 1px solid rgba(51, 65, 85, 0.4); padding-bottom: 8px;">FICHA TÉCNICA</div>
-          <div class="prod-spec-row">
-            <span class="prod-spec-label">STACK</span>
-            <span class="prod-spec-val">Python · FastAPI · Next.js · TypeScript</span>
-          </div>
-          <div class="prod-spec-row">
-            <span class="prod-spec-label">MÓDULOS</span>
-            <span class="prod-spec-val">9 áreas da atuária</span>
-          </div>
-          <div class="prod-spec-row">
-            <span class="prod-spec-label">TESTES</span>
-            <span class="prod-spec-val" style="color: #34D399;">1.093 (pytest) + CI</span>
-          </div>
-          <div class="prod-spec-row">
-            <span class="prod-spec-label">DADOS</span>
-            <span class="prod-spec-val">BCB · SUSEP · IBGE</span>
-          </div>
-          <div class="prod-thumb-preview-box">
-            <a href="/projetos/actuariaos" aria-label="Estudo de caso do ActuariaOS">
-              <img src="/assets/imagens_projetos/actuariaos/preview.webp" alt="Tela de Vida e Previdência do ActuariaOS" class="prod-thumb-preview-img" loading="lazy" width="800" height="500">
-            </a>
-          </div>
-        </div>
-      </article>
+<section class="band"><div class="w" style="padding-top: 44px; padding-bottom: 44px">
+<h1 class="d" style="margin: 0; font-size: 64px; color: #261D19">Projetos</h1>
+</div></section>
+<section id="umbrax" class="dk" style="background: #261D19; color: #D8CFC6">
+<div class="w" style="padding-top: 96px; padding-bottom: 96px; display: flex; flex-wrap: wrap-reverse; gap: 48px 64px; align-items: flex-start">
+<div style="flex: 1.3 1 520px; min-width: 0">
+<div class="frame"><div class="bar"><i></i><i></i><i></i><span>{{gu.bar}}</span></div><sc-if value="{{gu.logo}}" hint-placeholder-val="{{ true }}"><div class="lp" style="background: #000000; animation: {{gu.an}} .45s ease both"><img src="/assets/site/umbrax-logo.svg" alt="Logo do U.M.B.R.A.X."><span class="d lw" style="color: #FFFFFF; letter-spacing: .18em">U.M.B.R.A.X.</span><span class="lt">Unified Multi-factor Backtesting &amp; Risk Allocation eXecutor</span></div></sc-if><sc-if value="{{gu.shot}}" hint-placeholder-val="{{ false }}"><img src="{{gu.src}}" alt="U.M.B.R.A.X., {{gu.cap}}" onClick="{{gu.back}}" title="Voltar ao logo" style="cursor: zoom-out; animation: {{gu.an}} .45s ease both"></sc-if></div>
+<div class="thumbs t3"><sc-for list="{{gu.th}}" as="t" hint-placeholder-count="2"><button type="button" class="tb" onClick="{{t.pick}}" aria-pressed="{{t.on}}" title="{{t.cap}}" style="--o: {{t.ol}}"><img src="{{t.src}}" alt="{{t.cap}}"></button></sc-for><div class="shx">
+<div style="color: #A89C92">Sharpe fora da amostra</div>
+<div style="display: flex; align-items: center; gap: 10px"><span style="flex: 0 0 54px">CHILLER</span><span style="flex: 1; height: 10px; background: #332821"><span class="shb" style="display: block; width: 100%; height: 100%; background: #D6A877"></span></span><b style="color: #FFFFFF">0,46</b></div>
+<div style="display: flex; align-items: center; gap: 10px"><span style="flex: 0 0 54px">Ibovespa</span><span style="flex: 1; height: 10px; background: #332821"><span class="shb" style="display: block; width: 20%; height: 100%; background: #675C54"></span></span><b style="color: #FFFFFF">0,09</b></div>
+</div></div>
+</div>
+<div style="flex: 1 1 420px; min-width: 0">
+<div style="display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline"><span class="d" style="font-size: 20px; color: #D6A877">01</span><span style="font-size: 13px; font-weight: 600; color: #D6A877">Finanças quantitativas</span></div>
+<h2 class="d" style="margin: 10px 0 0; font-size: 64px; color: #FFFFFF">U.M.B.R.A.X.</h2>
+<p style="margin: 18px 0 0; font-size: 17px">Sistema que constrói carteiras de ações da B3 a partir dos demonstrativos contábeis entregues à CVM (DFP e ITR) e avalia cada uma fora da amostra, desde 2013, comparando com o Ibovespa.</p>
+<p style="margin: 12px 0 0; font-size: 17px">São sete carteiras, montadas com métodos como Markowitz e paridade de risco e submetidas a dez cenários de estresse.</p>
+<div class="kpi"><div><div class="d cn" style="font-size: 40px; color: #FFFFFF">7</div><div style="font-size: 14px; color: #A89C92">carteiras</div></div><div><div class="d cn" style="font-size: 40px; color: #D6A877">0,46</div><div style="font-size: 14px; color: #A89C92">Sharpe (Ibovespa: 0,09)</div></div><div><div class="d cn" style="font-size: 40px; color: #FFFFFF">10</div><div style="font-size: 14px; color: #A89C92">cenários de estresse</div></div></div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px"><a href="/projetos/umbrax" class="btn bp">Ler estudo de caso</a><a href="https://umbrax-ql7x.onrender.com/" target="_blank" rel="noopener" class="btn bod">Acessar o sistema</a></div>
+</div>
+</div>
+</section>
 
-      <article class="product-showcase-box" id="umbrax">
-        <div>
-          <h2 class="prod-title">U.M.B.R.A.X. · Carteiras e risco na bolsa brasileira</h2>
-          <p class="prod-lead">
-            Painel que junta balanços da CVM e cotações da B3 para montar e testar carteiras de ações. Compara 7 estratégias de investimento com o Ibovespa e o S&amp;P 500, mede o risco de cada uma e as submete a 10 cenários macroeconômicos.
-          </p>
-          <div class="card-mini-pipeline" style="margin-bottom: 20px;">
-            <span>Dados CVM e B3</span>
-            <span class="pipe-arrow">→</span>
-            <span>Indicadores</span>
-            <span class="pipe-arrow">→</span>
-            <span>7 estratégias</span>
-            <span class="pipe-arrow">→</span>
-            <span>Backtest e estresse</span>
-          </div>
-          <div class="prod-features-list">
-            <div class="prod-feature-item">
-              <svg class="prod-feature-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-              <span>Estratégias inspiradas em Graham, Markowitz, Dalio, Weiss e análise técnica</span>
-            </div>
-            <div class="prod-feature-item">
-              <svg class="prod-feature-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-              <span>Backtest fora da amostra desde 2013 e validação num período reservado (holdout)</span>
-            </div>
-            <div class="prod-feature-item">
-              <svg class="prod-feature-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-              <span>Risco por carteira: volatilidade, VaR 95%, máxima queda, correlação e beta</span>
-            </div>
-            <div class="prod-feature-item">
-              <svg class="prod-feature-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-              <span>Comparador de empresas com demonstrações e indicadores da CVM</span>
-            </div>
-          </div>
-          <div class="prod-actions" style="flex-wrap: wrap;">
-            <a href="/projetos/umbrax" class="lp-btn lp-btn-solid" style="padding: 10px 20px; font-size: 12px;">Ver estudo de caso</a>
-            <button type="button" class="lp-btn lp-btn-outline" data-launch-app="umbrax" style="padding: 10px 18px; font-size: 12px; border-color: rgba(16, 185, 129, 0.55); color: #34D399;"><span>Abrir sistema</span></button>
-          </div>
-        </div>
+<section id="actuariaos" class="w" style="padding-top: 96px; padding-bottom: 96px; display: flex; flex-wrap: wrap; gap: 48px 64px; align-items: flex-start">
+<div style="flex: 1 1 420px; min-width: 0">
+<div style="display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline"><span class="d" style="font-size: 20px; color: #8E5F36">02</span><span class="cat">Sistema atuarial</span><span aria-hidden="true" style="font-size: 13px; color: #A89C92">·</span><span class="dev">Em desenvolvimento</span></div>
+<h2 class="d" style="margin: 10px 0 0; font-size: 64px; color: #261D19">ActuariaCore</h2>
+<p style="margin: 18px 0 0; font-size: 17px">Plataforma que reúne nove áreas da prática atuarial: Vida e Previdência, Não-Vida, Saúde Suplementar, Contabilidade (IFRS 17), ERM e outras. O usuário informa as premissas, a API executa o cálculo e o relatório técnico é gerado a partir do mesmo resultado.</p>
+<p style="margin: 12px 0 0; font-size: 17px">Os cálculos usam dados públicos do Banco Central, da SUSEP e do IBGE.</p>
+<div class="kpi"><div><div class="d cn" style="font-size: 40px; color: #261D19">9</div><div class="meta">módulos</div></div><div><div class="d cn" style="font-size: 40px; color: #261D19">1.093</div><div class="meta">testes automatizados</div></div><div><div class="d cn" style="font-size: 40px; color: #261D19">94</div><div class="meta">tábuas biométricas</div></div></div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px"><a href="/projetos/actuariacore" class="btn bn">Ler estudo de caso</a><a href="https://atuaria-web.onrender.com/" target="_blank" rel="noopener" class="btn bo">Acessar o sistema</a></div>
+</div>
+<div style="flex: 1.3 1 520px; min-width: 0">
+<div class="frame"><div class="bar"><i></i><i></i><i></i><span>{{ga.bar}}</span></div><sc-if value="{{ga.logo}}" hint-placeholder-val="{{ true }}"><div class="lp" style="background: #1E1713; animation: {{ga.an}} .45s ease both"><img src="/assets/site/actuariacore-logo.svg" alt="Logo do ActuariaCore"><span class="d lw" style="color: #FFFFFF">ActuariaCore</span></div></sc-if><sc-if value="{{ga.shot}}" hint-placeholder-val="{{ false }}"><img src="{{ga.src}}" alt="ActuariaCore, {{ga.cap}}" onClick="{{ga.back}}" title="Voltar ao logo" style="cursor: zoom-out; animation: {{ga.an}} .45s ease both"></sc-if></div>
+<div class="thumbs"><sc-for list="{{ga.th}}" as="t" hint-placeholder-count="2"><button type="button" class="tb" onClick="{{t.pick}}" aria-pressed="{{t.on}}" title="{{t.cap}}" style="--o: {{t.ol}}"><img src="{{t.src}}" alt="{{t.cap}}"></button></sc-for></div>
+</div>
+</section>
 
-        <div class="prod-side-panel">
-          <div style="font-family: var(--font-mono); font-size: 11px; font-weight: 700; color: #38BDF8; letter-spacing: 0.05em; border-bottom: 1px solid rgba(51, 65, 85, 0.4); padding-bottom: 8px;">FICHA TÉCNICA</div>
-          <div class="prod-spec-row">
-            <span class="prod-spec-label">STACK</span>
-            <span class="prod-spec-val">Python · Flask · Pandas · SciPy · Plotly</span>
-          </div>
-          <div class="prod-spec-row">
-            <span class="prod-spec-label">DADOS</span>
-            <span class="prod-spec-val">CVM (DFP/ITR) · B3</span>
-          </div>
-          <div class="prod-spec-row">
-            <span class="prod-spec-label">FORA DA AMOSTRA</span>
-            <span class="prod-spec-val" style="color: #34D399;">Melhor Sharpe 0,46 · Ibovespa 0,09</span>
-          </div>
-          <div class="prod-spec-row">
-            <span class="prod-spec-label">TESTES</span>
-            <span class="prod-spec-val">58 (pytest)</span>
-          </div>
-          <div class="prod-thumb-preview-box">
-            <a href="/projetos/umbrax" aria-label="Estudo de caso do U.M.B.R.A.X.">
-              <img src="/assets/imagens_projetos/umbrax/preview.webp" alt="Visão geral das carteiras no U.M.B.R.A.X." class="prod-thumb-preview-img" loading="lazy" width="800" height="500">
-            </a>
-          </div>
-        </div>
-      </article>
+<section style="border-top: 1px solid #E7E0D8; padding-top: 88px">
+<div class="w"><h2 class="h2" style="text-align: center">Onde isso ajuda você</h2></div>
+<ol class="oh"><li class="ohr"><div class="w ohw"><div class="ohg"><div class="frame ohf"><div class="bar"><i></i><i></i><i></i></div><button type="button" class="ohi" onClick="{{oh.t0}}" aria-expanded="{{oh.e0}}" title="Ampliar imagem"><img src="/assets/site/actuariacore-vida.webp" alt="ActuariaCore, precificação e reserva matemática de um seguro de vida (exemplo didático)"></button></div></div><div class="oht"><h3 class="d">O prêmio do seu produto cobre o risco?</h3><p>Calculo prêmio puro, prêmio comercial e reserva matemática de seguros de vida e planos de previdência, com a tábua e os juros que você definir.</p><p class="ohe"><span>Você recebe</span>Nota técnica atuarial em PDF.</p></div><sc-if value="{{oh.o0}}" hint-placeholder-val="{{ false }}"><div class="ohz"><img src="/assets/site/actuariacore-vida.webp" alt="ActuariaCore, precificação e reserva matemática de um seguro de vida (exemplo didático)" onClick="{{oh.c}}" title="Fechar"><button type="button" class="ohx" onClick="{{oh.c}}" aria-label="Fechar imagem">×</button></div></sc-if></div></li><li class="ohr rv dk"><div class="w ohw"><div class="ohg"><div class="frame ohf"><div class="bar"><i></i><i></i><i></i></div><button type="button" class="ohi" onClick="{{oh.t1}}" aria-expanded="{{oh.e1}}" title="Ampliar imagem"><img src="/assets/site/actuariacore-nao-vida.webp" alt="ActuariaCore, triângulo de sinistros e provisão IBNR (exemplo ilustrativo)"></button></div></div><div class="oht"><h3 class="d">Suas provisões cobrem os sinistros que ainda vão aparecer?</h3><p>Estimo o IBNR a partir do seu triângulo de sinistros, por Chain-Ladder, com o erro padrão de Mack para medir a incerteza da estimativa.</p><p class="ohe"><span>Você recebe</span>Relatório de provisões em PDF.</p></div><sc-if value="{{oh.o1}}" hint-placeholder-val="{{ false }}"><div class="ohz"><img src="/assets/site/actuariacore-nao-vida.webp" alt="ActuariaCore, triângulo de sinistros e provisão IBNR (exemplo ilustrativo)" onClick="{{oh.c}}" title="Fechar"><button type="button" class="ohx" onClick="{{oh.c}}" aria-label="Fechar imagem">×</button></div></sc-if></div></li><li class="ohr"><div class="w ohw"><div class="ohg"><div class="frame ohf"><div class="bar"><i></i><i></i><i></i></div><button type="button" class="ohi" onClick="{{oh.t2}}" aria-expanded="{{oh.e2}}" title="Ampliar imagem"><img src="/assets/site/umbrax-black-cenarios.webp" alt="U.M.B.R.A.X., cenários de estresse de uma carteira no horizonte de 2 anos"></button></div></div><div class="oht"><h3 class="d">Sua carteira aguentaria uma crise?</h3><p>Testo carteiras de ações da B3 fora da amostra, desde 2013, e em dez cenários de estresse, sempre comparando com o Ibovespa.</p><p class="ohe"><span>Você recebe</span>Resultado por carteira e por cenário, lado a lado com o Ibovespa.</p></div><sc-if value="{{oh.o2}}" hint-placeholder-val="{{ false }}"><div class="ohz"><img src="/assets/site/umbrax-black-cenarios.webp" alt="U.M.B.R.A.X., cenários de estresse de uma carteira no horizonte de 2 anos" onClick="{{oh.c}}" title="Fechar"><button type="button" class="ohx" onClick="{{oh.c}}" aria-label="Fechar imagem">×</button></div></sc-if></div></li></ol>
+<div class="w cta" style="text-align: center; padding-top: 72px; padding-bottom: 88px"><p style="margin: 0 auto; max-width: 560px; font-size: 17px; color: #5A4F47">Seu caso se parece com algum desses? Mande os dados que você tem e eu digo o que dá para calcular.</p><div style="display: flex; justify-content: center; margin-top: 24px"><a href="/contato" class="btn bn ic"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 7l9 6 9-6"></path></svg>Entrar em contato<span class="ar" aria-hidden="true">→</span></a></div></div>
+</section>
 
-      <div class="integrity-box">
-        <div class="integrity-icon">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#38BDF8" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
-        </div>
-        <p class="integrity-text">
-          <strong>Como acessar:</strong> os dois sistemas rodam no plano gratuito do Render. Se estiverem parados, o primeiro acesso leva cerca de 1 minuto. O acesso tem login; para receber um usuário de demonstração, <a href="/contato" style="color: #38BDF8;">fale comigo</a>.
-        </p>
-      </div>
-    </section>
+<footer style="background: #261D19; color: #A89C92">
+<div class="w" style="padding-top: 28px; padding-bottom: 28px; font-size: 13px; color: #675C54">© 2026 Carlos Alberto</div>
+</footer>
+</div>
+</template>
+<script src="/site.js?v=20261207"></script>
+<script>
+class Component extends DCLogic {
+  fxMount() {
+    if (this._fx) return; this._fx = 1;
+    if ('MutationObserver' in window && document.querySelector('.zb, .zbs, .tgi')) {
+      let open = false;
+      new MutationObserver(() => { const b = document.querySelector('.lbx .lbc');
+        if (b && !open) { open = true; try { b.focus({ preventScroll: true }); } catch (e) {} }
+        if (!b) open = false; }).observe(document.body, { childList: true, subtree: true });
+    }
+    const rm = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (rm || !('IntersectionObserver' in window)) return;
+    const count = (el) => {
+      const t = el.textContent.trim(), m = t.match(/^(\d{1,3}(?:\.\d{3})+|\d+)(?:,(\d+))?$/);
+      if (!m) return;
+      const dec = m[2] ? m[2].length : 0, v = parseFloat(m[1].replace(/\./g, '') + (dec ? '.' + m[2] : ''));
+      const f = (x) => x.toLocaleString('pt-BR', { minimumFractionDigits: dec, maximumFractionDigits: dec });
+      const t0 = performance.now(), D = 900;
+      const step = (now) => { const p = Math.min(1, (now - t0) / D), e = 1 - Math.pow(1 - p, 3);
+        el.textContent = p < 1 ? f(v * e) : t; if (p < 1) requestAnimationFrame(step); };
+      el.textContent = f(0); requestAnimationFrame(step);
+    };
+    const io = new IntersectionObserver((es) => { if (!es.some((e) => e.isIntersecting)) return;
+      const lim = window.innerHeight * 0.88;
+      document.querySelectorAll('.rv-wait').forEach((x) => { if (x.getBoundingClientRect().top < lim) { x.classList.remove('rv-wait'); io.unobserve(x); } }); }, { rootMargin: '0px 0px -12% 0px' });
+    const cio = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { cio.unobserve(e.target); count(e.target); } }), { threshold: 0.6 });
+    requestAnimationFrame(() => {
+      const vh = window.innerHeight;
+      document.querySelectorAll('.tlc').forEach((t) => t.classList.add('rv-io'));
+      document.querySelectorAll('.hz, .tlc, .tlc .yy, .tlc .ev').forEach((el) => {
+        if (el.getBoundingClientRect().top > vh * 0.88) { el.classList.add('rv-wait'); io.observe(el); }
+      });
+      document.querySelectorAll('.cn, .ibs .d').forEach((el) => { if (el.getBoundingClientRect().top > 0) cio.observe(el); });
+    });
+  }
 
-    <section style="margin-top: 56px;">
-      <div style="margin-bottom: 24px; text-align: center;">
-        <h2 style="font-size: 26px; color: #F8FAFC; margin: 0 0 8px;">O que esses projetos mostram</h2>
-        <p style="color: #94A3B8; font-size: 14px; max-width: 680px; margin: 0 auto;">O que precisei aprender e aplicar para tirar os dois do papel.</p>
-      </div>
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px;">
-        <div class="tech-pillar-card">
-          <div class="tech-pillar-tag">01 · MODELAGEM ATUARIAL</div>
-          <h3 class="tech-pillar-title">Teoria que vira cálculo</h3>
-          <p class="tech-pillar-desc">Tábuas de mortalidade, comutação, reservas, IBNR, PEONA e IFRS 17 implementados a partir da teoria e conferidos por testes.</p>
-        </div>
-        <div class="tech-pillar-card">
-          <div class="tech-pillar-tag">02 · RISCO E CARTEIRAS</div>
-          <h3 class="tech-pillar-title">Resultado que se sustenta</h3>
-          <p class="tech-pillar-desc">Otimização de carteiras, VaR, drawdown, estresse e validação fora da amostra, para não confiar em resultado sobreajustado.</p>
-        </div>
-        <div class="tech-pillar-card">
-          <div class="tech-pillar-tag">03 · DADOS OFICIAIS</div>
-          <h3 class="tech-pillar-title">Fontes públicas reais</h3>
-          <p class="tech-pillar-desc">Integração com Banco Central, SUSEP, IBGE, CVM e B3, tratando dados faltantes e fontes fora do ar.</p>
-        </div>
-        <div class="tech-pillar-card">
-          <div class="tech-pillar-tag">04 · SOFTWARE</div>
-          <h3 class="tech-pillar-title">Do código ao ar</h3>
-          <p class="tech-pillar-desc">API com chave de acesso, login, testes automatizados, integração contínua e publicação na nuvem.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="process-section" style="margin-top: 56px; padding: 32px 36px;">
-      <div class="callout-grid">
-        <div class="callout-content" style="max-width: 100%;">
-          <h3 class="callout-title" style="font-size: 22px; margin-bottom: 10px;">Quer ver os sistemas funcionando?</h3>
-          <p class="callout-text" style="font-size: 14px; line-height: 1.6; margin-bottom: 20px; max-width: 100%;">
-            Posso apresentar os dois numa conversa rápida e explicar as escolhas de modelagem.
-          </p>
-          <div class="callout-actions" style="display: flex; gap: 12px; flex-wrap: wrap;">
-            <a href="/contato" class="lp-btn lp-btn-solid" style="padding: 10px 22px; font-size: 12px;">Entrar em contato</a>
-            <a href="/sobre" class="lp-btn lp-btn-outline" style="padding: 10px 22px; font-size: 12px;">Ver trajetória</a>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-            <footer class="lp-footer site-footer">
-    <div class="home-stage site-footer-inner">
-      <span>CARLOS ALBERTO · CIÊNCIAS ATUARIAIS, RISCOS E FINANÇAS · BAYEUX - PB</span>
-    </div>
-  </footer>
-
-  <script src="/app.js"></script>
-  <script src="/apps-launcher.js"></script>
+  constructor(props) { super(props); this.state = { ga: -1, gu: -1, oz: -1 }; }
+  componentDidMount() { this.fxMount(); this.ek = (e) => { if (e.key === 'Escape' && this.state.oz >= 0) this.setState({ oz: -1 }); }; document.addEventListener('keydown', this.ek); }
+  componentWillUnmount() { document.removeEventListener('keydown', this.ek); }
+  gal(key, name, imgs, dark) {
+    const cur = this.state[key];
+    const n = this.state[key + 'n'] || 0;
+    const im = cur >= 0 ? imgs[cur] : null;
+    const go = (i) => () => this.setState({ [key]: i, [key + 'n']: (this.state[key + 'n'] || 0) + 1 });
+    return { logo: !im, shot: !!im, src: im ? im.src : '', cap: im ? im.cap : '', bar: im ? name + ' · ' + im.cap : name, an: 'swap' + n % 2, back: go(-1),
+      th: imgs.map((x, i) => ({ src: x.src, cap: x.cap, on: i === cur ? 'true' : 'false', ol: i === cur ? (dark ? '#D6A877' : '#8E5F36') : 'transparent',
+        pick: go(i === cur ? -1 : i) })) };
+  }
+  renderVals() {
+    const oz = this.state.oz, oh = { c: () => this.setState({ oz: -1 }) };
+    [0, 1, 2].forEach((i) => { oh['t' + i] = () => this.setState({ oz: oz === i ? -1 : i }); oh['e' + i] = oz === i ? 'true' : 'false'; oh['o' + i] = oz === i; });
+    return {
+      oh,
+      ga: this.gal('ga', 'ActuariaCore', [
+        { src: '/assets/site/actuariacore-contabilidade.webp', cap: 'Contabilidade (IFRS 17)' },
+        { src: '/assets/site/actuariacore-demografia.webp', cap: 'Demografia e Seguridade' }
+      ], false),
+      gu: this.gal('gu', 'U.M.B.R.A.X.', [
+        { src: '/assets/site/umbrax-red-radar.webp', cap: 'RED KEY · Radar, Vale vs Petrobras' },
+        { src: '/assets/site/umbrax-black-mercado.webp', cap: 'BLACK KEY · Mercado' }
+      ], true)
+    };
+  }
+}
+dcMount(Component);
+</script>
 </body>
 </html>
