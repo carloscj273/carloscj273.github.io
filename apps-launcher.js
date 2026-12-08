@@ -6,7 +6,7 @@
   var SISTEMAS = [
   {
     "id": "umbrax",
-    "title": "U.M.B.R.A.X. Analytics Quantitativo",
+    "title": "UMBRA-X Analytics Quantitativo",
     "subtitle": "CVM · B3 · Otimização de Markowitz",
     "category": "Finanças Quantitativas",
     "description": "Plataforma quantitativa que consolida dados CVM, cotações da B3 e otimiza carteiras eficientes pela teoria de Markowitz.",

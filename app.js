@@ -665,7 +665,7 @@ function initArchitectureInspector() {
       visualHtml: `
         <div class="prod-thumb-preview-box" style="margin-top: 0; border: none; border-radius: 4px;">
           <a href="/projetos/umbrax" style="display: block; position: relative; overflow: hidden; max-height: 220px;">
-            <img src="/assets/imagens_projetos/umbrax/preview.png" alt="U.M.B.R.A.X. Cockpit Quant" style="width: 100%; height: 220px; object-fit: cover; object-position: top; display: block;" />
+            <img src="/assets/imagens_projetos/umbrax/preview.png" alt="UMBRA-X Cockpit Quant" style="width: 100%; height: 220px; object-fit: cover; object-position: top; display: block;" />
             
           </a>
         </div>
@@ -1065,8 +1065,8 @@ function initContactForm() {
   if (projeto || tipo === 'validacao') {
     const templates = {
       'umbrax': {
-        subject: 'Acesso de demonstração — U.M.B.R.A.X.',
-        msg: 'Olá Carlos,\n\nVi o U.M.B.R.A.X. no seu portfólio e gostaria de um acesso de demonstração.\n\n'
+        subject: 'Acesso de demonstração — UMBRA-X',
+        msg: 'Olá Carlos,\n\nVi o UMBRA-X no seu portfólio e gostaria de um acesso de demonstração.\n\n'
       },
       'actuariaos': {
         subject: 'Acesso de demonstração — ActuariaOS',
